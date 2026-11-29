@@ -15,7 +15,7 @@ export default function DiscoveryIndex({ discoveries, activeId, open, sources, o
     </button>
     {open && <div className="scrollbar-thin max-h-[calc(min(560px,70vh)-44px)] overflow-y-auto border-t border-line">
       <ol className="p-1.5">{discoveries.map((discovery, index) => <li key={discovery.id} className="animate-pop" style={{ animationDelay: `${index * 45}ms` }}>
-        <button onClick={() => onSelect(discovery.id === activeId ? null : discovery.id)} className={`w-full rounded-xl px-3 py-2.5 text-left transition hover:bg-paper ${discovery.id === activeId ? "bg-paper" : ""}`}>
+        <button onClick={() => onSelect(discovery.id === activeId ? null : discovery.id)} className={`w-full rounded-xl px-3 py-2.5 text-left transition hover:bg-black/5 ${discovery.id === activeId ? "bg-black/5" : ""}`}>
           <div className="text-[13px] font-medium leading-5 text-ink">{discovery.title}</div>
           <div className="mt-1.5 flex items-center gap-1">
             {discovery.domains.map((d) => <span key={d} className="h-1.5 w-4 rounded-full" style={{ background: domainColor(d) }} title={d} />)}
