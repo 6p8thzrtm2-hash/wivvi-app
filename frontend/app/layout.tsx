@@ -6,7 +6,7 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-geist" });
 const mono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono" });
 
 export const metadata: Metadata = {
-  title: "ripple. — relationship discovery",
+  title: "wivvi — relationship discovery",
   description: "Navigate the hidden connections between events, concepts, industries, and ideas.",
 };
 
