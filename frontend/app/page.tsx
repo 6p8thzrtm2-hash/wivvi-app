@@ -30,21 +30,13 @@ const JOURNEY = [
   { title: "Return", text: "Revisit your question as new evidence emerges." },
 ];
 
-/** A glowing trail winding through dark hills, standing in for the old boots-and-valley photo. */
-function TrailBackdrop() {
-  return <svg className="pointer-events-none absolute inset-0 h-full w-full" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#1B2E36" /><stop offset=".55" stopColor="#3A3A2E" /><stop offset=".75" stopColor="#0F1A20" /></linearGradient>
-      <radialGradient id="sun" cx=".62" cy=".48" r=".35"><stop offset="0" stopColor="#F5B84A" stopOpacity=".55" /><stop offset="1" stopColor="#F5B84A" stopOpacity="0" /></radialGradient>
-      <filter id="glow"><feGaussianBlur stdDeviation="2.5" /></filter>
-    </defs>
-    <rect width="400" height="300" fill="url(#sky)" />
-    <rect width="400" height="300" fill="url(#sun)" />
-    <path d="M0 175 L60 120 L110 160 L170 105 L235 150 L290 112 L350 150 L400 125 L400 300 L0 300Z" fill="#14232A" />
-    <path d="M0 215 L80 175 L150 205 L230 170 L310 200 L400 180 L400 300 L0 300Z" fill="#0F1A20" />
-    <path d="M90 300 C140 270, 250 262, 205 238 C165 218, 260 205, 240 188 C225 176, 262 168, 250 160" fill="none" stroke="#4FE3D2" strokeWidth="5" opacity=".5" filter="url(#glow)" />
-    <path d="M90 300 C140 270, 250 262, 205 238 C165 218, 260 205, 240 188 C225 176, 262 168, 250 160" fill="none" stroke="#4FE3D2" strokeWidth="1.6" />
-  </svg>;
+/** The boots-and-valley photo from the old site: square on phones, wide on larger screens. */
+function HeroBackdrop() {
+  return <picture className="pointer-events-none absolute inset-0">
+    <source media="(min-width: 768px)" srcSet="/images/hero-boots-wide.webp" />
+    {/* eslint-disable-next-line @next/next/no-img-element */}
+    <img src="/images/hero-boots-square.webp" alt="" className="h-full w-full object-cover object-[70%_center]" fetchPriority="high" />
+  </picture>;
 }
 
 export default function Welcome() {
@@ -59,11 +51,12 @@ export default function Welcome() {
 
   return <PageShell>
     <section className="relative overflow-hidden">
-      <TrailBackdrop />
-      <div className="relative mx-auto max-w-3xl px-5 pb-20 pt-14 md:pb-28 md:pt-20">
-        <div className="rounded-3xl bg-paper/60 p-6 backdrop-blur-sm md:p-10">
+      <HeroBackdrop />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-paper/30 via-transparent to-paper" />
+      <div className="relative mx-auto max-w-5xl px-5 pb-24 pt-10 md:pb-40 md:pt-16">
+        <div className="max-w-xl rounded-3xl bg-paper/70 p-6 backdrop-blur-sm md:p-9">
           <p className="text-[11px] uppercase tracking-[.3em] text-muted">Discover <span className="text-accent">•</span> Understand <span className="text-accent">•</span> <span className="text-[#F5B84A]">Elevate</span></p>
-          <h1 className="mt-4 font-display text-4xl leading-tight text-ink md:text-6xl">Where would you like to <span className="text-accent">explore?</span></h1>
+          <h1 className="mt-4 font-display text-4xl leading-tight text-ink md:text-5xl">Where would you like to <span className="text-accent">explore?</span></h1>
           <p className="mt-5 text-lg font-semibold text-ink md:text-xl">You don&apos;t need the perfect question. Tell WIVVI what you&apos;re curious about and we&apos;ll help you turn it into an investigation.</p>
           <form onSubmit={start} className="mt-8">
             <label htmlFor="curious" className="font-display text-2xl text-accent">What made you wonder today?</label>
@@ -75,7 +68,7 @@ export default function Welcome() {
             </div>
           </form>
         </div>
-        <div className="mt-8 text-center"><a href="#boots" className="outline-pill bg-paper/70">Put your boots on</a></div>
+        <div className="mt-8"><a href="#boots" className="outline-pill bg-paper/80">Put your boots on</a></div>
       </div>
     </section>
 
@@ -119,16 +112,22 @@ export default function Welcome() {
     </section>
 
     <section className="mx-auto max-w-3xl px-5 pb-16">
-      <div className="card p-7 md:p-10">
+      <div className="card overflow-hidden">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/hero-boots-wide.webp" alt="" className="h-44 w-full object-cover md:h-56" loading="lazy" />
+        <div className="p-7 md:p-10">
         <p className="text-xs uppercase tracking-[.3em] text-[#F5B84A]">Featured project</p>
         <h2 className="mt-3 font-display text-3xl text-accent">The Earth Resonance Initiative</h2>
         <p className="mt-4 text-lg">Exploring possible relationships among geophysical signals, animal behaviour and environmental changes. ERI asks which patterns stand up to testing, and which can be ruled out.</p>
         <Link href="/projects#eri" className="outline-pill mt-7">Explore ERI</Link>
+        </div>
       </div>
     </section>
 
     <section className="border-t border-line bg-surface/50">
       <div className="mx-auto max-w-3xl px-5 py-16 text-center">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/researchers-globe.webp" alt="Three researchers looking at a large glowing globe of the Earth" className="mx-auto mb-8 w-64 md:w-80" loading="lazy" />
         <h2 className="font-display text-3xl text-accent">Why WIVVI exists</h2>
         <p className="mt-5 text-lg">Good questions can lead across the boundaries between subjects. WIVVI is being developed to help scientists, citizen scientists and curious minds turn questions into investigations, explore possible connections and compare evidence.</p>
         <p className="mt-4 text-lg text-muted">AI can suggest directions to explore. Scientific judgment, careful testing and openness to contradictory evidence are what make those suggestions useful.</p>
