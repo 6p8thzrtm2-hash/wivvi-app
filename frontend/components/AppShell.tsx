@@ -7,6 +7,7 @@ import GraphWorkspace from "./GraphWorkspace";
 import SearchBar from "./SearchBar";
 import SiteMenu from "./SiteMenu";
 import WivviLogo from "./WivviLogo";
+import Link from "next/link";
 import WelcomeBanner from "./WelcomeBanner";
 import type { ConnectionStatus, DiscoveryResponse, DiscoveryStats, ProgressEvent } from "../lib/types";
 
@@ -33,8 +34,10 @@ export default function AppShell({ status, result, query, running, progress, las
     <header className="z-30 grid h-16 shrink-0 grid-cols-[auto_1fr_auto] items-center gap-3 px-4 md:grid-cols-[200px_1fr_auto] md:px-6">
       <div className="flex items-center gap-1.5">
         <button className="icon-button mr-1" onClick={() => setMenuOpen(true)} aria-label="Open menu" title="Menu"><Menu className="h-4 w-4" /></button>
-        <WivviLogo className="h-7 w-7" />
-        <span className="hidden text-[15px] font-semibold tracking-[.2em] text-ink sm:inline">WIVVI</span>
+        <Link href="/" className="flex items-center gap-1.5" aria-label="WIVVI home">
+          <WivviLogo className="h-7 w-7" />
+          <span className="hidden font-display text-[15px] font-semibold tracking-[.2em] text-accent sm:inline">WIVVI</span>
+        </Link>
       </div>
       <SearchBar initialValue={query} nodes={result.graph.nodes} running={running} liveReady={ready} liveDisabledReason={liveDiscoveryProblem} onLocalSelect={onLocalFocus} onLiveSubmit={onLiveSearch} onConfigure={() => setSettingsOpen(true)} onCancel={onCancel} />
       <div className="flex items-center justify-end gap-2">
