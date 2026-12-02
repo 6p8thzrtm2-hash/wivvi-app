@@ -25,6 +25,11 @@ export default function GraphWorkspace({ result, mode, running, progress, lastRu
   const [activeDiscoveryId, setActiveDiscoveryId] = useState<string | null>(null);
   const [breadcrumb, setBreadcrumb] = useState<string[]>([]);
   const [discoveriesOpen, setDiscoveriesOpen] = useState(false);
+  useEffect(() => {
+    const open = () => setDiscoveriesOpen(true);
+    window.addEventListener("wivvi:open-discoveries", open);
+    return () => window.removeEventListener("wivvi:open-discoveries", open);
+  }, []);
   const [focusToken, setFocusToken] = useState(0);
   const [reducedMotion, setReducedMotion] = useState(false);
   const handledFocus = useRef<number | null>(null);
@@ -64,7 +69,7 @@ export default function GraphWorkspace({ result, mode, running, progress, lastRu
 
   const graphProps = { width: size.width, height: size.height, nodes: result.graph.nodes, edges: result.graph.edges, selectedNodeId, selectedEdgeId, highlightedNodes: neighborhood.nodes, highlightedEdges: neighborhood.edges, focusToken, reducedMotion, onNodeClick: selectNode, onEdgeClick: selectEdge, onBackgroundClick: clearFocus };
 
-  return <div ref={hostRef} className="relative min-h-0 flex-1 overflow-hidden bg-paper [background-image:radial-gradient(rgba(30,34,39,.07)_1px,transparent_1px)] [background-size:22px_22px]">
+  return <div ref={hostRef} className="relative min-h-0 flex-1 overflow-hidden bg-paper [background-image:radial-gradient(rgba(79,227,210,.08)_1px,transparent_1px)] [background-size:22px_22px]">
     <div className={`absolute inset-0 transition-[opacity,transform] duration-300 ease-in ${exiting ? "scale-75 opacity-0" : ""}`}>
       {size.width > 0 && size.height > 0 && (mode === "2d" ? <Graph2D {...graphProps} /> : <Graph3D {...graphProps} />)}
     </div>

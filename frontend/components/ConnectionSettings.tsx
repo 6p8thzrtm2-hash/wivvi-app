@@ -40,19 +40,19 @@ export default function ConnectionSettings({ open, status, notice, onClose, onSt
     finally { setBusy(false); }
   }
 
-  return <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#1E2227]/20 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="connection-title" onMouseDown={(event) => { if (event.target === event.currentTarget) close(); }}>
+  return <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="connection-title" onMouseDown={(event) => { if (event.target === event.currentTarget) close(); }}>
     <section className="panel w-full max-w-sm animate-spring-in p-5">
       <div className="flex items-start justify-between gap-4">
         <h2 id="connection-title" className="text-base font-semibold text-ink">{status?.connected ? "Live discovery" : "Connect SerpApi"}</h2>
         <button className="-mr-1 -mt-1 flex h-8 w-8 items-center justify-center rounded-lg text-faint transition hover:text-ink" onClick={close} aria-label="Close settings"><X className="h-4 w-4" /></button>
       </div>
       <p className="mt-1 text-[13px] leading-5 text-muted">Each search runs on your own key. It stays on the server, never in the browser.</p>
-      {notice && !status?.connected && notice !== "Connect SerpApi to enable live discovery." && <p className="mt-3 rounded-lg bg-[#F5A524]/10 px-3 py-2 text-xs leading-5 text-[#8a5a00]">{notice}</p>}
+      {notice && !status?.connected && notice !== "Connect SerpApi to enable live discovery." && <p className="mt-3 rounded-lg bg-[#F5A524]/10 px-3 py-2 text-xs leading-5 text-[#F5B84A]">{notice}</p>}
       <form className="mt-4 space-y-3" onSubmit={connect}>
         {!geminiOnly && <SecretField id="serp-key" label={status?.connected ? "Replace SerpApi key" : "SerpApi key"} hint={<a href="https://serpapi.com/manage-api-key" target="_blank" rel="noopener noreferrer" className="hover:text-accent">get one ↗</a>} value={serpKey} onChange={setSerpKey} disabled={busy} />}
         {status?.ai.mode === "user" && <SecretField id="gemini-key" label="Gemini key" hint={status.connected && !needsGemini ? "optional, current key kept" : undefined} value={geminiKey} onChange={setGeminiKey} disabled={busy} />}
         {status?.ai.mode === "unavailable" && <p className="rounded-lg bg-paper px-3 py-2 text-xs leading-5 text-muted">No AI provider is configured on this server, so discovery can&apos;t run yet.</p>}
-        {error && <p role="alert" className="animate-pop text-xs text-[#c23a50]">{error}</p>}
+        {error && <p role="alert" className="animate-pop text-xs text-[#FF7A8C]">{error}</p>}
         <button className="primary-button w-full" disabled={busy || (geminiOnly ? geminiKey.trim().length < 16 : serpKey.trim().length < 16)}>{busy ? "Validating…" : geminiOnly ? "Connect Gemini" : status?.connected ? "Replace key" : "Connect"}</button>
       </form>
       {status?.connected && <div className="mt-4 flex items-center justify-between border-t border-line pt-3">

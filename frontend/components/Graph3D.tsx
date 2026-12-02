@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useRef } from "react";
 import ForceGraph3D, { type ForceGraphMethods, type LinkObject, type NodeObject } from "react-force-graph-3d";
 import * as THREE from "three";
 import { alphaFloorForce, endpointId, gravityForce, makeGraphData, wanderForce, type ForceGraphData, type ForceLink, type ForceNode } from "../lib/graph";
-import { domainColor, INK, PAPER, withAlpha } from "../lib/palette";
+import { domainColor, INK, PAPER, TOOLTIP, withAlpha } from "../lib/palette";
 import type { GraphEdge, GraphNode } from "../lib/types";
 
 interface Props { width: number; height: number; nodes: GraphNode[]; edges: GraphEdge[]; selectedNodeId: string | null; selectedEdgeId: string | null; highlightedNodes: Set<string>; highlightedEdges: Set<string>; focusToken: number; reducedMotion: boolean; onNodeClick: (id: string) => void; onEdgeClick: (id: string) => void; onBackgroundClick: () => void; }
@@ -78,8 +78,8 @@ export default function Graph3D({ width, height, nodes, edges, selectedNodeId, s
       ref={ref} width={width} height={height} graphData={data} backgroundColor={PAPER} showNavInfo={false}
       warmupTicks={previous.current ? 0 : reducedMotion ? 70 : 20} cooldownTicks={reducedMotion ? 110 : Infinity} cooldownTime={reducedMotion ? 15000 : Infinity} d3VelocityDecay={reducedMotion ? 0.4 : 0.24}
       nodeThreeObject={nodeObject}
-      nodeLabel={(node) => `<div style="font:500 12px system-ui;color:${INK};background:#fff;border:1px solid rgba(30,34,39,.08);box-shadow:0 8px 24px -8px rgba(30,34,39,.18);padding:5px 9px;border-radius:10px">${escapeHtml(node.label)}</div>`}
-      linkColor={(link) => isActive(link) ? colorOf(link) : hasFilter ? "rgba(30,34,39,.06)" : "rgba(30,34,39,.22)"}
+      nodeLabel={(node) => `<div style="font:500 12px system-ui;color:${INK};${TOOLTIP};padding:5px 9px;border-radius:10px">${escapeHtml(node.label)}</div>`}
+      linkColor={(link) => isActive(link) ? colorOf(link) : hasFilter ? "rgba(230,242,241,.06)" : "rgba(230,242,241,.25)"}
       linkWidth={(link) => link.id === selectedEdgeId ? 1.6 : highlightedEdges.has(link.id) ? 1.1 : 0}
       linkOpacity={0.9}
       linkDirectionalParticles={(link) => isActive(link) && !reducedMotion ? 3 : 0}
@@ -88,7 +88,7 @@ export default function Graph3D({ width, height, nodes, edges, selectedNodeId, s
       linkDirectionalParticleColor={(link) => withAlpha(colorOf(link), 1)}
       linkLabel={(link) => escapeHtml(link.relation)}
       linkDirectionalArrowLength={(link) => isActive(link) ? 3.5 : 2} linkDirectionalArrowRelPos={0.7}
-      linkDirectionalArrowColor={(link) => isActive(link) ? colorOf(link) : "rgba(30,34,39,.3)"}
+      linkDirectionalArrowColor={(link) => isActive(link) ? colorOf(link) : "rgba(230,242,241,.35)"}
       onNodeClick={(node) => onNodeClick(node.id)} onLinkClick={(link) => onEdgeClick(link.id)} onBackgroundClick={onBackgroundClick}
       enableNavigationControls
     />

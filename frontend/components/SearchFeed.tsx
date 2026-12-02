@@ -43,7 +43,7 @@ export default function SearchFeed({ running, progress, lastRun, error, query }:
                 <span className="max-w-[180px] truncate">{q.query}</span>
                 {q.failed ? <X className="h-3 w-3 text-[#FF5D73]" />
                   : q.results == null ? <LoaderCircle className="h-3 w-3 animate-spin text-accent" />
-                  : <span key="n" className="inline-flex animate-pop items-center gap-0.5 rounded-full bg-[#22B573]/10 px-1.5 font-mono text-[10px] text-[#138a55]"><Check className="h-2.5 w-2.5" />{q.results}</span>}
+                  : <span key="n" className="inline-flex animate-pop items-center gap-0.5 rounded-full bg-[#22B573]/10 px-1.5 font-mono text-[10px] text-[#4ADE9A]"><Check className="h-2.5 w-2.5" />{q.results}</span>}
               </span>
             ))}
           </div>
@@ -54,7 +54,7 @@ export default function SearchFeed({ running, progress, lastRun, error, query }:
   }
 
   if (error) {
-    return <div className="pointer-events-none absolute inset-x-0 top-4 z-20 flex animate-spring-in justify-center"><span className="chip border-[#FF5D73]/30 text-[#c23a50]">{error}</span></div>;
+    return <div className="pointer-events-none absolute inset-x-0 top-4 z-20 flex animate-spring-in justify-center"><span className="chip border-[#FF5D73]/30 text-[#FF7A8C]">{error}</span></div>;
   }
 
   if (!lastRun) return null;
@@ -65,7 +65,7 @@ export default function SearchFeed({ running, progress, lastRun, error, query }:
       <button className="chip gap-2 font-medium" onClick={() => setShowNotes((v) => !v)} disabled={!notes.length}>
         <span className="h-1.5 w-1.5 rounded-full bg-[#22B573]" />
         {plural(stats.searches_used, "SerpApi search")} · {plural(stats.sources, "source")} · {plural(stats.hops_explored, "hop")}
-        {notes.length > 0 && <span className="rounded-full bg-[#F5A524]/15 px-1.5 text-[10px] text-[#a86a00]">{notes.length}</span>}
+        {notes.length > 0 && <span className="rounded-full bg-[#F5A524]/15 px-1.5 text-[10px] text-[#F5B84A]">{notes.length}</span>}
       </button>
       {showNotes && notes.map((note) => <p key={note} className="panel max-w-[460px] animate-pop px-3 py-2 text-[11px] leading-4 text-muted">{note}</p>)}
     </div>
