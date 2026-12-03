@@ -1,0 +1,267 @@
+[
+ {
+  "id": "03cb3d92-bb48-42ff-b4a8-fbec103c2daa",
+  "slug": "earthquake-occurrence",
+  "title": "Earthquake occurrence",
+  "types": [
+   "phenomenon",
+   "seismic event",
+   "geophysical event"
+  ],
+  "definition": [
+   "The occurrence of a seismically recorded event caused by a sudden release of energy within Earth, characterized by an origin time, hypocentre, magnitude, and associated ground motion. Within WIVVI, earthquake occurrence is treated as an independently measured geophysical event against which other observations may be compared; it does not imply that those observations caused or predicted the event."
+  ],
+  "aliases": [
+   "earthquake event",
+   "seismic occurrence",
+   "seismic event"
+  ],
+  "paperIds": [
+   "c81f6f32-d1d6-47ca-9b08-5483cf6a03a9",
+   "bf3852ab-4b76-4738-b7c3-2d2d76898b87",
+   "8c73887f-7481-41ed-ac1b-4744431c8dba",
+   "be6c6c1e-150c-4e80-8926-d64987dc956d",
+   "796f46ab-d168-4cdd-906a-1edfc3633391",
+   "8f40017c-de40-47b7-9c02-16e65e79ace0",
+   "d177428f-edca-48e9-a69b-c8a9c68e12e2",
+   "caa6f24f-740a-40ae-b6e7-1b60ec795de7",
+   "91fecc04-7cea-4e2d-8e01-35ab095a6e21",
+   "7126e90c-6ff4-4b12-bbca-3c91808bd530",
+   "6911c6f6-90e0-4477-9b11-1340edf899c1",
+   "8a55ea0d-2469-4880-9527-bfd3fc3c5842",
+   "352db9df-9572-4ac2-8f98-cbfd7d4d9d3a",
+   "72c53152-8a25-4143-8984-2f5f57777140",
+   "165b082e-3669-4006-9e52-e61530675e53",
+   "e7b1a4cc-eb68-47fe-b6b1-e43704f55106",
+   "f1414a9a-477d-4aa2-a472-3f908d284672"
+  ],
+  "topicIds": [
+   "891c1ebe-f560-4b90-86a6-3153d402e418",
+   "e32460ba-066c-472f-ba19-081586ea8e70",
+   "f079ba4f-0596-4ca4-b784-6f056d6163dd"
+  ],
+  "findingIds": [
+   "408ae4bd-8241-4b2c-a1a3-22755235ec9a",
+   "e138a78b-6934-4ca1-b52f-46b9dfbf7789",
+   "f5cb9710-78c6-4192-ba00-ee4a3f5d267b"
+  ]
+ },
+ {
+  "id": "1651512a-02dd-43e3-99d6-cd954f8703c1",
+  "slug": "schumann-resonance",
+  "title": "Schumann resonance",
+  "types": [
+   "phenomenon",
+   "electromagnetic resonance",
+   "atmospheric electricity"
+  ],
+  "definition": [
+   "A set of naturally occurring extremely-low-frequency electromagnetic resonances sustained primarily by global lightning activity within the conductive cavity between Earth’s surface and the lower ionosphere. The fundamental mode is commonly near 7.8 Hz, with additional higher-frequency modes whose exact frequencies and amplitudes vary with cavity and ionospheric conditions."
+  ],
+  "aliases": [
+   "Schumann resonances",
+   "SR",
+   "Earth-ionosphere cavity resonance",
+   "global electromagnetic resonance"
+  ],
+  "paperIds": [
+   "adfc320b-acbe-407d-b075-0df6f1a2587c"
+  ],
+  "topicIds": [
+   "c9ff3e0a-3ab1-44c6-bfaf-4ebea0fad716",
+   "f079ba4f-0596-4ca4-b784-6f056d6163dd"
+  ],
+  "findingIds": []
+ },
+ {
+  "id": "27b070b9-7dfb-4d20-b82b-db6a2730ad1e",
+  "slug": "electromagnetic-anomalies",
+  "title": "Electromagnetic anomalies",
+  "types": [
+   "phenomenon",
+   "measurement",
+   "environmental variable"
+  ],
+  "definition": [
+   "Departures from an expected or established baseline in measured electric fields, magnetic fields, electromagnetic emissions, geomagnetic conditions, radio-frequency propagation, or related ionospheric signals. Within WIVVI, this concept includes ground-based and satellite-recorded anomalies across frequency ranges such as ULF, ELF, and VLF. An electromagnetic anomaly may result from natural environmental variation, solar or geomagnetic activity, lightning, human technology, instrument effects, or other causes; its detection alone does not establish an earthquake precursor, predictive signal, or causal connection with seismic activity."
+  ],
+  "aliases": [
+   "EM anomalies",
+   "electromagnetic signals",
+   "geomagnetic anomalies",
+   "seismo-electromagnetic signals",
+   "pre-seismic electromagnetic anomalies",
+   "ULF anomalies",
+   "ELF anomalies",
+   "VLF anomalies",
+   "ionospheric electromagnetic disturbances"
+  ],
+  "paperIds": [
+   "8c73887f-7481-41ed-ac1b-4744431c8dba",
+   "f1414a9a-477d-4aa2-a472-3f908d284672",
+   "adfc320b-acbe-407d-b075-0df6f1a2587c"
+  ],
+  "topicIds": [
+   "f079ba4f-0596-4ca4-b784-6f056d6163dd",
+   "c9ff3e0a-3ab1-44c6-bfaf-4ebea0fad716"
+  ],
+  "findingIds": [
+   "e138a78b-6934-4ca1-b52f-46b9dfbf7789"
+  ]
+ },
+ {
+  "id": "41634c0f-0bd2-482b-9b5c-11862d86578a",
+  "slug": "bird-behavior",
+  "title": "Bird behavior",
+  "types": [
+   "organism",
+   "measurement",
+   "behavior"
+  ],
+  "definition": [
+   "Observable actions or activity patterns of individual birds or bird populations, including movement, flight, flocking, migration, vocalization, feeding, roosting, reproductive activity, and changes in their spatial or temporal distribution. Within WIVVI, bird behavior may be measured through direct observation, acoustic monitoring, tracking devices, radar, or camera systems. Behavioral change alone does not establish an earthquake precursor or causal connection with seismic activity."
+  ],
+  "aliases": [
+   "bird behavior",
+   "avian behavior",
+   "avian behaviour",
+   "bird behaviour",
+   "bird activity",
+   "avian activity",
+   "bird movement",
+   "bird vocalizations",
+   "flocking behavior",
+   "migratory behavior"
+  ],
+  "paperIds": [
+   "8a55ea0d-2469-4880-9527-bfd3fc3c5842",
+   "72c53152-8a25-4143-8984-2f5f57777140"
+  ],
+  "topicIds": [
+   "891c1ebe-f560-4b90-86a6-3153d402e418"
+  ],
+  "findingIds": []
+ },
+ {
+  "id": "49c94cb7-b641-4762-bf5e-1a9159090303",
+  "slug": "honey-bee-colony-acoustic-activity",
+  "title": "Honey-bee colony acoustic activity",
+  "types": [
+   "measurement",
+   "animal behavior",
+   "organism"
+  ],
+  "definition": [
+   "Sounds and vibrations generated within a honey-bee colony, measured using microphones, accelerometers, or other acoustic sensors and analyzed through properties such as amplitude, frequency spectrum, temporal pattern, and statistical variability. Within WIVVI, this concept includes objectively recorded changes in hive acoustics investigated in relation to environmental, biological, electromagnetic, geophysical, or other external conditions. Changes in colony acoustic activity may reflect many factors—including temperature, weather, colony health, queen status, swarming, predators, human disturbance, and equipment effects—and do not alone identify an earthquake precursor or establish a causal connection with seismic activity."
+  ],
+  "aliases": [
+   "beehive acoustic activity",
+   "hive sounds",
+   "bee noise",
+   "honey-bee acoustics",
+   "colony sound",
+   "hive vibrations",
+   "acoustic hive monitoring"
+  ],
+  "paperIds": [
+   "f1414a9a-477d-4aa2-a472-3f908d284672"
+  ],
+  "topicIds": [
+   "891c1ebe-f560-4b90-86a6-3153d402e418"
+  ],
+  "findingIds": []
+ },
+ {
+  "id": "57659bef-183e-4399-9851-72f96f1dbbf1",
+  "slug": "dairy-cow-milk-yield",
+  "title": "Dairy-cow milk yield",
+  "types": [
+   "measurement",
+   "physiological variable",
+   "animal productivity"
+  ],
+  "definition": [
+   "The quantity of milk produced by an individual dairy cow or dairy herd during a defined period, typically measured daily. Within WIVVI, this concept covers objectively recorded changes in milk yield investigated as possible physiological responses to environmental, geophysical, electromagnetic, chemical, husbandry, health, or other stressors. A change in milk yield alone does not identify its cause or constitute an earthquake precursor."
+  ],
+  "aliases": [
+   "milk production",
+   "dairy-cow milk production",
+   "bovine milk yield",
+   "daily milk yield",
+   "herd milk yield"
+  ],
+  "paperIds": [
+   "165b082e-3669-4006-9e52-e61530675e53",
+   "e7b1a4cc-eb68-47fe-b6b1-e43704f55106"
+  ],
+  "topicIds": [],
+  "findingIds": []
+ },
+ {
+  "id": "eee816ee-d975-42fa-b895-26996292170a",
+  "slug": "collective-animal-activity",
+  "title": "Collective animal activity",
+  "types": [
+   "behaviour",
+   "collective behaviour",
+   "measurement"
+  ],
+  "definition": [
+   "The combined or aggregated activity pattern of multiple animals considered as a group rather than as isolated individuals. Within WIVVI, this concept includes sensor-derived measures of movement or behavioural change across one or more species. It does not, by itself, imply that the activity is caused by an earthquake or constitutes a reliable precursor."
+  ],
+  "aliases": [
+   "group animal activity",
+   "collective behaviour",
+   "herd activity",
+   "multispecies activity",
+   "aggregated animal activity"
+  ],
+  "paperIds": [
+   "c81f6f32-d1d6-47ca-9b08-5483cf6a03a9",
+   "bf3852ab-4b76-4738-b7c3-2d2d76898b87",
+   "6911c6f6-90e0-4477-9b11-1340edf899c1",
+   "8a55ea0d-2469-4880-9527-bfd3fc3c5842",
+   "352db9df-9572-4ac2-8f98-cbfd7d4d9d3a",
+   "72c53152-8a25-4143-8984-2f5f57777140",
+   "e7b1a4cc-eb68-47fe-b6b1-e43704f55106"
+  ],
+  "topicIds": [
+   "891c1ebe-f560-4b90-86a6-3153d402e418"
+  ],
+  "findingIds": [
+   "408ae4bd-8241-4b2c-a1a3-22755235ec9a",
+   "f5cb9710-78c6-4192-ba00-ee4a3f5d267b"
+  ]
+ },
+ {
+  "id": "f23d57b7-20e6-4c36-bbfe-b531d6d4b6d3",
+  "slug": "groundwater-anomalies",
+  "title": "Groundwater anomalies",
+  "types": [
+   "environmental variable",
+   "measurement"
+  ],
+  "definition": [
+   "Departures in groundwater level, temperature, pressure, flow, or chemical composition from an established site-specific baseline, evaluated after accounting for rainfall, seasonal cycles, groundwater pumping, land use, and instrument effects."
+  ],
+  "aliases": [
+   "hydrogeochemical anomalies",
+   "groundwater-level anomalies",
+   "groundwater temperature anomalies",
+   "groundwater chemistry anomalies"
+  ],
+  "paperIds": [
+   "be6c6c1e-150c-4e80-8926-d64987dc956d",
+   "796f46ab-d168-4cdd-906a-1edfc3633391",
+   "8f40017c-de40-47b7-9c02-16e65e79ace0",
+   "d177428f-edca-48e9-a69b-c8a9c68e12e2",
+   "caa6f24f-740a-40ae-b6e7-1b60ec795de7",
+   "91fecc04-7cea-4e2d-8e01-35ab095a6e21",
+   "7126e90c-6ff4-4b12-bbca-3c91808bd530"
+  ],
+  "topicIds": [
+   "e32460ba-066c-472f-ba19-081586ea8e70"
+  ],
+  "findingIds": []
+ }
+]

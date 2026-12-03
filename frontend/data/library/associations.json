@@ -1,0 +1,229 @@
+[
+ {
+  "id": "b30929b7-da04-42c2-93bc-570b249c22fc",
+  "slug": "groundwater-anomalies-preceding-earthquake-occurrence",
+  "title": "Groundwater anomalies preceding earthquake occurrence",
+  "conceptA": "f23d57b7-20e6-4c36-bbfe-b531d6d4b6d3",
+  "conceptB": "03cb3d92-bb48-42ff-b4a8-fbec103c2daa",
+  "relationshipTypes": [
+   "reported association",
+   "temporal sequence",
+   "non-causal"
+  ],
+  "evidenceStrength": 40,
+  "novelty": 40,
+  "interdisciplinary": 80,
+  "confidence": 70,
+  "crossDomain": 65,
+  "reviewStatus": "reviewed",
+  "summary": [
+   "Some studies report changes in groundwater level, temperature, pressure, flow, or chemistry before nearby earthquakes. However, findings are inconsistent and often site-specific, while rainfall, seasonal variation, groundwater pumping, land use, and instrument effects can produce similar changes. This is therefore a reported temporal association, not evidence that groundwater anomalies reliably predict or cause earthquakes."
+  ],
+  "reviewNotes": [
+   "Evidence review includes one broad systematic compilation, six groundwater-specific observational primary papers, and one mechanistic laboratory study. The 2014 Iceland study reported chemical and isotopic changes before two earthquake sequences. Its 2024 follow-up extended the same monitoring record through 2023; a retrospective test identified the strongest of three later magnitude-5-or-greater events but missed the other two, with estimated sensitivity of 20–32%. The independent 2024 northeast India study found no unambiguous groundwater-chemistry or stable-isotope changes before the Assam magnitude 6.4 earthquake, although it detected clear coseismic and postseismic aquifer changes. The 2024 Ischia study retrospectively reported changes in selected chemical and isotopic measurements months before some events in a volcanic hydrothermal setting. The 2018 Tottori study retrospectively identified an oxygen-isotope anomaly before one magnitude 6.6 earthquake, but it relied on bottled groundwater from a single well and did not establish reproducibility or predictive value. The long-term Hayward Fault study found that much of the monitored variation was attributable to rainfall, seasonal recharge, or drought; some unexplained hydrologic and chemical changes occurred before earthquakes, but the associations were inconsistent, retrospective, and not diagnostically specific. The 2010 laboratory study demonstrated that rock fragmentation and water–rock reactions can alter dissolved-ion concentrations within hours, supporting a plausible microfracturing mechanism; however, it did not reproduce tectonic loading or test whether such changes reliably precede earthquakes in the field. Evidence Strength remains 40 because the broader geographic and methodological range, including long-term monitoring and experimental evidence, improves independence and mechanistic plausibility, while retrospective analyses, inconsistent observational results, environmental confounding, single-site evidence, and limited prospective validation prevent a stronger conclusion. This association must not be interpreted as reliable earthquake prediction or causation."
+  ],
+  "paperIds": [
+   "8c73887f-7481-41ed-ac1b-4744431c8dba",
+   "be6c6c1e-150c-4e80-8926-d64987dc956d",
+   "796f46ab-d168-4cdd-906a-1edfc3633391",
+   "8f40017c-de40-47b7-9c02-16e65e79ace0",
+   "d177428f-edca-48e9-a69b-c8a9c68e12e2",
+   "caa6f24f-740a-40ae-b6e7-1b60ec795de7",
+   "91fecc04-7cea-4e2d-8e01-35ab095a6e21",
+   "7126e90c-6ff4-4b12-bbca-3c91808bd530"
+  ],
+  "topicIds": [
+   "e32460ba-066c-472f-ba19-081586ea8e70"
+  ],
+  "findingIds": []
+ },
+ {
+  "id": "0cca8d24-0132-4d19-904c-734b0c65412f",
+  "slug": "electromagnetic-anomalies-preceding-earthquake-occurrence",
+  "title": "Electromagnetic anomalies preceding earthquake occurrence",
+  "conceptA": "27b070b9-7dfb-4d20-b82b-db6a2730ad1e",
+  "conceptB": "03cb3d92-bb48-42ff-b4a8-fbec103c2daa",
+  "relationshipTypes": [
+   "reported association",
+   "temporal sequence",
+   "non-causal"
+  ],
+  "evidenceStrength": 25,
+  "novelty": 45,
+  "interdisciplinary": 85,
+  "confidence": 80,
+  "crossDomain": 75,
+  "reviewStatus": "reviewed",
+  "summary": [
+   "Published reports describe electric, magnetic, geomagnetic, radio-propagation, and ionospheric anomalies during periods preceding some earthquakes. Proposed explanations include stress-related electrical processes in rock and coupling between the lithosphere, atmosphere, and ionosphere. However, reported signals vary across events, instruments, locations, frequencies, and analytical methods, and similar anomalies may arise from solar and geomagnetic activity, lightning, weather, human technology, data processing, or instrument effects. The available evidence therefore supports investigation of a reported temporal association but does not establish a diagnostically specific precursor, reliable forecasting method, or causal relationship."
+  ],
+  "reviewNotes": [
+   "Current evidence linked to this association consists of one broad systematic compilation, one exploratory retrospective study comparing geomagnetic and beehive-acoustic measurements around selected earthquakes, and one satellite study demonstrating observation of Schumann resonances in the ionosphere. The systematic compilation documents that electromagnetic phenomena have repeatedly been reported among proposed earthquake precursors, but the underlying reports vary substantially in signal type, measurement method, event selection, timing, and control of alternative explanations.",
+   "The exploratory physical-and-biophysical study reported changes in statistical properties of geomagnetic measurements during selected periods preceding earthquakes. However, its retrospective selection of events and analytical windows, limited controls, and absence of prospectively defined alarm criteria leave the result vulnerable to analytical flexibility and ordinary geomagnetic or environmental variation. Similarity between statistical patterns in different measurements does not by itself establish a shared earthquake-related mechanism.",
+   "The satellite Schumann-resonance paper demonstrates that global electromagnetic resonances can be observed from the ionosphere and is relevant to measurement feasibility and environmental context. It does not directly demonstrate that Schumann-resonance changes precede earthquakes or provide forecasting information.",
+   "Evidence Strength is therefore 25. The literature supports continued investigation of reported electromagnetic anomalies, but the evidence currently linked here is sparse, heterogeneous, and insufficiently prospective or independently replicated. Solar and geomagnetic activity, lightning, atmospheric conditions, human-generated interference, instrument effects, and analytical choices require rigorous control. This association must not be interpreted as an established earthquake precursor, reliable forecasting method, or causal relationship."
+  ],
+  "paperIds": [
+   "8c73887f-7481-41ed-ac1b-4744431c8dba",
+   "f1414a9a-477d-4aa2-a472-3f908d284672",
+   "adfc320b-acbe-407d-b075-0df6f1a2587c"
+  ],
+  "topicIds": [
+   "f079ba4f-0596-4ca4-b784-6f056d6163dd",
+   "c9ff3e0a-3ab1-44c6-bfaf-4ebea0fad716"
+  ],
+  "findingIds": [
+   "e138a78b-6934-4ca1-b52f-46b9dfbf7789"
+  ]
+ },
+ {
+  "id": "2de074f0-658c-4eee-9596-169117317062",
+  "slug": "collective-animal-activity-preceding-earthquake-occurrence",
+  "title": "Collective animal activity preceding earthquake occurrence",
+  "conceptA": "eee816ee-d975-42fa-b895-26996292170a",
+  "conceptB": "03cb3d92-bb48-42ff-b4a8-fbec103c2daa",
+  "relationshipTypes": [
+   "temporal sequence",
+   "reported association",
+   "non-causal"
+  ],
+  "evidenceStrength": 25,
+  "novelty": 65,
+  "interdisciplinary": 80,
+  "confidence": 85,
+  "crossDomain": 25,
+  "reviewStatus": "reviewed",
+  "summary": [
+   "The study reported elevated collective activity among monitored farm animals before some nearby earthquakes while the animals were housed in a stable. The pattern was not detected consistently while the animals grazed on pasture. This is a reported temporal association from a limited observational dataset and does not establish causation or reliable earthquake forecasting."
+  ],
+  "reviewNotes": [
+   "Current evidence includes one systematic review, five primary observational studies, and one independent statistical reanalysis. The systematic review evaluated 729 reports involving more than 130 species and 160 earthquakes, confirming that unusual pre-earthquake animal behavior has been reported widely. However, most reports were isolated and retrospective; only 14 continuous time series were identified, and these generally lacked adequate baselines, controls, predefined prediction criteria, or complete reporting of negative observations. Similarities between reported anomaly timing and foreshock timing suggest that some animals may have responded to weak seismic activity after an earthquake sequence had already begun rather than to a distinct predictive precursor.",
+   "A retrospective interview study covering seven earthquakes found a statistically significant increase in reported unusual animal behavior before one event, while four events did not show such an increase. Although the study used a standardized interview procedure and provided baseline comparisons for two earthquakes, its mixed results, retrospective design, limited controls, and susceptibility to recall and reporting bias do not establish a consistent predictive signal.",
+   "A separate 2014 study retrospectively surveyed dog and cat owners after the magnitude 9.0 Tohoku earthquake and analyzed routinely recorded dairy-cow milk yields from three facilities. Owners frequently reported restlessness and other unusual behavior, usually within one day before the earthquake. Milk production decreased during several preceding days at the facility closest to the epicenter, while the two more distant facilities did not show comparable decreases. The companion-animal results are vulnerable to recall, participation, and reporting biases, and the milk-yield finding concerns a single earthquake. The milk data also contributed to the later research program and therefore do not provide independent replication of the subsequent milk-yield analysis.",
+   "A separate study of wild mammals and birds in Yanachaga National Park, Peru, reported a marked decline in motion-triggered camera detections during approximately three weeks before the 2011 magnitude 7.0 Contamana earthquake, with no animal activity recorded during the final five to seven days. The study also reported nighttime very-low-frequency ionospheric phase disturbances beginning approximately two weeks before the earthquake and proposed stress-activated electrical processes and atmospheric ionization as a possible common mechanism. This provides an independent observation from a different ecosystem and measurement method, but it concerns only one earthquake. Camera detections can also be affected by weather, food availability, migration, reproduction, predators, ordinary movement, and equipment performance. The proposed physical mechanism remains hypothetical, and the study did not establish prospective alarm thresholds, false-alarm rates, sensitivity, specificity, or replication.",
+   "A further exploratory study analyzed statistical changes in geomagnetic measurements and acoustic noise recorded from a honey-bee hive around selected earthquakes. The authors reported changes in statistical functionals during periods preceding the events and interpreted similarities between physical and biophysical measurements as possible precursor phenomena. However, the analysis was retrospective and based on selected events and time windows, without prospectively defined alarms, independent replication, or adequate control of ordinary drivers of hive sound such as temperature, weather, colony health, queen status, swarming, human disturbance, and sensor effects. It therefore adds a novel bioacoustic measurement modality but does not establish that bees detected an earthquake-preparation process or that hive acoustics provide a reliable or seismically specific forecasting signal.",
+   "The farm-animal study reported elevated collective activity before some nearby seismic events while the animals were housed in a stable, but the relationship was not detected consistently during pasture monitoring. Its independent reanalysis found that the proposed signal did not adequately account for false alarms, missed events, or earthquake clustering and could not be distinguished convincingly from randomized anomaly timing. Because the observational study and reanalysis use the same animals, location, and earthquake sequence, they do not provide independent replication.",
+   "Evidence Strength remains 25. The additional pet-survey, milk-yield, wildlife-camera, and beehive-acoustic observations broaden the species, geographic settings, and measurement methods represented, but none provides a prospectively validated, independently replicated forecasting signal. However, the overall record remains inconsistent, dominated by retrospective or single-event analyses, vulnerable to environmental and reporting confounders, and insufficient to demonstrate a diagnostically specific or operationally useful forecasting signal. Prospective monitoring across independent locations, species, environmental conditions, and earthquake sequences—with predefined thresholds and complete reporting of successes, false alarms, and missed events—is required. This association must not be interpreted as established earthquake prediction or causation."
+  ],
+  "paperIds": [
+   "c81f6f32-d1d6-47ca-9b08-5483cf6a03a9",
+   "bf3852ab-4b76-4738-b7c3-2d2d76898b87",
+   "6911c6f6-90e0-4477-9b11-1340edf899c1",
+   "8a55ea0d-2469-4880-9527-bfd3fc3c5842",
+   "352db9df-9572-4ac2-8f98-cbfd7d4d9d3a",
+   "72c53152-8a25-4143-8984-2f5f57777140",
+   "e7b1a4cc-eb68-47fe-b6b1-e43704f55106",
+   "f1414a9a-477d-4aa2-a472-3f908d284672"
+  ],
+  "topicIds": [
+   "891c1ebe-f560-4b90-86a6-3153d402e418"
+  ],
+  "findingIds": [
+   "408ae4bd-8241-4b2c-a1a3-22755235ec9a",
+   "f5cb9710-78c6-4192-ba00-ee4a3f5d267b"
+  ]
+ },
+ {
+  "id": "a38f24d1-5c3a-46d9-830c-1e2b2f556164",
+  "slug": "bird-behavior-preceding-earthquake-occurrence",
+  "title": "Bird behavior preceding earthquake occurrence",
+  "conceptA": "41634c0f-0bd2-482b-9b5c-11862d86578a",
+  "conceptB": "03cb3d92-bb48-42ff-b4a8-fbec103c2daa",
+  "relationshipTypes": [
+   "reported association",
+   "temporal sequence",
+   "non-causal"
+  ],
+  "evidenceStrength": 20,
+  "novelty": 55,
+  "interdisciplinary": 80,
+  "confidence": 85,
+  "crossDomain": 25,
+  "reviewStatus": "reviewed",
+  "summary": [
+   "A camera-trap study in the Peruvian Andes reported a decline in recorded terrestrial mammal and bird activity during the weeks preceding one magnitude 7.0 earthquake, with no animal activity recorded during the final five to seven days. A broader systematic review found that unusual pre-earthquake behavior has been reported across many animal species, including birds, but most reports were retrospective, anecdotal, or lacked adequate baseline observations and controls. Bird detections may also vary because of weather, food availability, migration, breeding, predators, human activity, and equipment performance. The available evidence therefore supports investigation of a reported temporal association but does not establish that bird behavior reliably predicts or is caused by earthquakes."
+  ],
+  "reviewNotes": [
+   "Current evidence linked to this association consists of one broad systematic review and one single-event camera-trap study. The 2018 review assessed 729 reports involving more than 130 animal species and 160 earthquakes, but found only 14 continuous time series. Most reports were retrospective or anecdotal and lacked adequate baselines, controls, predefined prediction criteria, or complete reporting of negative observations. It does not provide prospective validation of bird behavior as an earthquake-warning method.",
+   "The Peruvian Andes study used motion-triggered cameras and reported a marked decline in terrestrial mammal and bird detections during approximately three weeks before the 2011 magnitude 7.0 Contamana earthquake, with no animal activity recorded during the final five to seven days. However, the observations concerned one location and one earthquake, and the bird-specific contribution was not established separately from the broader animal pattern. Camera detections can also be affected by weather, food availability, migration, reproduction, predators, ordinary movement, human disturbance, and equipment performance.",
+   "Evidence Strength is therefore 20. Prospective monitoring across independent locations and earthquake sequences—with species-specific analyses, predefined thresholds, environmental controls, and complete reporting of successes, false alarms, and missed events—is required. This association must not be interpreted as established earthquake prediction or causation."
+  ],
+  "paperIds": [
+   "8a55ea0d-2469-4880-9527-bfd3fc3c5842",
+   "72c53152-8a25-4143-8984-2f5f57777140"
+  ],
+  "topicIds": [
+   "891c1ebe-f560-4b90-86a6-3153d402e418"
+  ],
+  "findingIds": []
+ },
+ {
+  "id": "d7b16a12-c016-4575-ac3f-2806a827ba65",
+  "slug": "dairy-cow-milk-yield-changes-preceding-earthquake-occurrence",
+  "title": "Dairy-cow milk-yield changes preceding earthquake occurrence",
+  "conceptA": "57659bef-183e-4399-9851-72f96f1dbbf1",
+  "conceptB": "03cb3d92-bb48-42ff-b4a8-fbec103c2daa",
+  "relationshipTypes": [
+   "temporal sequence",
+   "reported association",
+   "non-causal"
+  ],
+  "evidenceStrength": 20,
+  "novelty": 75,
+  "interdisciplinary": 85,
+  "confidence": 90,
+  "crossDomain": 45,
+  "reviewStatus": "reviewed",
+  "summary": [
+   "An observational time-series study reported that dairy-cow milk yields varied systematically before a selected set of nearby earthquakes, including a negative association approximately three weeks before the event dates. Milk yield is an objective, routinely collected physiological and productivity measure, but it is influenced by many non-seismic factors. Current evidence supports a reported temporal association only and does not establish causation or reliable earthquake forecasting."
+  ],
+  "reviewNotes": [
+   "Current evidence comprises two related publications rather than two independent studies. The 2014 study retrospectively examined dairy-cow milk yields around the magnitude 9.0 Tohoku earthquake using records from three facilities. It reported reduced milk production during several days before the earthquake at the facility closest to the epicenter, approximately 340 km away, while the two more distant facilities did not show comparable decreases.",
+   "The 2017 study extended the analysis using one year of daily milk-yield records and ten selected earthquakes. Cross-correlation analysis reported a negative association approximately three weeks before the earthquake dates, followed by a positive association about one and a half weeks beforehand. It also reported that VLF/LF radio-propagation anomalies occurred later than the milk-yield decreases.",
+   "Routinely recorded quantitative production data provide a methodological advantage over retrospective reports of unusual behavior. However, the two publications are connected through the same research program and underlying milk-yield observations and therefore do not constitute independent replication. The evidence remains limited to one farm-year, a small number of selected earthquakes, and retrospective analysis without an independent validation dataset or prospectively declared alarm rule. Milk yield is affected by lactation, pregnancy, health, feed, weather, husbandry, and farm operations. Cross-correlation across multiple time lags can also produce chance associations unless multiplicity, autocorrelation, and analytical choices are rigorously controlled.",
+   "Evidence Strength remains 20 because the association is based on quantitative data and was examined across multiple earthquakes, but it remains unreplicated and vulnerable to confounding and analytical flexibility. This association should be treated as a candidate research question, not an established precursor, causal relationship, or reliable earthquake-prediction method."
+  ],
+  "paperIds": [
+   "165b082e-3669-4006-9e52-e61530675e53",
+   "e7b1a4cc-eb68-47fe-b6b1-e43704f55106"
+  ],
+  "topicIds": [
+   "891c1ebe-f560-4b90-86a6-3153d402e418"
+  ],
+  "findingIds": []
+ },
+ {
+  "id": "d18f5d49-39e4-4de9-91a5-d50cfd7c0b18",
+  "slug": "honey-bee-colony-acoustic-changes-preceding-earthquake-occurrence",
+  "title": "Honey-bee colony acoustic changes preceding earthquake occurrence",
+  "conceptA": "49c94cb7-b641-4762-bf5e-1a9159090303",
+  "conceptB": "03cb3d92-bb48-42ff-b4a8-fbec103c2daa",
+  "relationshipTypes": [
+   "temporal sequence",
+   "reported association",
+   "non-causal"
+  ],
+  "evidenceStrength": 10,
+  "novelty": 88,
+  "interdisciplinary": 90,
+  "confidence": 90,
+  "crossDomain": 78,
+  "reviewStatus": "reviewed",
+  "summary": [
+   "A retrospective study reported changes in statistical properties of acoustic noise recorded within a honey-bee hive during selected periods preceding earthquakes. The authors compared these changes with patterns derived from geomagnetic measurements and interpreted their temporal organization as possible precursor behavior. However, hive acoustics respond to numerous biological, environmental, and operational influences, and the study did not demonstrate that the bees detected an earthquake-preparation process. The evidence presently supports only a reported temporal association and does not establish causation, seismic specificity, or reliable earthquake forecasting."
+  ],
+  "reviewNotes": [
+   "Current evidence consists of one peer-reviewed exploratory study that retrospectively analyzed statistical changes in geomagnetic measurements and acoustic noise recorded from a beehive around selected earthquakes. The reported temporal patterns make this a legitimate candidate association for further investigation, but they do not establish that honey bees detected an earthquake-preparation process or that hive acoustics provide a specific forecasting signal.",
+   "Evidence Strength is 10 because the evidence base is limited to a selected retrospective analysis without independent replication, prospective alarm criteria, blinded testing, or reporting of sensitivity, specificity, false alarms, and missed events. Hive sounds are affected by numerous non-seismic variables, including temperature, weather, daily and seasonal cycles, colony population, queen status, health, swarming, predators, beekeeper activity, microphone placement, and equipment performance. These influences were not controlled sufficiently to establish seismic specificity.",
+   "A meaningful test would require continuous synchronized monitoring of multiple hives and control sites, standardized acoustic and environmental sensors, predefined signal-processing procedures and alarm thresholds, blinded prospective evaluation, and complete reporting during both earthquake and non-earthquake periods. The association should therefore be treated as an interesting but highly preliminary research question, not as evidence of established earthquake prediction or causation."
+  ],
+  "paperIds": [
+   "72c53152-8a25-4143-8984-2f5f57777140",
+   "f1414a9a-477d-4aa2-a472-3f908d284672"
+  ],
+  "topicIds": [
+   "891c1ebe-f560-4b90-86a6-3153d402e418"
+  ],
+  "findingIds": []
+ }
+]

@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { TextPage } from "../../components/PageShell";
+import { eri, pickAssociations, pickFindings, pickInvestigations } from "../../lib/library";
 
 export const metadata: Metadata = { title: "Projects — WIVVI" };
 
 const OTHER_PROJECTS = [
   { title: "Discovery Engine", tag: "Connecting minds", status: "Active", text: "The search and discovery map at the heart of WIVVI. Ask a question, and it maps the concepts and connections it finds in published sources.", href: "/discover", link: "Open the discovery map" },
   { title: "Community Observatory", tag: "Inspiring curiosity", status: "Planned", text: "A place to share observations and questions from everyday life, so they can become investigations.", href: null, link: null },
-  { title: "Open Research Library", tag: "Sharing insights", status: "Planned", text: "A library of the papers behind WIVVI's concepts and connections, each with a plain summary, its key findings and its limitations.", href: null, link: null },
+  { title: "Open Research Library", tag: "Sharing insights", status: "Active", text: "A library of the papers behind WIVVI's concepts and connections, each with a plain summary, its key findings and its limitations.", href: "/evidence", link: "Browse the Evidence Library" },
 ];
 
 export default function Projects() {
@@ -23,23 +24,23 @@ export default function Projects() {
       <p>Its initial focus is earthquake-related phenomena, including whether combinations of signals such as seismic activity, ULF/ELF electromagnetic variation, groundwater changes and animal behaviour contain reproducible information that could contribute to earthquake early warning.</p>
       <p>ERI uses an interdisciplinary, evidence-led approach in which proposed relationships are tested against published research, alternative explanations, negative findings and appropriate controls.</p>
       <p>More exploratory hypotheses, including possible relationships involving resonance, mineralogy and electromagnetic coupling, are treated as hypotheses to be tested rather than established mechanisms.</p>
-      <h3>Questions ERI is looking at</h3>
-      <ul>
-        <li>Do changes in groundwater level, temperature or chemistry reliably precede nearby earthquakes, after allowing for rainfall, the seasons and groundwater pumping?</li>
-        <li>Do combined changes in animal behaviour, groundwater chemistry and ULF electromagnetic activity improve short-term forecasting compared with seismic data alone?</li>
-        <li>Do synchronized changes in migratory bird calls and local magnetic-field measurements precede earthquakes more reliably than either signal alone?</li>
-      </ul>
+      <h3>Investigations</h3>
+      <ul>{pickInvestigations(eri.investigationIds).map((i) => <li key={i.id}><Link href={`/investigations/${i.slug}`}>{i.title}</Link></li>)}</ul>
+      <h3>Findings and evidence</h3>
+      <ul>{pickFindings(eri.findingIds).map((f) => <li key={f.id}><Link href={`/discoveries#${f.slug}`}>{f.title}</Link></li>)}</ul>
+      <h3>Connected ideas</h3>
+      <ul>{pickAssociations(eri.associationIds).map((a) => <li key={a.id}><Link href={`/associations/${a.slug}`}>{a.title}</Link> <span className="text-faint">(evidence strength {a.evidenceStrength}/100)</span></li>)}</ul>
       <p className="text-sm text-muted">The findings so far come mostly from a small number of studies, and none of them shows that earthquakes can be predicted. ERI&apos;s aim is to find out which patterns hold up when they are tested properly.</p>
       </div>
     </section>
 
     <h2>Other investigations</h2>
     <div className="grid gap-5 sm:grid-cols-2">
-      {[{ img: "/images/whale-hydrophone.webp", alt: "A humpback whale singing near an underwater microphone", title: "Whale song and ocean temperature", q: "Can whale-song patterns and ocean temperature data reveal changes in marine ecosystems before population declines become visible?" },
-        { img: "/images/forest-sensors.webp", alt: "Sensors on a tree trunk and in the forest floor, with roots and fungal threads below", title: "Fungal signals and drought", q: "Can fungal electrical activity and tree sap flow reveal drought stress before visible symptoms appear?" }].map((item) => <section key={item.title} className="card overflow-hidden">
+      {[{ img: "/images/whale-hydrophone.webp", alt: "A humpback whale singing near an underwater microphone", title: "Whale song and ocean temperature", href: "/investigations/whale-songs-as-early-indicators-of-ocean-change", q: "Can whale-song patterns and ocean temperature data reveal changes in marine ecosystems before population declines become visible?" },
+        { img: "/images/forest-sensors.webp", alt: "Sensors on a tree trunk and in the forest floor, with roots and fungal threads below", title: "Fungal signals and drought", href: "/investigations/fungal-electrical-signals-and-sap-flow-as-early-drought-indicators", q: "Can fungal electrical activity and tree sap flow reveal drought stress before visible symptoms appear?" }].map((item) => <section key={item.title} className="card overflow-hidden">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={item.img} alt={item.alt} className="h-40 w-full object-cover" loading="lazy" />
-        <div className="p-5"><h3 style={{ marginTop: 0 }}>{item.title}</h3><p className="text-muted" style={{ marginBottom: 0 }}>{item.q}</p></div>
+        <div className="p-5"><h3 style={{ marginTop: 0 }}>{item.title}</h3><p className="text-muted">{item.q}</p><p style={{ marginBottom: 0 }}><Link href={item.href}>Read the investigation →</Link></p></div>
       </section>)}
     </div>
 

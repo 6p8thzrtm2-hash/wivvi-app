@@ -13,11 +13,17 @@ interface MenuGroup { label: string; links: MenuLink[]; }
 /** The grouped menu from the original wivvi site: Home, Explore, Participate, About. */
 const GROUPS: MenuGroup[] = [
   { label: "Explore", links: [
-    { label: "Discovery map", note: "Connected ideas", href: "/discover" },
+    { label: "Discoveries", note: "Study findings", href: "/discoveries" },
+    { label: "Evidence", note: "Published sources", href: "/evidence" },
+    { label: "Concepts", note: "Research topics", href: "/concepts" },
+    { label: "Connected ideas", note: "Associations", href: "/associations" },
     { label: "Projects", note: "In-depth investigations", href: "/projects" },
+    { label: "Discovery map", note: "Explore connections", href: "/discover" },
   ] },
   { label: "Participate", links: [
     { label: "New Investigation", note: "Ask WIVVI", href: "/discover" },
+    { label: "Approved", note: "Public results", href: "/investigations" },
+    { label: "Weekly question", note: "This week's puzzle", href: "/weekly" },
   ] },
   { label: "About", links: [
     { label: "About WIVVI", note: "Why WIVVI exists", href: "/about" },

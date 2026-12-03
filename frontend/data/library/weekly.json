@@ -1,0 +1,67 @@
+[
+ {
+  "question": "Do transient atmospheric ionization events from lightning strikes modify airborne odorant chemistry and plume structure, thereby altering insects' olfactory navigation and foraging success?",
+  "why": "Lightning-driven ion chemistry can change volatile lifetimes and plume dispersion, potentially affecting pollinator and pest behavior. Investigating this uncertain link could reveal a novel intersection of atmospheric physics, chemical ecology and insect navigation with ecological and agricultural implications.",
+  "date": "2026-11-28"
+ },
+ {
+  "question": "How do lunar-driven tidal fluctuations in coastal groundwater influence wetland methane emissions and nocturnal insect predator foraging, potentially altering local carbon fluxes and food-web interactions?",
+  "why": "Linking hydrology, biogeochemistry and animal behaviour could reveal hidden drivers of methane release and trophic dynamics in coastal wetlands. Understanding timing and mechanisms is uncertain but could improve carbon budgets and biodiversity management.",
+  "date": "2026-11-21"
+ },
+ {
+  "question": "How does electrostatic charge on airborne pollen particles influence their atmospheric transport and deposition patterns, and consequently urban allergy exposure and plant cross-pollination rates?",
+  "why": "Electrostatic charges can alter particle trajectories and surface adherence, potentially changing where pollen settles and whom it affects. Investigating this links physics, ecology and public health, but atmospheric complexity means outcomes are uncertain and context-dependent.",
+  "date": "2026-11-14"
+ },
+ {
+  "question": "How do episodic wildfire smoke aerosols' chemical composition and particle size alter airborne microbial community survival and ice-nucleating activity, thereby influencing regional cloud formation and precipitation patterns?",
+  "why": "Wildfires are rising globally; smoke particles could change which microbes persist and seed clouds, affecting rainfall and climate feedbacks. Investigating this could improve weather and climate models, though cause–effect links remain uncertain.",
+  "date": "2026-11-07"
+ },
+ {
+  "question": "How do plant electrical signals triggered by herbivore damage interact with changes in root-associated microbial volatile emissions to influence soil nematode foraging and population dynamics?",
+  "why": "Plants, microbes and nematodes form tightly linked networks; electrical signaling may rapidly alter root chemistry and microbial volatiles, potentially modifying nematode behavior and soil health. Investigating could reveal mechanisms linking aboveground herbivory to belowground community and ecosystem processes, though outcomes are uncertain.",
+  "date": "2026-10-31"
+ },
+ {
+  "question": "How do seasonal soil moisture and mineral composition alter floral scent chemistry and pollinators' neural odor encoding, affecting foraging choices?",
+  "why": "Soil-driven changes in plant volatiles may shift pollinator perception and behavior, but neural and ecological links are uncertain. Investigating this could reveal abiotic controls on pollination, informing crop management and biodiversity resilience under climate variability.",
+  "date": "2026-10-24"
+ },
+ {
+  "question": "Can urban night-time light spectra and intensity alter nocturnal insect immune responses, changing their pathogen loads and subsequent disease transmission risk to urban birds?",
+  "why": "Artificial night lighting is widespread and alters insect behavior and physiology; if light spectra or intensity modify insect immune function and pathogen loads, they could shift disease risk for urban birds. This is unexplored and outcomes are uncertain.",
+  "date": "2026-10-17"
+ },
+ {
+  "question": "How do glacier melt-induced shifts in freshwater turbidity and temperature alter lake microbial community metabolism and subsequent greenhouse gas emissions?",
+  "why": "Glacial retreat changes water clarity and warming, which may shift microbial food webs and CO2/CH4 release. Quantifying these links is important for regional carbon budgets and climate feedbacks, but microbial responses remain poorly constrained.",
+  "date": "2026-10-10"
+ },
+ {
+  "question": "How might the acoustic communication of dolphins influence their social structures and the distribution of marine resources in changing ocean environments?",
+  "why": "Investigating this connection could reveal how social behaviors adapt to environmental changes, potentially impacting marine ecosystems and conservation strategies.",
+  "date": "2026-10-10"
+ },
+ {
+  "question": "Do chronic low-frequency seismic vibrations from human activities alter soil arthropod movement patterns and thus affect soil carbon turnover rates?",
+  "why": "Soil arthropods drive decomposition and carbon cycling; vibrations could change their behavior and ecosystem function. Investigating measurable movement and carbon fluxes could reveal links between human-induced vibrations and soil carbon dynamics, though causal pathways remain uncertain.",
+  "date": "2026-10-03"
+ },
+ {
+  "question": "Do microplastic-bound chemical additives change pollinators' neural activity and foraging choices, altering plant-pollinator interactions?",
+  "why": "If additives leach from microplastics, they might affect insect nervous systems and foraging, potentially changing pollination and ecosystem services. Experiments can test exposure, neural responses, and pollination outcomes, though effects likely vary by species and concentration.",
+  "date": "2026-09-26"
+ },
+ {
+  "question": "Do low-frequency urban electromagnetic fields alter birds' magnetic navigation accuracy and corresponding neural activity during migration?",
+  "why": "If common urban EM noise disrupts birds' magnetoreception, it could affect migration success and ecosystems; targeted field and lab studies are needed because current evidence is limited and uncertain.",
+  "date": "2026-09-19"
+ },
+ {
+  "question": "How do changes in ocean temperature affect the migratory patterns of marine animals and the chemical composition of seawater?",
+  "why": "Investigating this connection could reveal insights into climate change impacts on marine ecosystems, helping us understand the interplay between temperature, animal behavior, and chemical processes.",
+  "date": "2026-09-18"
+ }
+]

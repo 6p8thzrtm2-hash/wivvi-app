@@ -7,11 +7,12 @@ import { ArrowRight, ChevronRight } from "lucide-react";
 import PageShell from "../components/PageShell";
 
 const CARDS = [
-  { kicker: "Learn", title: "Understand what's known", button: "About WIVVI", href: "/about" },
+  { kicker: "Learn", title: "Understand what's known", button: "Explore knowledge", href: "/concepts" },
   { kicker: "Ask", title: "Investigate your question", button: "Start investigating", href: "/discover" },
-  { kicker: "Discover", title: "Explore possible connections", button: "Open the discovery map", href: "/discover" },
+  { kicker: "Discover", title: "Explore possible connections", button: "Explore discoveries", href: "/discoveries" },
   { kicker: "Projects", title: "Follow in-depth investigations", button: "View projects", href: "/projects" },
-  { kicker: "Evidence", title: "Explore the research behind the ideas", button: "Coming soon", href: null },
+  { kicker: "Participate", title: "See what others have asked", button: "Approved investigations", href: "/investigations" },
+  { kicker: "Evidence", title: "Explore the research behind the ideas", button: "Browse the library", href: "/evidence" },
 ];
 
 const BOOT_STEPS = [

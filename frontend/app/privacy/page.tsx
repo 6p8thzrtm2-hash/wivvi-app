@@ -32,6 +32,9 @@ export default function Privacy() {
     <h2>Cookies</h2>
     <p>WIVVI uses one cookie, and only after you connect a SerpApi key: a session cookie that links your browser to your encrypted key on the server. It cannot be read by scripts on the page and it expires when your session ends. WIVVI does not use advertising or analytics cookies.</p>
 
+    <h2>Approved investigations</h2>
+    <p>Some investigations submitted on the earlier version of WIVVI were approved for public sharing and are shown on the <Link href="/investigations">Approved investigations</Link> page. Only the research question and WIVVI&apos;s analysis are shown. No names or email addresses are published. If you would like an investigation you submitted removed, please <Link href="/contact">contact us</Link>.</p>
+
     <h2>Contact messages</h2>
     <p>If you send a message through the <Link href="/contact">contact form</Link>, we receive your name, email address and message. They are stored by Netlify, which hosts the website, and are used only to reply to you. You can ask us to delete them at any time.</p>
 

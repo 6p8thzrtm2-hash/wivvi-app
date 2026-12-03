@@ -1,0 +1,1253 @@
+[
+ {
+  "id": "905d9813-0439-21b6-10a3-f158cf83632c",
+  "slug": "origins-of-lingering-smoke-aroma-after-wine",
+  "title": "Origins of Lingering Smoke Aroma After Wine",
+  "question": "After drinking wine made from smoke-exposed grapes, to what extent is the lingering smoky aroma/flavor due to free volatile smoke-derived compounds persisting in the oral cavity versus enzymatic or chemical release of smoke-related compounds from glycosylated (sugar-bound) precursors in saliva or oral tissues?",
+  "date": "2026-11-02",
+  "areas": [
+   "Chemistry",
+   "Biology",
+   "Medicine & Health",
+   "Neuroscience",
+   "Earth & Environmental Sciences"
+  ],
+  "sources": [
+   "Peer-reviewed papers",
+   "Government databases",
+   "Satellite observations",
+   "Community observations"
+  ],
+  "depth": "Compare competing hypotheses",
+  "assessment": [
+   "Leading hypothesis: The persistent smoky sensation is mainly caused by free volatile smoke-derived phenols retained in the oral cavity and retronasal pathway. Alternative hypothesis: Glycosylated (non-volatile) smoke-derived precursors are enzymatically or chemically cleaved in saliva or oral tissues and release volatile phenols over time. Distinguishing test: Time-course headspace analysis of saliva and retronasal odor perception with/without glycosidase inhibitors and enzymatic assays."
+  ],
+  "concepts": [
+   "volatilized phenolic compounds",
+   "glycosylated smoke precursors",
+   "salivary glycosidase activity",
+   "oral mucosal adsorption"
+  ],
+  "novelty": 40,
+  "confidence": 85,
+  "relationship": [
+   "Temporal changes in salivary free phenol concentrations should predict perceived smoky intensity during and after wine rinsing."
+  ],
+  "fields": [
+   "Chemistry",
+   "Biology",
+   "Neuroscience",
+   "Medicine & Health",
+   "Earth & Environmental Sciences"
+  ],
+  "overlap": [
+   "Analytical chemistry of phenolics intersects sensory neuroscience of retronasal aroma perception."
+  ],
+  "fingerprint": [
+   {
+    "domain": "Chemistry",
+    "score": 32
+   },
+   {
+    "domain": "Biology",
+    "score": 26
+   },
+   {
+    "domain": "Medicine & Health",
+    "score": 16
+   },
+   {
+    "domain": "Neuroscience",
+    "score": 14
+   },
+   {
+    "domain": "Earth & Environmental Sciences",
+    "score": 12
+   }
+  ],
+  "projectIds": [],
+  "review": {
+   "completedAt": "2026-11-02",
+   "blocks": [
+    {
+     "h": "Summary question"
+    },
+    {
+     "p": "After drinking wine made from smoke-exposed grapes, to what extent is the lingering smoky aroma/flavor due to (A) free volatile smoke-derived compounds physically persisting/retained in the oral cavity versus (B) enzymatic or chemical release of smoke-related volatile compounds from glycosylated (sugar‑bound) precursors by saliva, oral tissues or oral microbiota?"
+    },
+    {
+     "h": "Short answer"
+    },
+    {
+     "p": "Both mechanisms contribute: free smoke-derived volatile phenols present in wine can persist in the mouth and directly produce smoky retronasal perception, and glycosylated (bound) volatile‑phenol precursors present in grapes/wine can be hydrolysed in‑mouth by human salivary enzymes and oral microbiota to release odour‑active aglycones during tasting. The literature demonstrates that in‑mouth hydrolysis can occur within the timeframe of tasting and is a significant pathway for perception of smoke aroma, but I did not find studies that quantitatively partition the relative proportion of lingering smoke aroma arising from retained free volatiles versus in‑mouth enzymatic release during normal consumption (this specific quantitative partition remains unverified by this limited search). [1]"
+    },
+    {
+     "h": "Findings from the literature (evidence)"
+    },
+    {
+     "p": "- Smoke exposure leads to two relevant chemical states in grapes and wine: (1) free volatile phenols (e.g., guaiacol, 4‑methylguaiacol, cresols, syringol) that are directly odour‑active, and (2) glycosylated (mono‑ and di‑saccharide) conjugates of those same phenols that are odourless until hydrolysed. Multiple studies characterize the identities and elevated concentrations of both free phenols and volatile‑phenol glycosides in smoke‑exposed grapes and wines. [1]"
+    },
+    {
+     "p": "- Glycosides form quickly in berries (on‑vine and post‑harvest) and can survive crushing, fermentation and storage; they are therefore present in finished wines as an “aroma reserve” that can be later converted to free volatile phenols. Several peer‑reviewed full‑text studies (including controlled exposure and winemaking experiments) document the occurrence and stability of VP‑glycosides and report increases in free VPs during fermentation/ageing attributable to hydrolysis of bound forms. (Full text available.) [2]"
+    },
+    {
+     "p": "- In‑mouth enzymatic hydrolysis: human saliva and oral microbiota possess glycosidase (notably β‑glucosidase) activity capable of rapidly hydrolysing glycosides and liberating volatile aglycones within the timeframe of tasting. Ex‑vivo and in‑mouth studies demonstrate release of varietal aroma compounds from grape/wine glycosides after contact with saliva, and sensory/descriptive work links in‑mouth release to retronasal perception of smoke and other aroma classes. Several full‑text experimental studies and reviews report that saliva (and bacteria in the oral cavity) can release odorants from glycosides, that interindividual variability is large, and that release can be rapid enough to affect immediate retronasal perception. [3]"
+    },
+    {
+     "p": "- Chemical/physical factors that affect in‑mouth release: matrix conditions (pH, ethanol, sugar), wine phenolics, and inhibitory effects (e.g., some mouthwashes, ethanol/glucose) modify glycosidase activity and thereby influence in‑mouth hydrolysis rates. Yeast and storage hydrolysis operate on different timescales and can be inhibited by matrix constituents; in‑mouth enzymes operate under oral conditions and are influenced by personal physiology and microbiota composition. [2]"
+    },
+    {
+     "h": "Conflicting evidence and null findings"
+    },
+    {
+     "p": "- While many studies show that oral enzymes/microbiota can release odourants from glycosides, variability across individuals and experiments is repeatedly reported; some individuals’ saliva or microbiota produce little measurable release under the tested conditions. This introduces uncertainty about how universal or dominant the in‑mouth pathway is for any single taster. (Full texts and ex‑vivo reports document interindividual differences.) [4]"
+    },
+    {
+     "p": "- Direct comparisons of the sensory impact of pre‑existing free volatile phenols versus in‑mouth release from glycosides show both can contribute to smoky perception, but the literature lacks controlled, quantified partitioning experiments that measure, during realistic tasting, the fraction of retronasal smoke intensity attributable to residual free VPs versus newly liberated aglycones. A number of reviews and empirical studies note the difficulty of predicting sensory outcome from compositional data and call out this gap. [5]"
+    },
+    {
+     "h": "Limitations in the current evidence base"
+    },
+    {
+     "p": "- Absence of direct quantitative partitioning: I did not locate published studies that quantify, under realistic tasting conditions, the relative contributions (percentages or concentrations over time) of retained free volatiles vs. in‑mouth hydrolysis products to the immediate and lingering smoky aroma. Existing evidence shows each mechanism occurs, but a head‑to‑head time‑resolved mass‑balance/sensory correlation study is lacking."
+    },
+    {
+     "p": "- Many in‑mouth demonstrations are ex‑vivo (saliva incubations) or small‑n sensory panels; these prove mechanistic plausibility and show interindividual variance but may not capture the dynamics of real consumption (swallowing, breathing, mucosal adsorption, salivary flow). Where full texts are available I have cited them explicitly; some reports rely on abstracts or review summaries for contextual points. [3]"
+    },
+    {
+     "p": "- Complexity of the wine matrix and oral environment: inhibitors (ethanol, glucose, phenolics), enzymatic sequences required to hydrolyse disaccharide glycosides, and interactions with mucosa complicate extrapolation from in‑vitro enzyme assays to sensory outcome. [2]"
+    },
+    {
+     "h": "What would strengthen the case (useful next tests)"
+    },
+    {
+     "p": "- A controlled, time‑resolved human study that combines (a) measuring free VP concentration in expectorated/retained oral fluid over seconds–minutes after sipping, (b) quantifying VP release from glycosides in the same oral fluid (using enzyme‑selective tracers or isotope‑labelled glycosides), and (c) simultaneous retronasal sensory ratings. Isotope‑labelled glycosides (label on the phenolic moiety) would let researchers distinguish pre‑existing free VPs from aglycones produced in the mouth."
+    },
+    {
+     "p": "- Larger panels to quantify interindividual variability and to correlate oral microbiome composition/β‑glucosidase activity and salivary enzyme levels (GBA3 expression or bacterial glycosidases) with measured in‑mouth release and sensory persistence."
+    },
+    {
+     "p": "- Experiments testing matrix effects (varying ethanol, pH, sugar, tannins) and oral inhibitors (antimicrobials, saliva flow modulation) to determine conditions that favor physical retention vs. enzymatic release."
+    },
+    {
+     "h": "Conclusions and uncertainty"
+    },
+    {
+     "p": "Smoke-exposed wine can contain free phenols that contribute smoky aromas [1]. During tasting, sugar-bound compounds can also release smoky phenols in the mouth [3]. The studies reviewed here do not establish how much each route contributes to the lingering flavor after a sip."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Uptake and Glycosylation of Smoke-Derived Volatile Phenols by Cabernet Sauvignon Grapes and Their Subsequent Fate during Winemaking",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7464031/"
+    },
+    {
+     "title": "Glycosidically-Bound Volatile Phenols Linked to Smoke Taint: Stability during Fermentation with Different Yeasts and in Finished Wine - PMC",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8347507/"
+    },
+    {
+     "title": "Determination of the Importance of In-Mouth Release of Volatile Phenol Glycoconjugates to the Flavor of Smoke-Tainted Wines | Journal of Agricultural and Food Chemistry | ACS Publications",
+     "url": "https://pubs.acs.org/doi/abs/10.1021/jf405327s"
+    },
+    {
+     "title": "Unlocking Flavor Potential Using Microbial β-Glucosidases in Food Processing - PMC",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10742834/"
+    },
+    {
+     "title": "Review of smoke taint in wine: smokederived volatile phenols and their glycosidic metabolites in grapes and vines as biomarkers for smoke exposure and their role in the sensory perception of smoke taint",
+     "url": "https://www.wineaustralia.com/getmedia/07c52619-2f6a-44a6-8502-2a67f238abd7/Krstic_et_al-2015-Australian_Journal_of_Grape_and_Wine_Research.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "id": "c32a7e05-cf0b-9e11-ed01-094088fe6e08",
+  "slug": "explanations-and-predictions-for-no-verified-extraterrestrial-contact",
+  "title": "Explanations and Predictions for No Verified Extraterrestrial Contact",
+  "question": "What scientific explanations and observable predictions can account for the absence of confirmed, verifiable contact between Earth and extraterrestrial civilizations to date?",
+  "date": "2026-10-30",
+  "areas": [
+   "Astronomy",
+   "Physics",
+   "Biology",
+   "Computer Science",
+   "Ethics & Philosophy",
+   "Mathematics & Statistics"
+  ],
+  "sources": [
+   "Peer-reviewed papers",
+   "Government databases",
+   "Satellite observations",
+   "Community observations"
+  ],
+  "depth": "Rapid overview",
+  "assessment": [
+   "Leading hypothesis: Intelligent life is extremely rare or short-lived, making contact unlikely. Alternative hypothesis: Civilizations exist but are undetectable, deliberately silent, or use unknown channels. Distinguishing test: Broaden and deepen technosignature searches (broadband EM, infrared waste heat, neutrinos, anomalous astrophysical transients) and compare detection rates to null models. These tests assess detectability versus absence without assuming motives."
+  ],
+  "concepts": [
+   "Fermi paradox",
+   "Drake equation parameters",
+   "Technosignature detection limits",
+   "Interstellar communication barriers"
+  ],
+  "novelty": 20,
+  "confidence": 90,
+  "relationship": [
+   "Increased survey sensitivity and wavelength coverage should raise detected technosignature counts if extraterrestrial civilizations are common."
+  ],
+  "fields": [
+   "Astronomy",
+   "Biology",
+   "Physics",
+   "Computer Science",
+   "Ethics & Philosophy"
+  ],
+  "overlap": [
+   "Observational astronomy and biology converge when interpreting biosignatures and technosignatures."
+  ],
+  "fingerprint": [
+   {
+    "domain": "Astronomy",
+    "score": 30
+   },
+   {
+    "domain": "Physics",
+    "score": 20
+   },
+   {
+    "domain": "Biology",
+    "score": 18
+   },
+   {
+    "domain": "Computer Science",
+    "score": 12
+   },
+   {
+    "domain": "Mathematics & Statistics",
+    "score": 10
+   },
+   {
+    "domain": "Ethics & Philosophy",
+    "score": 10
+   }
+  ],
+  "projectIds": [],
+  "review": null
+ },
+ {
+  "id": "8785dcac-d9e7-86a8-2bce-b97a54c7ca71",
+  "slug": "biological-and-functional-explanations-for-dreaming",
+  "title": "Biological and Functional Explanations for Dreaming",
+  "question": "Why do we dream?",
+  "date": "2026-10-23",
+  "areas": [
+   "Neuroscience",
+   "Psychology",
+   "Medicine & Health",
+   "Biology",
+   "Ethics & Philosophy"
+  ],
+  "sources": [
+   "Peer-reviewed papers",
+   "Government databases",
+   "Satellite observations",
+   "Community observations"
+  ],
+  "depth": "Rapid overview",
+  "assessment": [
+   "Leading hypothesis: Dreams support memory consolidation and synaptic homeostasis. Alternative hypothesis: Dreams are epiphenomenal byproducts of REM-sleep neural activity without adaptive function. Distinguishing test: Correlate selective REM-sleep disruption with specific memory and emotional processing deficits versus preserved functions despite dream suppression. Established evidence links REM and NREM stages to different learning and emotion effects, but causal role of dreaming content remains uncertain; experimental selective disruption studies are next."
+  ],
+  "concepts": [
+   "Memory consolidation",
+   "Emotional regulation",
+   "Threat simulation",
+   "Synaptic homeostasis"
+  ],
+  "novelty": 20,
+  "confidence": 90,
+  "relationship": [
+   "Amount or quality of REM sleep predicts consolidation of emotional memories in laboratory tasks."
+  ],
+  "fields": [
+   "Neuroscience",
+   "Psychology",
+   "Sleep Medicine",
+   "Cognitive Biology"
+  ],
+  "overlap": [
+   "Strong overlap between memory science and affective neuroscience in explaining dream functions."
+  ],
+  "fingerprint": [
+   {
+    "domain": "Neuroscience",
+    "score": 40
+   },
+   {
+    "domain": "Psychology",
+    "score": 25
+   },
+   {
+    "domain": "Medicine & Health",
+    "score": 15
+   },
+   {
+    "domain": "Biology",
+    "score": 10
+   },
+   {
+    "domain": "Ethics & Philosophy",
+    "score": 10
+   }
+  ],
+  "projectIds": [],
+  "review": {
+   "completedAt": "2026-11-02",
+   "blocks": [
+    {
+     "h": "Summary question"
+    },
+    {
+     "p": "Why do we dream?"
+    },
+    {
+     "h": "Short answer"
+    },
+    {
+     "p": "Multiple competing hypotheses exist: dreams appear linked to (1) offline memory processing and consolidation, (2) simulation or rehearsal of salient (often threatening or social) scenarios, and (3) by‑products of brain activation during sleep without a single agreed adaptive function. Recent empirical work finds support for memory-related processes (including NREM-linked reactivation) and for continuity with waking concerns, but no definitive, universally accepted explanation; different mechanisms may account for different features of dreaming. Evidence comes from animal and human neurophysiology, cognitive studies of dream content, and intervention studies—some available in full text and some as abstracts or reviews. [1]"
+    },
+    {
+     "h": "Findings from the literature (evidence)"
+    },
+    {
+     "p": "- Memory reactivation and consolidation: Studies show that neural replay/reactivation during sleep is associated with systems‑level memory consolidation, and dream content often reflects recent learning or salient waking events. This association is reported in full‑text review articles summarizing animal electrophysiology and human experiments linking reactivation to improved memory and to elements of dream reports. The claim that sleep reactivation influences dreaming and correlates with memory performance is supported by full‑text reviews and empirical summaries. [1]"
+    },
+    {
+     "p": "- Stage specificity and complexity: Although classic views tied dreaming to REM sleep, more recent work emphasizes dreaming across sleep stages and stronger links between NREM reactivation and memory consolidation in many paradigms. A recent meta‑analytic and review literature notes that NREM dream reports can be predictive of memory outcomes in some tasks, and that REM is not the sole locus of dreaming. The meta‑analytic report and multiple reviews (full text when on PMC and paywalled elsewhere) document this shift. [2]"
+    },
+    {
+     "p": "- Activation and protoconsciousness frameworks: Neurobiological theories propose that intrinsic brain activation patterns during sleep produce mentation, with dreaming reflecting the brain’s “activation” and synthesis of internally generated signals; a broader “protoconsciousness” proposal suggests sleep supports development/maintenance of circuits underpinning conscious processing. These are laid out in major reviews (some full text, some paywalled). They explain mechanistic links between sleep physiology and dream phenomenology but do not by themselves prove an adaptive behavioral function for dreams. [3]"
+    },
+    {
+     "p": "- Evolutionary and rehearsal hypotheses (threat/social simulation): The threat‑simulation theory proposes dreams evolved to rehearse responses to threats and thereby enhance survival; social simulation theories propose rehearsal of social interactions. Empirical tests find frequent threat content in some dream samples and make testable predictions, but direct evidence that dreaming improves real‑world performance or fitness is limited. The main proponents and critiques are presented in theoretical and empirical papers and reviews. [4]"
+    },
+    {
+     "h": "Conflicting evidence and null findings"
+    },
+    {
+     "p": "- REM‑centric function challenged: Multiple lines of evidence argue against a single REM‑specific dream function; loss of REM does not produce clear, consistent cognitive deficits attributable solely to dreaming, and many memory consolidation effects are stronger or equally strong during NREM. Reviews and meta‑analyses (full text available for several) document these inconsistencies. [2]"
+    },
+    {
+     "p": "- Mixed support for adaptive rehearsal: While threat and social content are common in dreams, rigorous tests showing that dream rehearsal causally improves waking performance or survival are lacking; critics emphasize the absence of direct experimental evidence for fitness benefits and point to alternative explanations (e.g., continuity with waking concerns). These critiques are reported in reviews and theoretical critiques. [5]"
+    },
+    {
+     "p": "- Methodological heterogeneity and nulls: Studies differ in sampling (lab awakenings vs. home diaries), stage targeting, measures of consolidation, and small sample sizes. Some investigations report weak or null correlations between dream content and later memory, and others find stage‑dependent differences; meta‑analytic work notes heterogeneity and calls for larger, better‑controlled studies. [2]"
+    },
+    {
+     "h": "Limitations in the current evidence base"
+    },
+    {
+     "p": "- Correlation vs causation: Much evidence is correlational (reactivation coincides with dream content and later memory), so causal claims that dreaming itself produces adaptive benefits are not established. Experimental manipulations that alter dreaming independently of other sleep physiology are rare and often confounded. [1]"
+    },
+    {
+     "p": "- Sampling and reporting bias: Dream reports rely on recall at awakening; many dreams are forgotten, and reporting differs by method (immediate lab awakenings vs. morning diaries), introducing bias. Reviews note variability in methods and likely under‑sampling of brief or subtle mentation. [6]"
+    },
+    {
+     "p": "- Stage and species generalization: Animal replay studies demonstrate neural reactivation but do not directly assess subjective dreams. Translating electrophysiological replay in rodents to human subjective experience requires assumptions that are hard to verify. [1]"
+    },
+    {
+     "p": "- Limited direct fitness measures: Evolutionary hypotheses predict performance or survival advantages from dreaming, but such long‑term, generational evidence is effectively unavailable; tests so far use proximate outcomes (task performance) with mixed results. [4]"
+    },
+    {
+     "h": "What would strengthen the case (useful next tests)"
+    },
+    {
+     "p": "- Causal interventions: Studies that selectively modulate dream content (e.g., targeted memory reactivation, closed‑loop stimulation) while holding other sleep physiology constant and measure downstream behavioural outcomes would probe causality. Some initial stimulation studies exist but larger, preregistered trials with behavioural endpoints are needed. [6]"
+    },
+    {
+     "p": "- Large preregistered meta‑analyses and harmonized protocols: Coordinated multi‑site studies using standardized awakening/reporting methods, adequate sample sizes, and consistent memory/consolidation measures would reduce heterogeneity and increase power to detect effects. The recent meta‑analytic calls for larger samples point to this need. [2]"
+    },
+    {
+     "p": "- Direct links from replay to subjective report to function: Simultaneous high‑resolution neurophysiology, targeted reactivation cues, and immediate dream sampling could establish whether specific reactivated traces appear in dreams and whether their presence mediates memory benefits. Animal studies with measurable behaviour plus human analogue paradigms would help bridge gaps. [1]"
+    },
+    {
+     "h": "Conclusions and uncertainty"
+    },
+    {
+     "p": "Contemporary evidence shows that dreaming is tightly connected to sleep‑dependent brain processes (reactivation, stage‑specific physiology) and often reflects recent waking experience, supporting roles in memory processing and emotional continuity. Neurobiological activation models explain how internal brain dynamics can produce dream imagery, while evolutionary rehearsal theories address possible adaptive content, especially threat and social simulations. However, causal demonstrations that dreaming per se confers specific adaptive benefits remain limited. Methodological heterogeneity, reliance on subjective reports, and the difficulty of isolating dreaming from other sleep functions leave the central question—“why we dream?”—partially answered: multiple mechanisms likely contribute to dream phenomenology, and different functions (memory consolidation, emotional processing, rehearsal, or mere by‑product of neural activation) are not mutually exclusive. The balance among these explanations remains uncertain pending larger, causal intervention studies and harmonized measurement approaches. [1]"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Dreaming and Offline Memory Consolidation - PMC",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4704085/"
+    },
+    {
+     "title": "meta-analysis of the relation between dream content and memory consolidation | SLEEP | Oxford Academic",
+     "url": "https://doi.org/10.1093/sleep/zsad111"
+    },
+    {
+     "title": "REM sleep and dreaming: towards a theory of protoconsciousness | Nature Reviews Neuroscience",
+     "url": "https://www.nature.com/articles/nrn2716"
+    },
+    {
+     "title": "Evolutionary function of dreams: A test of the threat simulation theory in recurrent dreams - ScienceDirect",
+     "url": "https://www.sciencedirect.com/science/article/pii/S1053810005000498"
+    },
+    {
+     "title": "Domhoff (2019), the neurocognitive theory of dreams (PDF)",
+     "url": "https://dreams.ucsc.edu/Library/domhoff_2019.pdf"
+    },
+    {
+     "title": "What about dreams? State of the art and open questions - PMC",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9539486"
+    }
+   ]
+  }
+ },
+ {
+  "id": "40001592-9bc4-f426-4c66-3e9f15a7f988",
+  "slug": "urban-night-light-effects-on-insect-immunity-and-transmission",
+  "title": "Urban Night Light Effects on Insect Immunity and Transmission",
+  "question": "Can urban night-time light spectra and intensity alter nocturnal insect immune responses, changing their pathogen loads and subsequent disease transmission risk to urban birds?",
+  "date": "2026-10-17",
+  "areas": [
+   "Ecology",
+   "Biology",
+   "Earth & Environmental Sciences",
+   "Medicine & Health",
+   "Physics",
+   "Engineering"
+  ],
+  "sources": [
+   "Peer-reviewed papers",
+   "Government databases",
+   "Satellite observations",
+   "Community observations"
+  ],
+  "depth": "Comprehensive review",
+  "assessment": [
+   "Plausibility: Mechanistically plausible because artificial light at night can disrupt insect circadian physiology and immune pathways, which can alter susceptibility to pathogens. Established evidence: Laboratory and some field studies show ALAN affects insect behavior, stress physiology, and immune markers, but direct links to pathogen load and subsequent bird infection are limited. Uncertainty: Effects likely vary by insect and pathogen species, spectral composition and intensity of light, exposure duration, and ecological context. Next investigation: Controlled spectral and intensity gradient experiments measuring insect immune markers, pathogen loads, and downstream infection rates in birds."
+  ],
+  "concepts": [
+   "Artificial light at night",
+   "Nocturnal insect immunity",
+   "Pathogen load measurement",
+   "Avian disease transmission"
+  ],
+  "novelty": 65,
+  "confidence": 85,
+  "relationship": [
+   "Increased blue-rich urban night lighting is predicted to reduce nocturnal insect immune function and raise their pathogen loads, increasing transmission risk to urban birds."
+  ],
+  "fields": [
+   "Biology",
+   "Ecology",
+   "Earth & Environmental Sciences",
+   "Medicine & Health",
+   "Physics"
+  ],
+  "overlap": [
+   "Urban lighting physics connects with insect immunology and avian disease ecology through a proposed, unverified transmission pathway."
+  ],
+  "fingerprint": [
+   {
+    "domain": "Ecology",
+    "score": 95
+   },
+   {
+    "domain": "Biology",
+    "score": 90
+   },
+   {
+    "domain": "Earth & Environmental Sciences",
+    "score": 70
+   },
+   {
+    "domain": "Medicine & Health",
+    "score": 60
+   },
+   {
+    "domain": "Physics",
+    "score": 45
+   },
+   {
+    "domain": "Engineering",
+    "score": 30
+   }
+  ],
+  "projectIds": [],
+  "review": {
+   "completedAt": "2026-10-17",
+   "blocks": [
+    {
+     "h": "Summary question"
+    },
+    {
+     "p": "Can urban night-time light spectra and intensity alter nocturnal insect immune responses, changing their pathogen loads and subsequent disease transmission risk to urban birds?"
+    },
+    {
+     "h": "Short answer"
+    },
+    {
+     "p": "There is mechanistic and empirical evidence that artificial light at night (ALAN) — including its intensity and spectral composition — alters insect behaviour, physiology, circadian/endocrine systems, and population-level patterns, and separate evidence that ALAN alters bird immune function and host competence for pathogens. However, I did not find direct experimental studies that (a) measure nocturnal insect immune responses (e.g., cellular or humoral immunity) under controlled variation in urban-relevant light spectra/intensities, and then (b) link those changes to measured pathogen loads in those insects and consequent transmission to urban birds. Reviews and targeted experiments support plausible mechanisms (melatonin/circadian disruption, altered activity, phenology, and vector seasonality) that could change insect pathogen loads and transmission risk, but the causal chain from spectra/intensity → insect immune function → insect pathogen load → bird infection risk remains incompletely established in empirical research. [1]"
+    },
+    {
+     "h": "Findings from the literature (evidence)"
+    },
+    {
+     "p": "- ALAN affects insect behaviour, physiology and ecology in spectrum- and intensity-dependent ways. Multiple reviews synthesize evidence that broad‑spectrum/blue‑rich LEDs attract more species, alter nightly activity, disrupt circadian timing and shift predator–prey and parasitoid interactions; these reviews discuss lighting intensity thresholds ranging from <0.1 lux (moonlight) to >20 lux (urban streets). The review by van Langevelde et al. and a comprehensive synthesis summarize these impacts and highlight spectral sensitivity overlap as a key determinant of effect size. (Full-text review). [1]"
+    },
+    {
+     "p": "- Mechanistic links propose endocrine and circadian pathways (e.g., melatonin suppression, altered hormonal rhythms) by which ALAN could alter immune function in insects, analogous to vertebrate findings; Desouhant et al. identify melatonin and circadian disruption as candidate mechanisms for immune alteration in insects (review; full text available). [2]"
+    },
+    {
+     "p": "- ALAN changes vector and host phenology and abundance relevant to transmission. Experimental and field studies show ALAN can extend mosquito activity seasons, alter diapause timing, and change biting phenology — all of which affect vector–host contact rates and therefore transmission potential. (Primary studies; abstracts/full texts). [3]"
+    },
+    {
+     "p": "- ALAN alters avian infection dynamics and host competence. Controlled experiments show that ALAN exposure increases infectious periods or relapse of haemosporidian parasites in birds and increases competence for West Nile virus in house sparrows, with transcriptomic or physiological signatures implicating altered immune or tolerance responses. These are empirical, full‑text studies linking ALAN to within‑host pathogen dynamics in birds. [4]"
+    },
+    {
+     "h": "Conflicting evidence and null findings"
+    },
+    {
+     "p": "- Not all taxa show consistent melatonin disruption or immune changes under all spectra: some nocturnal mammals/bats showed no melatonin suppression under certain spectral treatments, suggesting species- and context-specific responses to spectra and intensity (primary study; full text). [5]"
+    },
+    {
+     "p": "- Large‑scale field retrofits (HPS → LED) produced mixed wildlife responses in some monitoring studies, indicating that community- or landscape-level outcomes depend on many interacting variables (light placement, ambient temperature, habitat, species composition). These studies caution against simple generalizations about LED spectra always worsening impacts. (Primary monitoring study; full text/summary). [6]"
+    },
+    {
+     "h": "Limitations in the current evidence base"
+    },
+    {
+     "p": "- No direct chain-of-evidence study located: this search did not find experiments that simultaneously measured (i) controlled variation in night-time spectra/intensity representative of urban environments, (ii) insect immune endpoints (e.g., phenoloxidase activity, antimicrobial peptides, hemocyte counts), (iii) quantified insect pathogen loads (microbial, viral, or parasitic) over time, and (iv) subsequent transmission to avian hosts measured as infection incidence or pathogen amplification. The reviews identify mechanistic plausibility but also highlight this empirical gap. [1]"
+    },
+    {
+     "p": "- Taxonomic and life‑history heterogeneity: insect spectral sensitivity, circadian architecture, and immune system components vary widely across taxa; extrapolation from model insects (e.g., Drosophila) or particular vectors (mosquitoes) to the broad set of nocturnal insects that interact with birds is uncertain. Several cited reviews and studies note species-specific outcomes. [1]"
+    },
+    {
+     "p": "- Confounding urban factors: urban heat island effects, habitat fragmentation, pollution, and altered food resources can independently affect insect immunity and pathogen dynamics; many field studies cannot fully disentangle light spectra/intensity from these covariates. Reviews and retrofit monitoring studies emphasize these confounds. [7]"
+    },
+    {
+     "h": "What would strengthen the case (useful next tests)"
+    },
+    {
+     "p": "- Controlled experiments on representative nocturnal insect taxa (including vectors and non-vectors) that manipulate spectra (blue-rich white vs amber/red vs filtered warm white) and intensity (e.g., <0.1, 1, 5, 20 lux) and measure standardized immune endpoints (phenoloxidase, antimicrobial peptide expression, hemocyte counts) over time (full methods and repeated sampling). Cite mechanistic endpoints and report whether measurements are from full-text protocols. (Gap identified in reviews). [2]"
+    },
+    {
+     "p": "- Infectivity/pathogen load trials: expose insects to pathogens (relevant arboviruses, microsporidia, or bacterial taxa) after ALAN treatments and quantify pathogen replication and shedding; assess survival and vector competence metrics. Combine lab and semi-field mesocosm experiments to include ecological realism. (No direct studies found; need to be done). [3]"
+    },
+    {
+     "p": "- Transmission linkage experiments: in semi-natural aviary systems, allow ALAN‑treated insects with measured pathogen loads to interact with naive birds, then measure bird infection, immune responses, and clinical outcomes — to close the chain from spectra → insect immunity/load → bird infection. (Bird ALAN experiments demonstrate feasibility for within-host effects in birds; extension to insect-mediated transmission is needed). [4]"
+    },
+    {
+     "p": "- Field studies combining satellite/ground light spectra mapping with insect immune/pathogen surveys and bird infection monitoring, controlling for temperature, habitat, and other urban stressors, would provide population‑level evidence. Satellite/spectral mapping methods are discussed in lighting reviews and policy syntheses. [7]"
+    },
+    {
+     "h": "Conclusions and uncertainty"
+    },
+    {
+     "p": "The available literature supports a plausible, mechanistic pathway by which urban night‑time light spectra and intensity could alter nocturnal insect physiology (including immune function) and thereby affect pathogen loads and downstream transmission risk to birds. However, empirical support for the complete causal chain is currently incomplete: reviews and lab/field studies document ALAN effects on insect behaviour, phenology and circadian/endocrine axes and document ALAN effects on bird infection dynamics, but I did not locate direct experimental studies linking ALAN-driven changes in insect immune function to altered pathogen loads and consequent transmission to urban birds. The evidence is therefore suggestive but not conclusive; targeted experimental and combined field studies (as outlined above) are necessary to quantify effect sizes, taxon specificity, and public/ecological health implications. [1]"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The impact of artificial light at night on nocturnal insects: A review and synthesis - PMC",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6262936/"
+    },
+    {
+     "title": "Mechanistic, ecological, and evolutionary consequences of artificial light at night for insects: review and prospective - Desouhant - 2019 - Entomologia Experimentalis et Applicata - Wiley Online Library",
+     "url": "https://doi.org/10.1111/eea.12754"
+    },
+    {
+     "title": "Artificial light at night alters the seasonal responses of biting mosquitoes - PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33482172/"
+    },
+    {
+     "title": "Light pollution increases West Nile virus competence of a ubiquitous passerine reservoir species - PMC",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6661335/"
+    },
+    {
+     "title": "A light-exploiting insectivorous bat shows no melatonin disruption under lights with different spectra - PMC",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10049747/"
+    },
+    {
+     "title": "Retrofitting streetlights with LEDs has limited impacts on urban wildlife - ScienceDirect",
+     "url": "https://www.sciencedirect.com/science/article/pii/S0006320720310028"
+    },
+    {
+     "title": "A Systematic Review for Establishing Relevant Environmental Parameters for Urban Lighting: Translating Research into Practice",
+     "url": "https://www.mdpi.com/2071-1050/14/3/1107"
+    }
+   ]
+  }
+ },
+ {
+  "id": "2fc820aa-511a-4bcd-a852-85e071d724f4",
+  "slug": "groundwater-signals-as-earthquake-precursors",
+  "title": "Groundwater Signals as Earthquake Precursors",
+  "question": "Do changes in groundwater level, temperature, or chemistry reliably precede nearby earthquakes after controlling for rainfall, seasonal variation, and groundwater pumping?",
+  "date": "2026-09-10",
+  "areas": [
+   "Geophysics",
+   "Earth Sciences",
+   "Chemistry",
+   "Physics"
+  ],
+  "sources": [
+   "Peer-reviewed papers",
+   "Government databases",
+   "Satellite observations",
+   "Community observations"
+  ],
+  "depth": "Rapid overview",
+  "assessment": [
+   "Plausibility: Physical models and case studies show that seismic stress can change groundwater level, temperature, and chemistry. Established evidence: Peer-reviewed reports document pre-seismic anomalies at some sites but results are inconsistent and often site-specific. Uncertainty: Rainfall, seasonal cycles, and pumping commonly produce similar signals and confound interpretation. Next investigation: A multi-site, long-term study with continuous hydrological, chemical, meteorological, and pumping records plus formal causality tests is most useful."
+  ],
+  "concepts": [
+   "Hydrogeochemical anomalies",
+   "Groundwater level monitoring",
+   "Temperature anomaly detection",
+   "Hydromechanical coupling"
+  ],
+  "novelty": 40,
+  "confidence": 90,
+  "relationship": [
+   "Sustained anomalous groundwater changes sometimes correlate with nearby seismic stress changes when hydrological confounders are rigorously controlled."
+  ],
+  "fields": [
+   "Geophysics",
+   "Hydrogeology",
+   "Geochemistry",
+   "Seismology",
+   "Hydrology"
+  ],
+  "overlap": [
+   "Links subsurface stress changes to hydrological and chemical monitoring for earthquake detection."
+  ],
+  "fingerprint": [
+   {
+    "domain": "Geophysics",
+    "score": 90
+   },
+   {
+    "domain": "Earth sciences",
+    "score": 85
+   },
+   {
+    "domain": "Chemistry",
+    "score": 40
+   },
+   {
+    "domain": "Physics",
+    "score": 30
+   },
+   {
+    "domain": "AI",
+    "score": 10
+   }
+  ],
+  "projectIds": [
+   "33e5d0fc-e70e-4131-8c93-8a90bc2b2ed1"
+  ],
+  "review": {
+   "completedAt": "2026-10-08",
+   "blocks": [
+    {
+     "h": "Summary question"
+    },
+    {
+     "p": "Do changes in groundwater level, temperature, or chemistry reliably precede nearby earthquakes after controlling for rainfall, seasonal variation, and groundwater pumping?"
+    },
+    {
+     "h": "Short answer"
+    },
+    {
+     "p": "The sources checked here document groundwater changes associated with earthquakes, including some chemical changes before earthquakes. They do not establish that groundwater signals reliably forecast nearby earthquakes after accounting for all three specified influences: rainfall, seasonal variation, and pumping."
+    },
+    {
+     "p": "The distinction matters: detecting an association in historical observations is an earlier step than demonstrating reliable forecasts on new data."
+    },
+    {
+     "h": "Findings from the literature (evidence)"
+    },
+    {
+     "p": "In northern Iceland, researchers studied groundwater chemistry at two geothermal boreholes using weekly samples collected over 16 and 10 years. Their analysis covered three earthquakes above magnitude 5 and found statistically significant associations between certain chemical changes and earthquakes, including changes before the events. These are encouraging, site-specific observations. [1]"
+    },
+    {
+     "p": "The Iceland study also corrected for shallow-water mixing associated with water injection and borehole leakage. However, those corrections do not establish that every influence named in our question was controlled. Its strain estimates were calculated from earthquake and fault parameters; they should not be described as a continuous record from colocated strain sensors. [1]"
+    },
+    {
+     "p": "The USGS explains that passing seismic waves can cause groundwater-level oscillations and longer-lasting offsets. Some changes occur immediately; others develop over days or weeks. These examples demonstrate why the timing of a groundwater anomaly matters: a response caused by an earthquake is not a precursor to that same event. [3]"
+    },
+    {
+     "p": "A study of the East Anatolian Fault Zone discusses reported pre-earthquake turbidity and salinity anomalies alongside groundwater chemistry and post-earthquake observations. It proposes anhydrite dissolution as a possible indicator of tectonic activity, while acknowledging interference from rainfall, evaporation, and other environmental conditions. [4]"
+    },
+    {
+     "h": "Conflicting evidence and unresolved questions"
+    },
+    {
+     "p": "The Türkiye study notes that some post-earthquake sulfate and calcium concentrations did not differ significantly from background values. This limits how confidently those measurements can distinguish seismic effects from ordinary variability. [4]"
+    },
+    {
+     "p": "The three sources checked here do not provide a comprehensive assessment of unsuccessful precursor studies. Consequently, this review cannot quantify how often groundwater anomalies occur without an earthquake, or how often earthquakes occur without a detectable anomaly."
+    },
+    {
+     "h": "Limitations in the current evidence base"
+    },
+    {
+     "p": "The Iceland findings concern two geothermal sites and a small number of qualifying earthquakes. Their wider applicability needs testing. Weekly sampling also limits the time resolution of the observations. [1]"
+    },
+    {
+     "p": "The Türkiye findings support further investigation of a possible indicator; they do not demonstrate an operational forecasting system with established false-alarm and detection rates. [4]"
+    },
+    {
+     "h": "Useful next tests"
+    },
+    {
+     "p": "For the question posed here, a suitable next study would record groundwater measurements alongside rainfall, seasonal conditions, and pumping activity. Forecast rules should be defined before testing on new observations."
+    },
+    {
+     "p": "Evaluation should count successful forecasts, missed earthquakes, and false alarms, and compare performance with a suitable baseline. These are proposed validation steps, not findings already demonstrated by the cited studies."
+    },
+    {
+     "h": "Conclusions and uncertainty"
+    },
+    {
+     "p": "Groundwater monitoring remains a plausible research avenue. The checked sources support further investigation, but they do not establish reliable earthquake forecasting under the controls specified in this question."
+    },
+    {
+     "p": "Review scope: source checks covered references [1], [3], and [4]. References [2] and [5] remain in the existing source list but were not used to substantiate this revised text."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hydrochemical Changes Before and After Earthquakes Based on Long‐Term Measurements of Multiple Parameters at Two Sites in Northern Iceland—A Review - Skelton - 2019 - Journal of Geophysical Research: Solid Earth - Wiley Online Library",
+     "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018JB016757"
+    },
+    {
+     "title": "A systematic compilation of earthquake precursors - ScienceDirect",
+     "url": "https://www.sciencedirect.com/science/article/pii/S0040195109003254"
+    },
+    {
+     "title": "Groundwater Effects from Earthquakes | U.S. Geological Survey",
+     "url": "https://www.usgs.gov/natural-hazards/earthquake-hazards/science/groundwater-effects-earthquakes"
+    },
+    {
+     "title": "Hydrol. Earth Syst. Sci., 29, 5331–5346, 2025",
+     "url": "https://hess.copernicus.org/articles/29/5331/2025/hess-29-5331-2025.pdf"
+    },
+    {
+     "title": "Towards a method for forecasting earthquakes in Iceland using changes in groundwater chemistry | Communications Earth & Environment",
+     "url": "https://www.nature.com/articles/s43247-024-01852-3"
+    }
+   ]
+  }
+ },
+ {
+  "id": "a6710d4b-dd12-4e9b-b55c-00e32c891607",
+  "slug": "ocean-warming-effects-on-migration-and-seawater-chemistry",
+  "title": "Ocean Warming Effects on Migration and Seawater Chemistry",
+  "question": "How do changes in ocean temperature affect the migratory patterns of marine animals and the chemical composition of seawater?",
+  "date": "2026-09-09",
+  "areas": [
+   "Earth Sciences",
+   "Biology",
+   "Chemistry",
+   "Geophysics"
+  ],
+  "sources": [
+   "Peer-reviewed papers",
+   "Government databases",
+   "Satellite observations",
+   "Community observations"
+  ],
+  "depth": "Rapid overview",
+  "assessment": [
+   "Warming oceans plausibly shift migratory routes and timing while altering seawater chemistry through solubility and biogeochemical feedbacks. Established evidence includes correlations between sea surface temperature anomalies and range shifts, plus observed changes in dissolved oxygen and carbonate chemistry. Major uncertainties are species-specific behavioral responses, multi-stressor interactions, and regional variability. The most useful next investigation is an interdisciplinary time-series combining satellite SST, telemetry of key species, and in situ chemical monitoring."
+  ],
+  "concepts": [
+   "Thermal habitat shifts",
+   "Biogeochemical cycling",
+   "Species distribution changes",
+   "Sea surface temperature anomalies"
+  ],
+  "novelty": 35,
+  "confidence": 88,
+  "relationship": [
+   "Regional ocean temperature increases drive changes in migration timing and seawater dissolved gas and carbonate chemistry."
+  ],
+  "fields": [
+   "Marine Biology",
+   "Physical Oceanography",
+   "Chemical Oceanography",
+   "Ecology",
+   "Climate Science"
+  ],
+  "overlap": [
+   "Temperature-driven habitat shifts directly couple animal movement with seawater chemical changes."
+  ],
+  "fingerprint": [
+   {
+    "domain": "Earth sciences",
+    "score": 40
+   },
+   {
+    "domain": "Biology",
+    "score": 30
+   },
+   {
+    "domain": "Chemistry",
+    "score": 25
+   },
+   {
+    "domain": "Geophysics",
+    "score": 20
+   },
+   {
+    "domain": "Physics",
+    "score": 10
+   },
+   {
+    "domain": "AI",
+    "score": 5
+   }
+  ],
+  "projectIds": [],
+  "review": null
+ },
+ {
+  "id": "2d8d1656-802a-4808-9c1f-faf0d262f26f",
+  "slug": "horse-herd-behavior-and-infrasound-before-earthquakes",
+  "title": "Horse Herd Behavior and Infrasound Before Earthquakes",
+  "question": "Can synchronized changes in horse herd movement and heart-rate variability, combined with local infrasound and seismic data, help distinguish possible pre-earthquake activity from ordinary disturbances?",
+  "date": "2026-09-08",
+  "areas": [
+   "Geophysics",
+   "Earth Sciences",
+   "Biology",
+   "Physics",
+   "AI"
+  ],
+  "sources": [
+   "Peer-reviewed papers",
+   "Government databases",
+   "Satellite observations",
+   "Community observations"
+  ],
+  "depth": "Rapid overview",
+  "assessment": [
+   "Plausibility: Coordinated changes in herd movement and heart-rate variability could plausibly reflect a response to environmental precursors that also generate infrasound or low-frequency seismic signals. Established evidence: Individual studies show animals can respond to seismic and acoustic cues, and infrasound/seismic anomalies sometimes precede earthquakes, but robust causal links are unproven. Uncertainty: Major confounders include weather, predators, human activity, and normal social dynamics producing similar signals. Most useful next step: Pilot field study combining continuous HRV, GPS movement, colocated infrasound and seismic sensors with rigorous control periods and blinded anomaly detection."
+  ],
+  "concepts": [
+   "Heart-rate variability",
+   "Infrasound monitoring",
+   "Seismic precursors",
+   "Collective animal movement"
+  ],
+  "novelty": 65,
+  "confidence": 90,
+  "relationship": [
+   "Synchronized deviations in herd movement and heart-rate variability that coincide with local infrasound or seismic anomalies could indicate non-random environmental precursors to earthquakes."
+  ],
+  "fields": [
+   "Biology",
+   "Geophysics",
+   "Animal Behavior Ecology",
+   "Seismology",
+   "Signal Processing"
+  ],
+  "overlap": [
+   "The strongest overlap is using bio-physiological signals as complementary sensors for geophysical anomaly detection."
+  ],
+  "fingerprint": [
+   {
+    "domain": "Geophysics",
+    "score": 80
+   },
+   {
+    "domain": "Earth sciences",
+    "score": 70
+   },
+   {
+    "domain": "Biology",
+    "score": 60
+   },
+   {
+    "domain": "Physics",
+    "score": 40
+   },
+   {
+    "domain": "AI",
+    "score": 30
+   },
+   {
+    "domain": "Chemistry",
+    "score": 10
+   }
+  ],
+  "projectIds": [
+   "33e5d0fc-e70e-4131-8c93-8a90bc2b2ed1"
+  ],
+  "review": null
+ },
+ {
+  "id": "45e327af-831d-4fe3-80a1-2a1acf870ae4",
+  "slug": "whale-songs-as-early-indicators-of-ocean-change",
+  "title": "Whale Songs as Early Indicators of Ocean Change",
+  "question": "Can whale-song patterns and ocean temperature data reveal changes in marine ecosystems before population declines become visible?",
+  "date": "2026-09-08",
+  "areas": [
+   "Biology",
+   "Earth Sciences",
+   "Physics",
+   "AI"
+  ],
+  "sources": [
+   "Peer-reviewed papers",
+   "Government databases",
+   "Satellite observations",
+   "Community observations"
+  ],
+  "depth": "Rapid overview",
+  "assessment": [
+   "This hypothesis is plausible: whale vocal behavior often responds to environmental change and stress, and ocean temperature anomalies drive ecosystem shifts. Peer-reviewed studies report correlations between acoustic activity and environmental or anthropogenic stressors, while satellite SST and in situ temperature records reliably show heat anomalies. Uncertainty remains about causality, species- and region-specific responses, and confounding noise. The most useful next step is a retrospective time-series analysis combining passive acoustic data, satellite SST, and population surveys to validate predictive signals."
+  ],
+  "concepts": [
+   "Bioacoustic pattern change",
+   "Ocean temperature anomalies",
+   "Early-warning indicators",
+   "Machine-learning detection"
+  ],
+  "novelty": 65,
+  "confidence": 85,
+  "relationship": [
+   "Shifts in whale-song acoustic patterns correlate with preceding local ocean temperature anomalies and predict later population changes."
+  ],
+  "fields": [
+   "Biology",
+   "Earth Sciences",
+   "Physics",
+   "Computer Science (AI)"
+  ],
+  "overlap": [
+   "Acoustic monitoring and oceanography jointly provide early-warning signals of ecosystem stress."
+  ],
+  "fingerprint": [
+   {
+    "domain": "Biology",
+    "score": 90
+   },
+   {
+    "domain": "Earth sciences",
+    "score": 85
+   },
+   {
+    "domain": "AI",
+    "score": 60
+   },
+   {
+    "domain": "Physics",
+    "score": 40
+   },
+   {
+    "domain": "Geophysics",
+    "score": 20
+   },
+   {
+    "domain": "Chemistry",
+    "score": 5
+   }
+  ],
+  "projectIds": [],
+  "review": null
+ },
+ {
+  "id": "8411453b-649a-48f5-966c-7f939d27346a",
+  "slug": "fungal-electrical-signals-and-sap-flow-as-early-drought-indicators",
+  "title": "Fungal Electrical Signals and Sap Flow as Early Drought Indicators",
+  "question": "Can fungal electrical activity and tree sap flow reveal drought stress before visible symptoms appear?",
+  "date": "2026-09-08",
+  "areas": [
+   "Biology",
+   "Earth Sciences",
+   "Physics",
+   "Geophysics"
+  ],
+  "sources": [
+   "Peer-reviewed papers",
+   "Government databases",
+   "Satellite observations",
+   "Community observations"
+  ],
+  "depth": "Rapid overview",
+  "assessment": [
+   "Plausible: fungal hyphae and plant xylem both transmit electrical and hydraulic signals that can precede visible wilting. Established evidence: experiments show fungal networks carry electrical impulses and sap-flow sensors detect early declines in transpiration. Uncertainty: signal specificity, interspecific variability, environmental noise, and causal linkage strength remain unresolved. Most useful next step: simultaneous field trials and controlled drought experiments combining fungal electrodes, sap-flow sensors, soil moisture, and physiological stress markers."
+  ],
+  "concepts": [
+   "Mycorrhizal electrical signaling",
+   "Tree xylem sap flow",
+   "Pre-visual drought indicators",
+   "Continuous sensor monitoring"
+  ],
+  "novelty": 60,
+  "confidence": 85,
+  "relationship": [
+   "Temporal changes in fungal electrical activity correlate with declining tree sap flow before visible drought symptoms appear."
+  ],
+  "fields": [
+   "Ecology",
+   "Plant Physiology",
+   "Mycology",
+   "Environmental Physics",
+   "Remote Sensing"
+  ],
+  "overlap": [
+   "Fungal electrophysiology and plant hydraulics together offer early-warning drought signals."
+  ],
+  "fingerprint": [
+   {
+    "domain": "Biology",
+    "score": 55
+   },
+   {
+    "domain": "Earth sciences",
+    "score": 45
+   },
+   {
+    "domain": "Physics",
+    "score": 20
+   },
+   {
+    "domain": "Geophysics",
+    "score": 10
+   },
+   {
+    "domain": "Chemistry",
+    "score": 5
+   },
+   {
+    "domain": "AI",
+    "score": 5
+   }
+  ],
+  "projectIds": [],
+  "review": null
+ },
+ {
+  "id": "13bed7ba-5805-4bf8-8458-1a1cd28639a6",
+  "slug": "synchronized-bird-calls-and-magnetic-anomalies-before-quakes",
+  "title": "Synchronized Bird Calls and Magnetic Anomalies Before Quakes",
+  "question": "Do synchronized changes in migratory bird vocalizations and local magnetic-field measurements precede earthquakes more reliably than either signal alone?",
+  "date": "2026-09-07",
+  "areas": [
+   "Geophysics",
+   "Earth Sciences",
+   "Biology",
+   "Physics",
+   "AI"
+  ],
+  "sources": [
+   "Peer-reviewed papers",
+   "Government databases",
+   "Satellite observations",
+   "Community observations"
+  ],
+  "depth": "Rapid overview",
+  "assessment": [
+   "Plausibility: It is plausible because some birds respond to geomagnetic cues and earthquakes can produce electromagnetic disturbances. Established evidence: Published results are sparse and mixed, with limited replicated demonstrations linking either signal singly to earthquakes. Uncertainty: High, due to confounding environmental cues, small samples, and inconsistent temporal alignment. Next investigation: Simultaneous, continuous acoustic and magnetometer monitoring at multiple fault-proximate and control sites with preregistered statistical synchronization tests."
+  ],
+  "concepts": [
+   "Geomagnetic anomalies",
+   "Bird vocalization monitoring",
+   "Preseismic signals",
+   "Time-series synchronization"
+  ],
+  "novelty": 70,
+  "confidence": 85,
+  "relationship": [
+   "Concurrent anomalies in bird vocal behavior and local magnetic-field readings predict short-term earthquake likelihood more reliably than either anomaly alone."
+  ],
+  "fields": [
+   "Animal Behavior",
+   "Geomagnetism and Electromagnetism",
+   "Seismology",
+   "Ecological Acoustics",
+   "Statistical Time-Series Analysis"
+  ],
+  "overlap": [
+   "Behavioral ecology intersects geomagnetic disturbance monitoring to link animal responses with geophysical signals."
+  ],
+  "fingerprint": [
+   {
+    "domain": "Geophysics",
+    "score": 30
+   },
+   {
+    "domain": "Earth sciences",
+    "score": 25
+   },
+   {
+    "domain": "Biology",
+    "score": 25
+   },
+   {
+    "domain": "Physics",
+    "score": 15
+   },
+   {
+    "domain": "AI",
+    "score": 5
+   }
+  ],
+  "projectIds": [
+   "33e5d0fc-e70e-4131-8c93-8a90bc2b2ed1"
+  ],
+  "review": null
+ },
+ {
+  "id": "e5edda24-2c8b-471a-b0b9-ded2be8cdbf9",
+  "slug": "bee-bird-and-ulf-signals-before-nearby-earthquakes",
+  "title": "Bee, Bird, and ULF Signals Before Nearby Earthquakes",
+  "question": "Do combined changes in bee activity, bird vocalizations, and local ULF measurements precede nearby earthquakes more reliably than any individual signal?",
+  "date": "2026-09-07",
+  "areas": [
+   "Geophysics",
+   "Earth Sciences",
+   "Biology",
+   "Physics",
+   "AI"
+  ],
+  "sources": [
+   "Peer-reviewed papers",
+   "Government databases",
+   "Satellite observations",
+   "Community observations"
+  ],
+  "depth": "Rapid overview",
+  "assessment": [
+   "Plausible but unproven: separate literature reports short-term animal behavior changes and sporadic ULF anomalies before some earthquakes, yet reproducible forecasting is weak. Established evidence is fragmentary and often retrospective, with many false positives and confounding environmental drivers. Major uncertainty arises from observer bias, site-specific noise, and lack of prospective, blinded studies. The most useful next step is a coordinated, time-synchronized, prospective deployment combining bee activity sensors, automated bird vocalization detectors, ULF magnetometers, and blind statistical forecasting tests."
+  ],
+  "concepts": [
+   "seismic precursors",
+   "animal behavior anomalies",
+   "ultra-low frequency emissions",
+   "multimodal monitoring"
+  ],
+  "novelty": 62,
+  "confidence": 90,
+  "relationship": [
+   "Concurrent changes in bee activity, bird vocalizations, and ULF signals constitute a testable candidate pattern. Whether this multimodal pattern precedes earthquakes more reliably than any individual signal remains unestablished."
+  ],
+  "fields": [
+   "Geophysics",
+   "Behavioral ecology",
+   "Bioacoustics",
+   "Environmental physics",
+   "Data science"
+  ],
+  "overlap": [
+   "The clearest interdisciplinary overlap is between biological-behavior monitoring and geophysical ULF sensing. Any improvement in short-term earthquake forecasting must be demonstrated prospectively against seismic-only baselines."
+  ],
+  "fingerprint": [
+   {
+    "domain": "Geophysics",
+    "score": 35
+   },
+   {
+    "domain": "Biology",
+    "score": 30
+   },
+   {
+    "domain": "Physics",
+    "score": 15
+   },
+   {
+    "domain": "Earth sciences",
+    "score": 10
+   },
+   {
+    "domain": "AI",
+    "score": 10
+   }
+  ],
+  "projectIds": [
+   "33e5d0fc-e70e-4131-8c93-8a90bc2b2ed1"
+  ],
+  "review": null
+ },
+ {
+  "id": "7efd62a5-70fd-420c-9c60-ef26741214f7",
+  "slug": "animal-groundwater-and-ulf-earthquake-signals",
+  "title": "Animal, Groundwater, and ULF Earthquake Signals",
+  "question": "Do combined changes in animal behavior, groundwater chemistry, and ULF electromagnetic activity improve short-term earthquake forecasting compared with seismic data alone?",
+  "date": "2026-09-01",
+  "areas": [
+   "Biology",
+   "Chemistry",
+   "Earth Sciences",
+   "Geophysics",
+   "Physics"
+  ],
+  "sources": [
+   "Peer-reviewed papers",
+   "Government databases",
+   "Satellite observations",
+   "Community observations"
+  ],
+  "depth": "Rapid overview",
+  "assessment": [
+   "Plausibility: Multimodal precursors are plausible because different physical processes could produce coincident signals. Established evidence: Individual signals (seismic foreshocks, groundwater chemistry shifts, ULF anomalies, and animal reports) have scattered, often non-reproducible correlations with earthquakes. Uncertainty: High false-positive rates, heterogeneous data quality, and limited rigorous prospective tests limit confidence. Next step: A blinded, prospective multi-sensor field trial integrating standardized animal and hydrochemical monitoring with continuous ULF and seismic measurements."
+  ],
+  "concepts": [
+   "precursory signals",
+   "groundwater anomalies",
+   "animal behavioral changes",
+   "ULF electromagnetic anomalies"
+  ],
+  "novelty": 65,
+  "confidence": 85,
+  "relationship": [
+   "Combining independent physical, chemical, and biological precursors can increase short-term earthquake forecast skill if their signals consistently precede seismic rupture."
+  ],
+  "fields": [
+   "Geophysics",
+   "Hydrogeology",
+   "Geochemistry",
+   "Ecology",
+   "Geomagnetism"
+  ],
+  "overlap": [
+   "The strongest overlap is linking subsurface stress changes to simultaneous hydrochemical and electromagnetic anomalies."
+  ],
+  "fingerprint": [
+   {
+    "domain": "Earth sciences",
+    "score": 50
+   },
+   {
+    "domain": "Geophysics",
+    "score": 40
+   },
+   {
+    "domain": "Physics",
+    "score": 20
+   },
+   {
+    "domain": "Chemistry",
+    "score": 15
+   },
+   {
+    "domain": "Biology",
+    "score": 15
+   },
+   {
+    "domain": "AI",
+    "score": 10
+   }
+  ],
+  "projectIds": [
+   "33e5d0fc-e70e-4131-8c93-8a90bc2b2ed1"
+  ],
+  "review": null
+ }
+]
