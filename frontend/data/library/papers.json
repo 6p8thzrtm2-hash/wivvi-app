@@ -1,0 +1,997 @@
+[
+ {
+  "id": "796f46ab-d168-4cdd-906a-1edfc3633391",
+  "slug": "towards-a-method-for-forecasting-earthquakes-in-iceland-using-changes-in-groundwater-chemi",
+  "title": "Towards a method for forecasting earthquakes in Iceland using changes in groundwater chemistry",
+  "doi": "10.1038/s43247-024-01852-3",
+  "authors": "Alasdair Skelton, Erik Sturkell, Carl-Magnus Mörth, Gabrielle Stockmann, Sigurjón Jónsson, Andri Stefansson, Lillemor Liljedahl-Claesson, Niklas Wästeby, Margareta Andrén, Elin Tollefsen, Jóhann Gunnarsson Robin, Nicole Keller, Halldór Geirsson, Hreinn Hjartarson, Ingrid Kockum",
+  "date": "2024-11-06",
+  "url": "https://doi.org/10.1038/s43247-024-01852-3",
+  "source": "Communications Earth & Environment",
+  "domains": [
+   "hydrogeology",
+   "geochemistry",
+   "seismology",
+   "geophysics"
+  ],
+  "keywords": [
+   "groundwater chemistry",
+   "earthquake forecasting",
+   "hydrogeochemical anomolies",
+   "stable isotopes",
+   "time-series analysis",
+   "Iceland"
+  ],
+  "sourceType": [
+   "research article"
+  ],
+  "summary": [
+   "This study extended groundwater-chemistry monitoring at a northern Iceland artesian well through 2023 and tested whether criteria derived from the authors’ 2014 study would have identified later earthquakes. Of three magnitude-5-or-greater earthquakes during 2014–2023, the strongest event could have been identified four to six months in advance, whereas the other two were missed. Depending on the chosen forecast window and anomaly definition, estimated sensitivity was 20–32%, false-positive rate 1–3%, and positive predictive value 62–85%. Because the assessment was performed retrospectively at one site, the authors state that the method requires prospective validation before it can be considered an operational forecasting tool."
+  ],
+  "keyFindings": [
+   "Applying the predefined four-to-six-month window to the 2014–2023 extension, groundwater-chemistry anomalies preceded the strongest later earthquake, magnitude 6.0 in 2020, but did not identify the magnitude 5.0 event in 2018 or the magnitude 5.2 event in 2022. Across the full five-earthquake record, at least three events followed identified anomalies. The retrospective forecasting analysis estimated sensitivity of 20–32%, meaning that approximately 68–80% of qualifying earthquakes would have been missed under the tested criteria. The result supports further site-specific prospective testing but does not establish dependable earthquake forecasting."
+  ],
+  "limitations": [
+   "The method was evaluated retrospectively and remains specific to one artesian well and one Icelandic region. Only five qualifying earthquake sequences occurred across the full record, producing wide uncertainty around performance estimates. The later analysis used criteria derived from the same monitoring program, and it was not a blinded or preregistered real-time forecasting trial. Its low sensitivity means most qualifying earthquakes were not identified. Independent replication at other sites is still needed. No ULF magnetic measurements were analyzed, so the study does not test groundwater–ULF co-occurrence or physical coupling."
+  ],
+  "methods": [
+   "Researchers extended weekly sampling from the Hafralækur artesian well to cover October 2008 through 2023. Stable hydrogen and oxygen isotopes were measured by cavity ring-down spectroscopy, and dissolved elements were measured by ICP-OES. Derived isotope parameters were used to distinguish groundwater mixing from water–rock interaction. An anomaly was defined using deviations of at least two standard deviations from the cumulative mean. A binomial test and retrospective calculations of sensitivity, false-positive rate, and positive predictive value compared four-, five-, and six-month forecast windows with magnitude-5-or-greater earthquake sequences affecting northern Iceland."
+  ],
+  "conceptIds": [
+   "f23d57b7-20e6-4c36-bbfe-b531d6d4b6d3",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "associationIds": [
+   "b30929b7-da04-42c2-93bc-570b249c22fc"
+  ],
+  "topicIds": [
+   "e32460ba-066c-472f-ba19-081586ea8e70"
+  ]
+ },
+ {
+  "id": "8f40017c-de40-47b7-9c02-16e65e79ace0",
+  "slug": "water-geochemistry-and-stable-isotope-changes-record-groundwater-mixing-after-a-regional-e",
+  "title": "Water Geochemistry and Stable Isotope Changes Record Groundwater Mixing After a Regional Earthquake in Northeast India",
+  "doi": "10.1029/2024GC011476",
+  "authors": "Sourav Kumar, Michael Manga, Archana M. Nair, Abhishek Dixit, Chandan Mahanta",
+  "date": "2024-07-14",
+  "url": "https://doi.org/10.1029/2024GC011476",
+  "source": "Geochemistry, Geophysics, Geosystems",
+  "domains": [
+   "hydrogeology",
+   "geochemistry",
+   "seismology",
+   "geophysics"
+  ],
+  "keywords": [
+   "groundwater chemistry",
+   "stable isotopes",
+   "earthquake hydrology",
+   "hydrogeochemical anomolies",
+   "groundwater mixing",
+   "Kopili Fault zone",
+   "Assam earthquake",
+   "Northeast India"
+  ],
+  "sourceType": [
+   "research article"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): Researchers monitored two bore wells in the Kopili Fault zone of northeast India, collecting 406 groundwater samples twice weekly between February 2021 and July 2023. They measured dissolved-element concentrations and stable hydrogen and oxygen isotope ratios to investigate responses to regional earthquakes. No unambiguous groundwater-chemistry changes were detected before the 2021 Assam magnitude 6.4 earthquake. Significant chemical and isotopic changes appeared afterward, including a transient anomaly at one well followed by longer-lasting changes at both wells. The authors interpret these results as evidence that earthquake-induced fracturing or rupture of a hydrological barrier allowed groundwater to mix with a new water source, potentially water associated with the Brahmaputra River."
+  ],
+  "keyFindings": [
+   "Twice-weekly monitoring detected no unambiguous groundwater-chemistry or stable-isotope changes before the 28 April 2021 Assam magnitude 6.4 earthquake. Significant changes appeared after the earthquake: a transient anomaly at one well within approximately two weeks, followed by longer-lasting changes at both wells. Multivariate analysis indicated mixing between groundwater and a newly introduced water source, potentially Brahmaputra River water, following earthquake-induced fracturing or breach of a hydrological barrier. The study therefore supports groundwater geochemistry as a recorder of coseismic and postseismic aquifer change, but not as a demonstrated earthquake precursor in this dataset."
+  ],
+  "limitations": [
+   "Monitoring began only about two months before the main earthquake, providing a short pre-earthquake baseline. Only two wells in one complex hydrological setting were studied, and one well was actively pumped by a commercial bottling plant. Lithological logs were unavailable for the monitored wells, and the proposed river-water mixing source is an interpretation rather than direct proof. Twice-weekly sampling could also miss short-lived signals. Results from one earthquake and one region cannot establish general forecasting performance."
+  ],
+  "methods": [
+   "Researchers collected 406 groundwater samples twice weekly from two bore wells near the Kopili Fault zone between 18 February 2021 and July 2023. Samples were analyzed for major ions, trace elements, and stable hydrogen and oxygen isotope ratios. The team compared the hydrogeochemical time series with regional earthquakes, including the 28 April 2021 magnitude 6.4 Assam earthquake, and used multivariate statistical analyses, including principal component analysis, to evaluate compositional changes and possible mixing processes."
+  ],
+  "conceptIds": [
+   "f23d57b7-20e6-4c36-bbfe-b531d6d4b6d3",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "associationIds": [
+   "b30929b7-da04-42c2-93bc-570b249c22fc"
+  ],
+  "topicIds": [
+   "e32460ba-066c-472f-ba19-081586ea8e70"
+  ]
+ },
+ {
+  "id": "d177428f-edca-48e9-a69b-c8a9c68e12e2",
+  "slug": "changes-in-geochemical-and-isotopic-contents-in-groundwater-before-seismic-events-in-ischi",
+  "title": "Changes in geochemical and isotopic contents in groundwater before seismic events in Ischia Island (Italy)",
+  "doi": "10.1016/j.chemosphere.2023.140935",
+  "authors": "Elena Del Gaudio, Stefania Stevenazzi, Giuseppe Onorati, Daniela Ducci",
+  "date": "2024-02-01",
+  "url": "https://doi.org/10.1016/j.chemosphere.2023.140935",
+  "source": "Chemosphere",
+  "domains": [
+   "hydrogeology",
+   "geochemistry",
+   "seismology",
+   "volcanology"
+  ],
+  "keywords": [
+   "groundwater chemistry",
+   "stable isotopes",
+   "hydrogeochemical anomolies",
+   "earthquake precursors",
+   "arsenic",
+   "electrical conductivity",
+   "Ischia Island",
+   "hydrothermal fluids"
+  ],
+  "sourceType": [
+   "research article"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): Researchers examined groundwater hydrochemistry and stable-isotope records from Ischia Island, Italy, covering 2002–2020, and compared them with 34 seismic events. The database included major and minor dissolved constituents, metals, trace elements, and stable hydrogen and oxygen isotope ratios. Rainfall records from four island stations were also examined to assess meteorological influences. The authors reported anomalies in some groundwater measurements months before some seismic events, particularly arsenic, electrical conductivity, chromium, and vanadium, together with smaller changes in stable hydrogen and oxygen isotope ratios. They proposed that changes in hydrothermal-fluid circulation may contribute, but emphasized that continuous future monitoring is required to confirm the timing and repeatability of these associations."
+  ],
+  "keyFindings": [
+   "Across records spanning 2002–2020 and 34 seismic events, the authors identified changes in selected groundwater variables occurring months before some events. The most notable reported variables were arsenic, chromium, vanadium, and electrical conductivity; smaller variations were also observed in stable hydrogen and oxygen isotope ratios. Some measurements partially returned toward typical concentrations after the events. These results constitute a retrospective temporal association within a volcanic hydrothermal system, not a validated earthquake-forecasting method."
+  ],
+  "limitations": [
+   "The analysis was retrospective and used an existing database rather than a prospectively designed earthquake-forecasting experiment. Sampling was not continuous, limiting precise estimates of when anomalies began and their timing relative to earthquakes. Ischia is a small, complex volcanic and hydrothermal system in which groundwater mixing, rainfall, pumping, and changes in hydrothermal circulation may affect the same measurements. Examining numerous variables and events also creates a risk of coincidental associations. Independent, continuous, prospective monitoring is required before these signals can be considered reproducible or predictive."
+  ],
+  "methods": [
+   "Researchers assembled groundwater chemical and isotopic measurements collected on Ischia Island from 2002 to 2020 and compared them with 34 earthquakes occurring during the same period. The groundwater database included major and minor compounds, metals, trace elements, electrical conductivity, and stable hydrogen and oxygen isotope ratios. For each earthquake, its location, date, time, depth, and magnitude were considered. Rainfall records from four monitoring stations were examined to assess meteorological variability, and temporal changes in groundwater composition around the seismic events were evaluated."
+  ],
+  "conceptIds": [
+   "f23d57b7-20e6-4c36-bbfe-b531d6d4b6d3",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "associationIds": [
+   "b30929b7-da04-42c2-93bc-570b249c22fc"
+  ],
+  "topicIds": [
+   "e32460ba-066c-472f-ba19-081586ea8e70"
+  ]
+ },
+ {
+  "id": "f1414a9a-477d-4aa2-a472-3f908d284672",
+  "slug": "changes-in-the-properties-of-the-statistics-of-physical-and-biophysical-fields-as-earthqua",
+  "title": "Changes in the properties of the statistics of physical and biophysical fields as earthquake precursor",
+  "doi": "10.1016/j.cnsns.2021.106200",
+  "authors": "A. E. Volvach, L. P. Kogan, K. H. Kanonidi, L. I. Nadezhka, I. T. Bubukin, V. B. Shtenberg, A. S. Gordetsov, O. V. Krasnikova, D. I. Kislitsyn",
+  "date": "2022-05-01",
+  "url": "https://doi.org/10.1016/j.cnsns.2021.106200",
+  "source": "Communications in Nonlinear Science and Numerical Simulation",
+  "domains": [
+   "animal behavior",
+   "bioacoustics",
+   "seismology",
+   "geophysics",
+   "electromagnetism",
+   "nonlinear dynamics",
+   "statistical signal analysis"
+  ],
+  "keywords": [
+   "honey-bee colony acoustic activity",
+   "beehive noise",
+   "geomagnetic field",
+   "earthquake precursors",
+   "earthquake occurrence",
+   "biophysical fields",
+   "statistical functionals",
+   "probability distributions",
+   "entropy analysis",
+   "time-series analysis",
+   "nonstationary signals"
+  ],
+  "sourceType": [
+   "research article"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): The authors applied statistical methods to measurements described as physical and biophysical fields, including geomagnetic observations and acoustic noise recorded from a beehive, to investigate whether changes occurred before selected earthquakes. They report changes in the statistical structure of these measurements during periods preceding seismic events and interpret the temporal patterns as possible earthquake precursors. The study is exploratory and retrospective; the reported temporal correspondence does not demonstrate that the earthquakes caused the hive-noise changes, that the bees detected an earthquake-preparation process, or that the measurements can reliably predict future earthquakes."
+  ],
+  "keyFindings": [
+   "The authors report changes in statistical measures derived from geomagnetic-field recordings and acoustic noise recorded inside a beehive during selected periods preceding earthquakes. They describe changes in the form and organization of the calculated statistical functionals and interpret similarities across physical and biophysical measurements as possible precursor phenomena. The results identify retrospective temporal patterns in the selected datasets; they do not demonstrate that bees detected the earthquake-preparation process or establish prospective earthquake-forecasting performance."
+  ],
+  "limitations": [
+   "The analysis was retrospective and focused on selected earthquakes and observation periods, creating substantial risk of event-selection, time-window, and post hoc analytical bias. The paper does not establish a prospectively defined alarm threshold or report sensitivity, specificity, false-alarm frequency, or performance during comparable periods without subsequent earthquakes. Beehive acoustics can change because of temperature, weather, time of day, colony health, queen status, swarming, predators, human activity, sensor placement, and equipment effects; these possible confounders were not controlled sufficiently to establish seismic specificity. Similar statistical changes in geomagnetic and hive-noise data do not by themselves demonstrate a shared mechanism or causation. Independent prospective replication is required before the reported patterns can be considered useful earthquake precursors."
+  ],
+  "methods": [
+   "The researchers analyzed time-series measurements representing physical and biophysical fields, including geomagnetic observations and acoustic noise recorded from a beehive. They transformed measurement sequences into statistical representations and examined how distributional properties and derived statistical functionals changed over time around selected earthquakes. The resulting patterns were compared across measurement types and across periods preceding the seismic events. This was an exploratory retrospective pattern analysis rather than a blinded or prospective forecasting trial."
+  ],
+  "conceptIds": [
+   "49c94cb7-b641-4762-bf5e-1a9159090303",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa",
+   "27b070b9-7dfb-4d20-b82b-db6a2730ad1e"
+  ],
+  "associationIds": [
+   "d18f5d49-39e4-4de9-91a5-d50cfd7c0b18",
+   "2de074f0-658c-4eee-9596-169117317062",
+   "0cca8d24-0132-4d19-904c-734b0c65412f"
+  ],
+  "topicIds": [
+   "891c1ebe-f560-4b90-86a6-3153d402e418",
+   "f079ba4f-0596-4ca4-b784-6f056d6163dd"
+  ]
+ },
+ {
+  "id": "bf3852ab-4b76-4738-b7c3-2d2d76898b87",
+  "slug": "response-to-z-ller-et-al-s-critique-on-potential-short-term-earthquake-forecasting-by-farm",
+  "title": "Response to Zöller et al.'s critique on “Potential short-term earthquake forecasting by farm-animal monitoring”",
+  "doi": "10.1111/eth.13122",
+  "authors": "Martin Wikelski, Uschi Mueller, Paola Scocco, Andrea Catorci, Lev V. Desinov, Mikhail Y. Belyaev, Daniel Keim, Winfried Pohlmeier, Gerhard Fechteler, P. Martin Mai",
+  "date": "2021-01-11",
+  "url": "https://doi.org/10.1111/eth.13122",
+  "source": "Ethology, Volume 127, Issue 3, pages 307–308",
+  "domains": [
+   "animal behaviour",
+   "ethology",
+   "seismology",
+   "statistics"
+  ],
+  "keywords": [
+   "animal behaviour",
+   "earthquake forecasting",
+   "earthquake precursors",
+   "farm animals",
+   "biologging",
+   "collective animal activity",
+   "forecast evaluation",
+   "multisite monitoring",
+   "geophysical observations",
+   "statistical critique"
+  ],
+  "sourceType": [
+   "response",
+   "peer reviewed",
+   "commentary"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): The authors respond to the statistical critique of their farm-animal monitoring study. They acknowledge that only one animal group, one earthquake sequence, and one region were observed, and state clearly that earthquake predictions are not possible—and should not be attempted—from this dataset. They nevertheless argue that the collective animal-activity data may contain information relevant to future local earthquake forecasting when combined with conventional geophysical observations. They propose that future research integrate rigorous forecasting-evaluation methods with longer-term, multisite animal-monitoring data."
+  ],
+  "keyFindings": [
+   "The authors stated that:",
+   "• The original study observed one group of farm animals during one earthquake sequence in one region.",
+   "• Earthquake prediction is not possible—and should not be attempted—from this dataset.",
+   "• They nevertheless maintain that collective animal-activity data may contain information relevant to future local forecasting when combined with conventional geophysical observations.",
+   "• They argue that future studies should combine rigorous forecasting-performance evaluation with appropriately designed animal-monitoring programmes.",
+   "These statements describe a research hypothesis and proposed future direction, not an established forecasting capability."
+  ],
+  "limitations": [
+   "• This response presents no new experimental data or independent validation.",
+   "• It relies on the same single-site, single-animal-group dataset examined in the original paper and critique.",
+   "• The proposed value of combining animal activity with conventional geophysical observations remains hypothetical.",
+   "• The response does not establish prospective forecasting thresholds, false-alarm rates, missed-event rates, or performance on unseen data.",
+   "• Independent, preregistered, multisite studies with predefined alerts and out-of-sample evaluation are required before forecasting utility can be assessed."
+  ],
+  "methods": [
+   "This paper is a methodological response rather than a new observational study. The authors address the statistical critique, clarify the intended scope of their original conclusions, acknowledge the dataset’s limits, and distinguish prediction from exploratory evidence that might inform future forecasting research. They propose integrating animal-monitoring data with conventional geophysical measurements and rigorous forecast-verification methods in future studies."
+  ],
+  "conceptIds": [
+   "eee816ee-d975-42fa-b895-26996292170a",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "associationIds": [
+   "2de074f0-658c-4eee-9596-169117317062"
+  ],
+  "topicIds": [
+   "891c1ebe-f560-4b90-86a6-3153d402e418"
+  ]
+ },
+ {
+  "id": "6911c6f6-90e0-4477-9b11-1340edf899c1",
+  "slug": "comment-on-potential-short-term-earthquake-forecasting-by-farm-animal-monitoring-by-wikels",
+  "title": "Comment on “Potential short-term earthquake forecasting by farm animal monitoring” by Wikelski, Mueller, Scocco, Catorci, Desinov, Belyaev, Keim, Pohlmeier, Fechteler, and Mai",
+  "doi": "10.1111/eth.13105",
+  "authors": "Gert Zöller, Sebastian Hainzl, Frederik Tilmann, Heiko Woith, Torsten Dahm",
+  "date": "2020-10-30",
+  "url": "https://doi.org/10.1111/eth.13105",
+  "source": "Ethology",
+  "domains": [
+   "animal behaviour",
+   "seismology",
+   "statistical analysis",
+   "earthquake forecasting"
+  ],
+  "keywords": [
+   "farm animal behavior",
+   "earthquake forecasting",
+   "animal activity anomalies",
+   "Molchan diagram",
+   "forecasting skill",
+   "false alarms",
+   "failures to predict",
+   "randomization analysis",
+   "seismic clustering",
+   "Norcia earthquake"
+  ],
+  "sourceType": [
+   "commentary"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): The authors independently reanalyzed the farm-animal activity and seismic data used by Wikelski and colleagues to propose potential short-term earthquake forecasting. They argued that the original analysis considered occasions when seismic anomalies were preceded by animal anomalies but did not adequately count animal anomalies followed by no seismic event or seismic anomalies without preceding animal activity. Using Molchan error diagrams and randomized anomaly sequences, they found that the observed animal-activity patterns could not be distinguished from random patterns and did not demonstrate forecasting skill. The study concludes that the available dataset does not justify using the observed farm-animal anomalies for earthquake forecasting."
+  ],
+  "keyFindings": [
+   "When successful predictions, false alarms, and failures to predict were all included, the animal-based forecasting results lay close to random-performance expectations. Many randomized animal-anomaly sequences performed better than the observed sequence. The proposed 20-hour alarm window left the alarm active for much of the monitoring period, making its apparent success operationally uninformative. A simple forecast based only on recent seismic activity generally performed better because earthquakes cluster in time. Randomization tests also showed that the reported relationship between anticipation time and earthquake distance could arise from the space-time clustering of the earthquakes. The reanalysis therefore found no demonstrated forecasting power in the animal-activity signal."
+  ],
+  "limitations": [
+   "This was a statistical reanalysis of one previously published dataset rather than an independent animal-monitoring experiment. The underlying observations involved one group of cows, sheep, and dogs in one earthquake-prone region during three relatively short monitoring periods. Animal activity contained substantial non-seismic variation associated with daily routines, farming activities, housing conditions, weather, and other disturbances. The earthquake sequence was strongly clustered, reducing the number of effectively independent seismic observations. Consequently, the analysis directly challenges the forecasting interpretation of this dataset but cannot establish that animals never respond to any physical process associated with an impending earthquake. Longer prospective studies across independent locations, species, and earthquake sequences would be required."
+  ],
+  "methods": [
+   "The authors downloaded the animal-activity data, earthquake-derived peak-ground-acceleration series, and code supplied with the original study. The dataset covered three monitoring periods involving tagged cows, sheep, and dogs near the 2016 magnitude 6.6 Norcia earthquake sequence in Italy. Animal and seismic anomalies were defined using the original two-standard-deviation thresholds. Molchan error diagrams were constructed for alarm windows of different durations so that successful forecasts, false alarms, and failures to predict were evaluated together. Forecast performance was compared with randomized timings of animal anomalies and with a simple forecast based on the temporal clustering of seismic activity. The reported relationship between anticipation time and hypocentral distance was also tested using 1,000 randomized animal-anomaly sequences."
+  ],
+  "conceptIds": [
+   "eee816ee-d975-42fa-b895-26996292170a",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "associationIds": [
+   "2de074f0-658c-4eee-9596-169117317062"
+  ],
+  "topicIds": []
+ },
+ {
+  "id": "c81f6f32-d1d6-47ca-9b08-5483cf6a03a9",
+  "slug": "potential-short-term-earthquake-forecasting-by-farm-animal-monitoring",
+  "title": "Potential short-term earthquake forecasting by farm animal monitoring",
+  "doi": "10.1111/eth.13078",
+  "authors": "Martin Wikelski, Uschi Mueller, Paola Scocco, Andrea Catorci, Lev V. Desinov, Mikhail Y. Belyaev, Daniel Keim, Winfried Pohlmeier, Gerhard Fechteler, P. Martin Mai",
+  "date": "2020-07-03",
+  "url": "https://doi.org/10.1111/eth.13078",
+  "source": "Ethology, Volume 126, Issue 9, pages 931–941",
+  "domains": [
+   "animal behaviour",
+   "ethology",
+   "seismology",
+   "biologging"
+  ],
+  "keywords": [
+   "animal behaviour",
+   "earthquake precursors",
+   "seismic activity",
+   "farm animals",
+   "cows",
+   "sheep",
+   "dogs",
+   "biologging",
+   "accelerometers",
+   "collective activity",
+   "earthquake forecasting"
+  ],
+  "sourceType": [
+   "research article",
+   "peer reviewed",
+   "observational study"
+  ],
+  "summary": [
+   "WIVVI summary: Researchers used biologging sensors to monitor the collective activity of cows, sheep, and dogs in an earthquake-prone region of central Italy. The reported animal activity patterns were compared with nearby earthquake occurrence, distance, and magnitude. The authors reported unusual collective activity before some earthquakes, particularly while the animals were housed in a stable, and proposed that continuous animal monitoring might contribute to short-term seismic research. These observational findings do not establish a reliable earthquake-prediction method."
+  ],
+  "keyFindings": [
+   "The authors reported that:",
+   "• Collective animal activity increased before some nearby earthquakes while the animals were housed in a stable.",
+   "• Comparable anticipatory patterns were not detected while the animals were grazing freely on pasture.",
+   "• Reported warning times ranged from approximately 1 to 20 hours and tended to increase as the animals’ distance from the earthquake hypocentre decreased.",
+   "• Combining observations across cows, sheep, and dogs appeared more informative than examining individual animals alone.",
+   "These are the authors’ reported results, not independently established forecasting capability."
+  ],
+  "limitations": [
+   "• This was an observational study conducted in one region with a limited group of animals; it does not establish causation or generalizability.",
+   "• Activity can be affected by feeding, handling, weather, predators, noise, human presence, housing conditions, and other uncontrolled influences.",
+   "• The reported pattern appeared in the stable but not on pasture, showing that environmental context substantially affected the result.",
+   "• A published critique argued that the analysis did not adequately distinguish the reported patterns from chance or fully assess false alarms and missed earthquakes.",
+   "• In their subsequent response, the authors acknowledged that earthquake prediction is not possible from this dataset and should not be attempted.",
+   "• Independent, preregistered replication with prospective alert thresholds and out-of-sample testing is required before forecasting value can be assessed."
+  ],
+  "methods": [
+   "Researchers attached biologging sensors to cows, sheep, and dogs on a farm near the epicentre of the 2016 magnitude-6.6 Norcia earthquake in central Italy. Animal activity was monitored continuously during parts of the 2016–2017 earthquake sequence, including periods in a stable and on pasture. The researchers aggregated activity across the animal group and compared it with the timing, magnitude, hypocentral distance, and estimated arrival of thousands of recorded earthquakes: 5,304 events in 2016 and 12,948 in 2017, spanning magnitudes 0.4–6.6. Statistical thresholds were used to identify unusually elevated collective activity and examine whether it occurred before seismic events."
+  ],
+  "conceptIds": [
+   "eee816ee-d975-42fa-b895-26996292170a",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "associationIds": [
+   "2de074f0-658c-4eee-9596-169117317062"
+  ],
+  "topicIds": [
+   "891c1ebe-f560-4b90-86a6-3153d402e418"
+  ]
+ },
+ {
+  "id": "8a55ea0d-2469-4880-9527-bfd3fc3c5842",
+  "slug": "can-animals-predict-earthquakes",
+  "title": "Can Animals Predict Earthquakes?",
+  "doi": "10.1785/0120170313",
+  "authors": "Heiko Woith, Gesa M. Petersen, Sebastian Hainzl, Torsten Dahm",
+  "date": "2018-04-17",
+  "url": "https://doi.org/10.1785/0120170313",
+  "source": "Bulletin of the Seismological Society of America",
+  "domains": [
+   "animal behaviour",
+   "seismology",
+   "earthquake forecasting",
+   "evidence synthesis"
+  ],
+  "keywords": [
+   "animal behaviour",
+   "earthquake prediction",
+   "earthquake precursors",
+   "abnormal animal behavior",
+   "systematic review",
+   "foreshocks",
+   "seismic sensing",
+   "retrospective reports",
+   "observational bias",
+   "time-series monitoring"
+  ],
+  "sourceType": [
+   "review article"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): This review evaluated published claims that abnormal animal behavior can precede earthquakes. The authors examined 180 publications and assembled 729 reported observations from 44 of them, representing more than 130 animal species and 160 earthquakes. Reported anticipation times ranged from seconds to months, and reported distances ranged from a few kilometers to hundreds of kilometers. However, most evidence consisted of isolated, retrospective observations rather than continuous controlled records; only 14 published time series were identified, and these were generally short or incompletely presented. The timing distribution of reported animal anomalies resembled the timing of foreshocks, suggesting that some animals may have reacted to weak seismic events that people did not notice rather than to a distinct pre-earthquake process. The review found insufficient evidence that animal behavior can reliably forecast earthquakes."
+  ],
+  "keyFindings": [
+   "The review identified 729 reports of abnormal behavior involving more than 130 species and 160 earthquakes, but the reports varied enormously in claimed anticipation time, distance, species, behavior, and earthquake magnitude. Only 14 continuous time series were found; most evidence consisted of single retrospective observations without documented baseline behavior or comparable periods when no earthquake occurred. Many published records lacked sufficiently defined prediction criteria, controls, or complete datasets. The temporal distribution of reported animal anomalies closely resembled the distribution of foreshocks, supporting the possibility that some animals responded to weak ground motion after an earthquake sequence had already begun. The available literature did not demonstrate a consistent, reproducible animal behavior that could reliably predict an earthquake’s time, location, and magnitude."
+  ],
+  "limitations": [
+   "The review was constrained by the quality and heterogeneity of the underlying literature. Reports used different species, behavioral definitions, observation methods, earthquake thresholds, distances, and anticipation periods, preventing a conventional quantitative meta-analysis of forecasting performance. Most observations were retrospective and vulnerable to selective reporting, recall bias, missing negative observation,s and uncertainty about the animals’ normal behavior. Published time series were scarce, short, or incompletely displayed. The review could not determine what proportion of unreported earthquakes had no preceding animal anomaly or how often unusual animal behavior occurred without a subsequent earthquake. Its conclusions show that reliable predictive ability had not been demonstrated; they do not prove that no animal can ever detect foreshocks or other earthquake-associated physical changes."
+  ],
+  "methods": [
+   "The authors reviewed 180 publications concerning abnormal animal behavior before earthquakes. From 44 publications containing sufficiently extractable observations, they compiled 729 reports associated with 160 earthquakes and more than 130 animal species. The records were evaluated for claimed anticipation time, distance from the earthquake, earthquake magnitude, species, type of behavior, and observation quality. The analysis examined proposed magnitude–distance relationships, compared the timing of animal anomalies with the statistical timing of foreshocks, and assessed whether the publications supplied continuous time series, baseline observations, controls, and sufficiently defined criteria for testing predictive performance."
+  ],
+  "conceptIds": [
+   "eee816ee-d975-42fa-b895-26996292170a",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa",
+   "41634c0f-0bd2-482b-9b5c-11862d86578a"
+  ],
+  "associationIds": [
+   "2de074f0-658c-4eee-9596-169117317062",
+   "a38f24d1-5c3a-46d9-830c-1e2b2f556164"
+  ],
+  "topicIds": [
+   "891c1ebe-f560-4b90-86a6-3153d402e418"
+  ]
+ },
+ {
+  "id": "caa6f24f-740a-40ae-b6e7-1b60ec795de7",
+  "slug": "groundwater-oxygen-isotope-anomaly-before-the-m6-6-tottori-earthquake-in-southwest-japan",
+  "title": "Groundwater oxygen isotope anomaly before the M6.6 Tottori earthquake in Southwest Japan",
+  "doi": "10.1038/s41598-018-23303-8",
+  "authors": "Satoki Onda, Yuji Sano, Naoto Takahata, Takanori Kagoshima, Toshihiro Miyajima, Tomo Shibata, Daniele L. Pinti, Tefang Lan, Nak Kyu Kim, Minoru Kusakabe, Yoshiro Nishio",
+  "date": "2018-03-19",
+  "url": "https://doi.org/10.1038/s41598-018-23303-8",
+  "source": "Scientific Reports",
+  "domains": [
+   "hydrogeology",
+   "isotope geochemistry",
+   "geochemistry",
+   "seismology"
+  ],
+  "keywords": [
+   "groundwater isotopes",
+   "oxygen isotope anomaly",
+   "stable isotopes",
+   "earthquake precursors",
+   "Tottori earthquake",
+   "water-rock interaction",
+   "crustal strain",
+   "deep groundwater"
+  ],
+  "sourceType": [
+   "research article"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): Researchers examined oxygen- and hydrogen-isotope measurements from 27 samples of bottled deep groundwater collected between September 2015 and July 2017 from a well approximately 5 km west of the epicenter of the October 2016 magnitude 6.6 Tottori earthquake in southwest Japan. They reported an oxygen-isotope anomaly reaching approximately +0.24‰ relative to an estimated background trend several months before the earthquake, followed by a smaller change close to the event. Hydrogen-isotope values did not show a corresponding pre-earthquake anomaly. Measurements of helium in regional hot springs and preliminary laboratory rock-crushing experiments were used to investigate whether deformation-enhanced water–rock interaction could provide a physical explanation. The observations represent a retrospective single-event association and require independent, prospective replication before they can be considered useful for earthquake forecasting."
+  ],
+  "keyFindings": [
+   "The study reported two deviations in groundwater oxygen-isotope composition before the magnitude 6.6 Tottori earthquake. The largest was a positive δ18O deviation of +0.24 ± 0.05‰ approximately two months before the event; a smaller negative deviation of −0.07 ± 0.05‰ was measured three days before it. No comparable pre-earthquake anomaly was identified in hydrogen-isotope values. Small increases in chloride and sulfate were also reported, although their analytical uncertainties were relatively large. The authors proposed that deformation-related microfracturing may have increased water–rock interaction, but the observations were retrospective and do not demonstrate a reliable earthquake-prediction capability."
+  ],
+  "limitations": [
+   "The study concerned one earthquake and groundwater from a single well approximately 5 km from the epicenter, so the findings cannot establish that the reported pattern is reproducible across events, aquifers, or regions. Samples consisted of commercially bottled groundwater rather than measurements from a purpose-designed continuous monitoring system. The background oxygen-isotope trend was estimated retrospectively using a spline after masking the period treated as anomalous, creating a risk that the anomaly’s magnitude depends partly on the analytical choices. No nearby record of pre-earthquake volumetric strain or contemporaneous pre-event helium anomaly was available to test the proposed mechanism directly. The frozen rock-crushing experiment was preliminary and had substantial uncertainty. Independent prospective monitoring with predefined anomaly criteria and suitable environmental controls is necessary before predictive value can be assessed."
+  ],
+  "methods": [
+   "Researchers analyzed 27 samples of commercially bottled groundwater drawn from a 240-m-deep aquifer at the Hakusan Meisui site, approximately 5 km west of the 2016 Tottori earthquake epicenter. The samples covered September 2015 through July 2017. Oxygen and hydrogen isotope ratios were measured using cavity ring-down spectroscopy and calibrated against water standards. Chloride and sulfate were measured by ion chromatography. The observed δ18O record was compared with an estimated background trend to identify deviations around the earthquake. Helium abundance and isotope composition were measured in hot-spring samples collected in the surrounding region after the event. Preliminary frozen rock-crushing experiments using local granitic aquifer material were also conducted to examine whether mechanical fracturing could produce helium release and oxygen-isotope shifts through water–rock interaction."
+  ],
+  "conceptIds": [
+   "f23d57b7-20e6-4c36-bbfe-b531d6d4b6d3",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "associationIds": [
+   "b30929b7-da04-42c2-93bc-570b249c22fc"
+  ],
+  "topicIds": [
+   "e32460ba-066c-472f-ba19-081586ea8e70"
+  ]
+ },
+ {
+  "id": "165b082e-3669-4006-9e52-e61530675e53",
+  "slug": "statistical-evaluations-of-variations-in-dairy-cows-milk-yields-as-a-precursor-of-earthqua",
+  "title": "Statistical Evaluations of Variations in Dairy Cows’ Milk Yields as a Precursor of Earthquakes",
+  "doi": "10.3390/ani7030019",
+  "authors": "Hiroyuki Yamauchi, Masashi Hayakawa, Tomokazu Asano, Nobuyo Ohtani, Mitsuaki Ohta",
+  "date": "2017-03-08",
+  "url": "https://doi.org/10.3390/ani7030019",
+  "source": "Animals",
+  "domains": [
+   "dairy science",
+   "animal physiology",
+   "seismology",
+   "time-series analysis",
+   "ionospheric science",
+   "electromagnetism"
+  ],
+  "keywords": [
+   "dairy cows",
+   "milk yield",
+   "milk production",
+   "earthquake precursors",
+   "earthquake occurrence",
+   "longitudinal monitoring",
+   "time-series analysis",
+   "cross-correlation",
+   "very low frequency",
+   "low frequency",
+   "ionospheric perturbations",
+   "animal physiology"
+  ],
+  "sourceType": [
+   "research article"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): Researchers examined one year of daily dairy-cow milk-yield records to test whether production varied systematically before ten nearby earthquakes of different magnitudes. Cross-correlation analysis identified a negative association approximately three weeks before the earthquakes, followed by a positive association about one and a half weeks beforehand that gradually approached zero near the event dates. The researchers also compared milk-yield changes with very-low-frequency and low-frequency radio-propagation measurements interpreted as indicators of lower-ionospheric disturbances. The reported milk-yield decreases occurred earlier than those radio anomalies. These results suggest a possible temporally ordered association, but the small number of earthquakes and exploratory observational design do not establish causation, a biological sensing mechanism, or reliable earthquake forecasting."
+  ],
+  "keyFindings": [
+   "Cross-correlation analysis of one year of daily milk-yield records and ten earthquakes found a statistically significant negative association approximately three weeks before the earthquake dates. A positive association appeared roughly one and a half weeks beforehand and diminished as the earthquake dates approached. Very-low-frequency and low-frequency radio-propagation anomalies were reported before all ten earthquakes and occurred after the milk-yield decreases. The temporal pattern is notable, but it does not demonstrate that the earthquakes caused the production changes or that milk yield can reliably predict future earthquakes."
+  ],
+  "limitations": [
+   "The analysis covered only one year and ten earthquakes, providing limited statistical power and preventing robust assessment across different years, farms, herds, regions, seasons, and seismic settings. Milk production is affected by lactation stage, pregnancy, health, feed, temperature, humidity, husbandry, farm operations, and other stressors that may produce temporal patterns unrelated to earthquakes. Cross-correlation across multiple time lags can identify apparently significant relationships by chance unless testing choices, multiplicity, autocorrelation, and model validation are rigorously controlled. The study did not use a prospectively declared alarm rule or an independent validation dataset and therefore could not establish sensitivity, specificity, false-alarm frequency, or practical forecasting performance. The ordering of milk-yield and ionospheric changes does not demonstrate that they shared a cause, and the proposed involvement of ultralow-frequency magnetic fields remains hypothetical."
+  ],
+  "methods": [
+   "Researchers analyzed one year of routinely recorded daily milk yields from dairy cows and selected ten earthquakes using magnitude and distance criteria intended to identify events potentially relevant to the farm. Expected production patterns and known influences on milk yield were considered when deriving daily variations. Cross-correlation analysis was used to examine statistical relationships between milk-yield changes and earthquake occurrence at different lead times. The timing of the milk-yield results was then compared with very-low-frequency and low-frequency radio-propagation measurements used as indicators of possible lower-ionospheric disturbances. The study was observational and retrospective rather than a prospective forecasting trial."
+  ],
+  "conceptIds": [
+   "57659bef-183e-4399-9851-72f96f1dbbf1",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "associationIds": [
+   "d7b16a12-c016-4575-ac3f-2806a827ba65"
+  ],
+  "topicIds": []
+ },
+ {
+  "id": "72c53152-8a25-4143-8984-2f5f57777140",
+  "slug": "changes-in-animal-activity-prior-to-a-major-m-7-earthquake-in-the-peruvian-andes",
+  "title": "Changes in animal activity prior to a major (M = 7) earthquake in the Peruvian Andes",
+  "doi": "10.1016/j.pce.2015.02.012",
+  "authors": "Rachel A. Grant, Jean-Pierre Raulin, Friedemann T. Freund",
+  "date": "2015-03-01",
+  "url": "https://doi.org/10.1016/j.pce.2015.02.012",
+  "source": "Physics and Chemistry of the Earth",
+  "domains": [
+   "animal behaviour",
+   "seismology",
+   "wildlife ecology",
+   "ionospheric science",
+   "electromagnetism"
+  ],
+  "keywords": [
+   "wildlife activity",
+   "camera traps",
+   "animal behaviour",
+   "earthquake precursors",
+   "Contamana earthquake",
+   "Peruvian Andes",
+   "mammals",
+   "birds",
+   "very low frequency",
+   "ionospheric perturbations",
+   "positive air ions",
+   "pre-seismic signals"
+  ],
+  "sourceType": [
+   "research article"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): Researchers examined motion-triggered camera records of mammals and birds in Yanachaga National Park, Peru, before the 2011 magnitude 7.0 Contamana earthquake. Recorded animal activity declined significantly during the three weeks preceding the earthquake, with the decline accelerating during the final eight days. The study also examined nighttime very-low-frequency radio-signal measurements along propagation paths crossing the epicentral region and reported ionospheric phase disturbances beginning approximately two weeks before the event. The authors proposed that both observations might be connected to stress-activated electrical processes in the Earth’s crust. However, the study concerns a single earthquake and does not establish that the animal or ionospheric changes were caused by earthquake preparation or could reliably forecast future events."
+  ],
+  "keyFindings": [
+   "The number of animals recorded by motion-triggered cameras declined during approximately three weeks before the magnitude 7.0 Contamana earthquake, with the decline becoming more pronounced during the final eight days. The cameras recorded no animal activity during the last five to seven days before the event. Nighttime very-low-frequency radio measurements also showed short-duration ionospheric phase disturbances beginning approximately two weeks before the earthquake. These temporally overlapping observations are notable, but they represent an association surrounding one earthquake and do not demonstrate forecasting reliability or a causal connection between crustal processes, ionospheric disturbances, and animal activity."
+  ],
+  "limitations": [
+   "The analysis centered on one earthquake, one protected area, and a limited pre-event observation period, so the pattern could not be tested across independent earthquakes, locations, seasons, or animal communities. Camera detections measure animals passing within sensor range rather than total abundance or a specific behavior; changes in weather, food availability, migration, reproduction, predator activity, camera performance, or ordinary movement could therefore affect the daily counts. The study did not use a prospectively declared alarm threshold and could not estimate sensitivity, specificity, false-alarm frequency, or the rate at which similar declines occurred without a subsequent earthquake. The proposed connection among crustal stress, air ionization, ionospheric disturbances, and animal avoidance remains a hypothesis rather than a demonstrated causal pathway. Consequently, the findings should be treated as an interesting single-event observation, not evidence of reliable earthquake prediction."
+  ],
+  "methods": [
+   "Researchers analyzed records from motion-triggered cameras operating in Yanachaga National Park, Peru, before the 2011 magnitude 7.0 Contamana earthquake. Mammal and bird detections were aggregated as an index of daily animal activity and examined for changes during the approximately 30-day period preceding the event, with comparisons made to periods of lower seismic activity. The study also analyzed nighttime phase measurements from very-low-frequency radio transmissions whose propagation paths crossed the broader epicentral region. The timing of changes in camera detections and ionospheric phase measurements was compared to the earthquake date, and the authors considered stress-activated electrical charge carriers and atmospheric ionization as a possible common mechanism."
+  ],
+  "conceptIds": [
+   "eee816ee-d975-42fa-b895-26996292170a",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa",
+   "41634c0f-0bd2-482b-9b5c-11862d86578a"
+  ],
+  "associationIds": [
+   "2de074f0-658c-4eee-9596-169117317062",
+   "d18f5d49-39e4-4de9-91a5-d50cfd7c0b18",
+   "a38f24d1-5c3a-46d9-830c-1e2b2f556164"
+  ],
+  "topicIds": [
+   "891c1ebe-f560-4b90-86a6-3153d402e418"
+  ]
+ },
+ {
+  "id": "be6c6c1e-150c-4e80-8926-d64987dc956d",
+  "slug": "changes-in-groundwater-chemistry-before-two-consecutive-earthquakes-in-iceland",
+  "title": "Changes in groundwater chemistry before two consecutive earthquakes in Iceland",
+  "doi": "10.1038/ngeo2250",
+  "authors": "Alasdair Skelton, Margareta Andrén, Hrefna Kristmannsdóttir, Gabrielle Stockmann, Carl-Magnus Mörth, Árny Sveinbjörnsdóttir, Sigurjón Jónsson, Erik Sturkell, Helga Rakel Guðrúnardóttir, Hreinn Hjartarson, Heike Siegmund, Ingrid Kockum",
+  "date": "2014-09-21",
+  "url": "https://doi.org/10.1038/ngeo2250",
+  "source": "Nature Geoscience",
+  "domains": [
+   "hydrogeology",
+   "geochemistry",
+   "seismology",
+   "geophysics"
+  ],
+  "keywords": [
+   "groundwater chemistry",
+   "earthquake precursors",
+   "hydrogeochemical anomolies",
+   "stable isotopes",
+   "dissolved elements",
+   "Iceland"
+  ],
+  "sourceType": [
+   "research article"
+  ],
+  "summary": [
+   "Weekly samples from a 100-m-deep artesian well in northern Iceland were analyzed from 2008 to 2013. Changes in stable hydrogen and oxygen isotope ratios and dissolved-element concentrations appeared four to six months before two earthquakes exceeding magnitude 5. Statistical analysis linked the chemical changes with the earthquake sequence, and the authors proposed stress-related crustal dilation and mixing of groundwater sources as a possible mechanism. The observations came from one monitoring site and two earthquakes, so they support further prospective research rather than establishing a reliable general earthquake predictor."
+  ],
+  "keyFindings": [
+   "Weekly groundwater samples collected from a single artesian well between 2008 and 2013 showed statistically identified changes in stable-isotope ratios and dissolved-element concentrations four to six months before two magnitude-greater-than-5 earthquakes. The authors interpreted the pattern as possible mixing of groundwater sources caused by stress-related crustal dilation. The study provides evidence of a site-specific temporal association, but it does not demonstrate a universal or operationally reliable earthquake-prediction signal."
+  ],
+  "limitations": [
+   "The evidence comes from one borehole and only two nearby earthquakes, limiting statistical power and geographic generalizability. The analysis was retrospective rather than a preregistered prospective prediction test. Site-specific hydrogeology, seasonal processes, sampling frequency, and other environmental influences may affect the observed chemistry. The study did not measure ULF magnetic fields, so it cannot establish co-occurrence or coupling between groundwater and ULF anomalies."
+  ],
+  "methods": [
+   "Groundwater was sampled weekly from a 100-m-deep flowing artesian well at Hafralækur in northern Iceland from 2008 through 2013. Researchers measured stable hydrogen and oxygen isotope ratios and concentrations of dissolved sodium, silicon, calcium, and potassium. The resulting time series was statistically examined for chemical changes in relation to two nearby earthquakes above magnitude 5 in October 2012 and April 2013."
+  ],
+  "conceptIds": [
+   "f23d57b7-20e6-4c36-bbfe-b531d6d4b6d3",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "associationIds": [
+   "b30929b7-da04-42c2-93bc-570b249c22fc"
+  ],
+  "topicIds": [
+   "e32460ba-066c-472f-ba19-081586ea8e70"
+  ]
+ },
+ {
+  "id": "e7b1a4cc-eb68-47fe-b6b1-e43704f55106",
+  "slug": "unusual-animal-behavior-preceding-the-2011-earthquake-off-the-pacific-coast-of-tohoku-japa",
+  "title": "Unusual Animal Behavior Preceding the 2011 Earthquake off the Pacific Coast of Tohoku, Japan: A Way to Predict the Approach of Large Earthquakes",
+  "doi": "10.3390/ani4020131",
+  "authors": "Hiroyuki Yamauchi, Hidehiko Uchiyama, Nobuyo Ohtani, Mitsuaki Ohta",
+  "date": "2014-04-03",
+  "url": "https://doi.org/10.3390/ani4020131",
+  "source": "Animals",
+  "domains": [
+   "animal behaviour",
+   "veterinary science",
+   "dairy science",
+   "seismology",
+   "survey research",
+   "earthquake forecasting"
+  ],
+  "keywords": [
+   "unusual animal behavior",
+   "companion animals",
+   "dogs",
+   "cats",
+   "dairy cows",
+   "milk yield",
+   "Tohoku earthquake",
+   "retrospective questionnaire",
+   "owner reports",
+   "earthquake precursors",
+   "earthquake occurrence",
+   "distance analysis",
+   "observational study"
+  ],
+  "sourceType": [
+   "research article"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): This study examined possible animal-related changes before the 11 March 2011 magnitude 9.0 Tohoku earthquake in Japan. Researchers retrospectively surveyed dog and cat owners about unusual behavior observed before the earthquake and separately analyzed routinely recorded milk yields from dairy facilities at different distances from the epicenter. Of 1,259 dog owners and 703 cat owners, 236 and 115, respectively, reported unusual behavior, most commonly restlessness and predominantly within one day before the earthquake. Milk yield decreased at the facility closest to the epicenter, approximately 340 km away, during several days preceding the event, while comparable decreases were not identified at the more distant facilities. The observations generated testable hypotheses but do not establish that the animals anticipated the earthquake or that either measure can provide reliable prospective forecasts."
+  ],
+  "keyFindings": [
+   "A retrospective survey found that 236 of 1,259 dog owners and 115 of 703 cat owners reported unusual behavior before the 2011 Tohoku earthquake. Restlessness was the most frequently reported behavioral change, and most reports concerned behavior occurring within one day before the earthquake. The analysis reported an association between the occurrence of unusual behavior and distance from the epicenter. Separately, dairy-cow milk yield decreased during several days before the earthquake at the studied facility closest to the epicenter, approximately 340 km away, whereas the two more distant facilities did not show comparable decreases. These results document reported and recorded anomalies associated with one major earthquake, but they do not demonstrate prospective forecasting accuracy."
+  ],
+  "limitations": [
+   "The companion-animal evidence was collected through an internet questionnaire approximately nine to ten months after the earthquake and was therefore vulnerable to recall bias, selective participation, altered memories, media influence, and awareness of the event. Owners were not prospectively recording behavior against predefined criteria, and the analysis lacked comparable reporting data from periods without a subsequent major earthquake. “Unusual behavior” included diverse behaviors and subjective judgments rather than one standardized biological measure.",
+   "The milk-yield analysis concerned one earthquake and only three facilities, with the reported decrease confined to the closest facility. Milk production can be affected by lactation stage, health, feed, weather, husbandry, farm operations, and other stressors. The study did not use a prospectively declared alarm rule or quantify sensitivity, specificity, missed events, or false-alarm frequency across independent earthquakes. Consequently, the findings cannot establish causation, a sensing mechanism, or reliable earthquake prediction."
+  ],
+  "methods": [
+   "Researchers conducted an internet questionnaire in December 2011 and January 2012 asking dog and cat owners about unusual behavior observed before the 11 March 2011 Tohoku earthquake. Responses from 1,259 dog owners and 703 cat owners were categorized by behavior type and reported timing. Statistical models were used to examine whether reports varied with factors including distance from the earthquake epicenter.",
+   "The researchers also obtained routinely recorded daily milk-yield data from dairy facilities in Ibaraki, Kanagawa, and Shizuoka prefectures. Records preceding the earthquake were examined for deviations from expected milk production, with adjustments intended to account for ordinary production changes. Results were compared among facilities at different epicentral distances. Both components were retrospective observational analyses rather than prospective forecasting trials."
+  ],
+  "conceptIds": [
+   "eee816ee-d975-42fa-b895-26996292170a",
+   "57659bef-183e-4399-9851-72f96f1dbbf1",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "associationIds": [
+   "2de074f0-658c-4eee-9596-169117317062",
+   "d7b16a12-c016-4575-ac3f-2806a827ba65"
+  ],
+  "topicIds": []
+ },
+ {
+  "id": "adfc320b-acbe-407d-b075-0df6f1a2587c",
+  "slug": "satellite-observations-of-schumann-resonances-in-the-earth-s-ionosphere",
+  "title": "Satellite observations of Schumann resonances in the Earth's ionosphere",
+  "doi": "10.1029/2011GL049668",
+  "authors": "Fernando Simões, Robert Pfaff, Henry Freudenreich",
+  "date": "2011-11-16",
+  "url": "https://doi.org/10.1029/2011GL049668",
+  "source": "Geophysical Research Letters, Volume 38, Issue 22, Article L22101",
+  "domains": [
+   "geophysics",
+   "space physics",
+   "electromagnetism",
+   "atmospheric science"
+  ],
+  "keywords": [
+   "Schumann resonance",
+   "extremely low frequency",
+   "ELF electromagnetic fields",
+   "Earth-ionosphere cavity",
+   "ionosphere",
+   "atmospheric electricity",
+   "lightning",
+   "satellite observations",
+   "C/NOFS"
+  ],
+  "sourceType": [
+   "research article",
+   "peer reviewed"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): The study used satellite electric-field measurements to identify Schumann-resonance signatures in the ionosphere at altitudes well above the conventional Earth–ionosphere resonant cavity. The observed frequency patterns were consistent with ground measurements and support a model in which extremely-low-frequency energy can leak upward through the ionosphere. The results suggest that existing ELF-propagation models may require revision and that orbital measurements could help investigate atmospheric electricity on Earth and other planets."
+  ],
+  "keyFindings": [
+   "Schumann-resonance-like spectral signatures were detected by the C/NOFS satellite at approximately 400–850 km altitude, mainly during nighttime conditions. Their frequency pattern was consistent with theoretical expectations and ground-based observations. The results support the interpretation that the Earth–ionosphere resonant cavity is electromagnetically “leaky,” allowing detectable ELF signals above its conventionally defined upper boundary. The authors also identify possible orbital remote-sensing applications for atmospheric electricity."
+  ],
+  "limitations": [
+   "This was an observational detection study, not a test of earthquake prediction, biological effects, or deliberate resonance. Interpretation depends on identifying spectral patterns as Schumann resonances and on assumptions about ELF propagation through a variable ionosphere. Satellite sampling, nighttime observation conditions, plasma-density variation, and signal amplitude constrain generalization. The findings support leakage through the ionosphere but do not establish that Schumann resonances drive unrelated Earth-system phenomena."
+  ],
+  "methods": [
+   "The researchers analyzed electric-field measurements collected by the C/NOFS satellite while it sampled the ionosphere at roughly 400–850 km altitude. They examined nighttime ELF spectra for recurring resonance-frequency patterns and compared those patterns with theoretical Schumann-resonance frequencies and ground-based observations. The study used the satellite’s electric-field probe system to evaluate whether signals associated with the Earth–ionosphere cavity could be detected in space."
+  ],
+  "conceptIds": [
+   "1651512a-02dd-43e3-99d6-cd954f8703c1",
+   "27b070b9-7dfb-4d20-b82b-db6a2730ad1e"
+  ],
+  "associationIds": [
+   "0cca8d24-0132-4d19-904c-734b0c65412f"
+  ],
+  "topicIds": [
+   "c9ff3e0a-3ab1-44c6-bfaf-4ebea0fad716",
+   "f079ba4f-0596-4ca4-b784-6f056d6163dd"
+  ]
+ },
+ {
+  "id": "91fecc04-7cea-4e2d-8e01-35ab095a6e21",
+  "slug": "experimental-evidence-on-formation-of-imminent-and-short-term-hydrochemical-precursors-for",
+  "title": "Experimental evidence on formation of imminent and short-term hydrochemical precursors for earthquakes",
+  "doi": "10.1016/j.apgeochem.2010.01.015",
+  "authors": "Jianguo Du, Kazuhiro Amita, Shinji Ohsawa, Youlian Zhang, Chunli Kang, Makoto Yamada",
+  "date": "2010-04-01",
+  "url": "https://doi.org/10.1016/j.apgeochem.2010.01.015",
+  "source": "Applied Geochemistry",
+  "domains": [
+   "hydrogeology",
+   "geochemistry",
+   "experimental geochemistry",
+   "seismology"
+  ],
+  "keywords": [
+   "hydrochemical precursors",
+   "water-rock interaction",
+   "brittle aquifers",
+   "microfracturing",
+   "ion concentrations",
+   "granodiorite",
+   "trachyandesite",
+   "mineral dissolution",
+   "groundwater chemistry",
+   "tectonic stress"
+  ],
+  "sourceType": [
+   "research article"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): Researchers conducted 61 laboratory soaking experiments to investigate whether water–rock reactions following rock fragmentation could generate rapid hydrochemical changes resembling proposed earthquake precursors. Granodiorite and trachyandesite grains of different sizes were exposed to three chemically distinct waters for periods ranging from 6 to 168 hours. Measurable increases and decreases in dissolved-ion concentrations occurred over short timescales. The magnitude and direction of these changes depended on grain size, mineral dissolution, secondary-mineral precipitation, and the initial chemistry of the rock and water. The results support the plausibility of water–rock reactions in newly fractured brittle aquifers as one possible mechanism for hydrochemical anomalies. However, the experiments did not reproduce tectonic loading or demonstrate that comparable changes occur reliably before earthquakes."
+  ],
+  "keyFindings": [
+   "Water–rock reactions produced measurable changes in dissolved-ion concentrations after exposure periods as short as six hours. In experiments using granodiorite and deionized water, calcium and bicarbonate concentrations increased with soaking time, while several other ions changed little or responded differently depending on the experimental conditions. Smaller rock grains generally produced larger chemical changes, consistent with their greater reactive surface area. The results demonstrate that rapid mineral dissolution and secondary-mineral precipitation can alter water chemistry following rock fragmentation. This provides a physically plausible mechanism by which microfracturing in a brittle aquifer could generate hydrochemical anomalies, but it does not establish that such anomalies consistently precede earthquakes."
+  ],
+  "limitations": [
+   "This was a laboratory water–rock reaction study, not an observational study of groundwater before an earthquake. Mechanically crushed rock grains served as a simplified proxy for tectonic microfracturing, and the experiments did not reproduce subsurface pressure, temperature, groundwater flow, geological structure, progressive tectonic loading, or the complex mineral and microbial conditions of natural aquifers. The observed chemical responses varied with rock type, grain size, water chemistry, dissolution, and secondary-mineral precipitation, which limits the ability to predict a unique field signature. Because no earthquakes or field-monitoring records were tested, the study establishes mechanistic plausibility only; it does not demonstrate temporal association, diagnostic specificity, forecasting accuracy, or reliable earthquake-prediction capability."
+  ],
+  "methods": [
+   "Researchers performed 61 soaking experiments using mechanically crushed granodiorite from Fangshan, Beijing, and trachyandesite from Tengchong, Yunnan Province. The rocks were separated into different grain-size fractions and exposed to three chemically distinct waters for periods ranging from 6 to 168 hours at room temperature. Changes in dissolved ions were measured using ion chromatography and compared across rock types, particle sizes, water compositions, and exposure times. The design examined how increased mineral surface area, dissolution, and secondary-mineral precipitation influence the speed and magnitude of hydrochemical change following rock fragmentation."
+  ],
+  "conceptIds": [
+   "f23d57b7-20e6-4c36-bbfe-b531d6d4b6d3",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "associationIds": [
+   "b30929b7-da04-42c2-93bc-570b249c22fc"
+  ],
+  "topicIds": [
+   "e32460ba-066c-472f-ba19-081586ea8e70"
+  ]
+ },
+ {
+  "id": "8c73887f-7481-41ed-ac1b-4744431c8dba",
+  "slug": "a-systematic-compilation-of-earthquake-precursors",
+  "title": "A systematic compilation of earthquake precursors",
+  "doi": "10.1016/j.tecto.2009.06.008",
+  "authors": "Robert D. Cicerone, John E. Ebel, James Britton",
+  "date": "2009-06-13",
+  "url": "https://doi.org/10.1016/j.tecto.2009.06.008",
+  "source": "Tectonophysics, Volume 476, Issues 3–4, pages 371–396",
+  "domains": [
+   "geophysics",
+   "seismology",
+   "electromagnetism"
+  ],
+  "keywords": [
+   "earthquake precursors",
+   "earthquake prediction",
+   "electromagnetic fields",
+   "electric fields",
+   "magnetic fields",
+   "gas emissions",
+   "groundwater",
+   "temperature anomolies",
+   "surface deformation",
+   "seismicity",
+   "seismic hazard"
+  ],
+  "sourceType": [
+   "review article",
+   "peer reviewed"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): This review surveyed published reports of proposed earthquake precursors, including changes in electric and magnetic fields, gas emissions, groundwater levels, temperature, surface deformation, and seismicity. The authors compared the reported timing, duration, spatial extent, amplitude, and signal-to-noise characteristics of these observations, examined how they varied with earthquake magnitude, and reviewed proposed physical mechanisms. The paper catalogues reported patterns and possible mechanisms; it does not establish a reliable method for predicting earthquakes."
+  ],
+  "keyFindings": [
+   "The review compiled published reports of proposed earthquake precursors, including changes in seismicity, ground deformation, groundwater, gas emissions, temperature, and electric or magnetic fields.",
+   "The authors found that reported signals varied considerably in timing, duration, location, magnitude, and reliability. Some observations appeared repeatedly and had plausible physical explanations, but the available evidence did not establish any single precursor as a reliable, generally applicable earthquake-prediction method.",
+   "This paper catalogues reported observations and possible mechanisms; it does not validate dependable earthquake prediction."
+  ],
+  "limitations": [
+   "The review draws on heterogeneous reports that used different instruments, thresholds, locations, time windows, and definitions of a precursor. Many observations were retrospective, lacked consistent controls, or had not been independently replicated.",
+   "Publication bias and incomplete reporting of null results may also affect the literature. Apparent anomalies can have non-seismic explanations, and a signal observed before one earthquake may not generalize to other events or regions.",
+   "The review therefore supports continued investigation of proposed precursors, but not operational earthquake prediction without prospective, independently replicated testing that measures false alarms and missed events."
+  ],
+  "methods": [
+   "This paper used a structured survey of published scientific literature rather than collecting new experimental data. The authors examined six broad classes of proposed earthquake precursors: electric and magnetic fields, gas emissions, groundwater-level changes, temperature changes, surface deformation, and seismicity.",
+   "For each class, they catalogued reported characteristics including spatial extent, timing relative to the earthquake, duration, amplitude, and signal-to-noise ratio. They compared the reported anomalies with earthquake magnitude, distance from the eventual epicentre, and time before the main shock, and reviewed proposed physical explanations.",
+   "The analysis was comparative and descriptive. It looked for broad patterns across varied published reports; it did not conduct a prospective prediction trial or independently replicate the underlying observations."
+  ],
+  "conceptIds": [
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa",
+   "27b070b9-7dfb-4d20-b82b-db6a2730ad1e"
+  ],
+  "associationIds": [
+   "b30929b7-da04-42c2-93bc-570b249c22fc",
+   "0cca8d24-0132-4d19-904c-734b0c65412f"
+  ],
+  "topicIds": [
+   "f079ba4f-0596-4ca4-b784-6f056d6163dd",
+   "e32460ba-066c-472f-ba19-081586ea8e70"
+  ]
+ },
+ {
+  "id": "7126e90c-6ff4-4b12-bbca-3c91808bd530",
+  "slug": "in-search-of-earthquake-related-hydrologic-and-chemical-changes-along-hayward-fault",
+  "title": "In search of earthquake-related hydrologic and chemical changes along Hayward Fault",
+  "doi": "10.1016/0883-2927(94)90055-8",
+  "authors": "C.-Y. King, D. Basler, T. S. Presser, W. C. Evans, L. D. White, A. Minissale",
+  "date": "1994-01-01",
+  "url": "https://doi.org/10.1016/0883-2927(94)90055-8",
+  "source": "Applied Geochemistry",
+  "domains": [
+   "hydrogeology",
+   "geochemistry",
+   "seismology",
+   "environmental monitoring"
+  ],
+  "keywords": [
+   "Hayward Fault",
+   "groundwater chemistry",
+   "hydrologic monitoring",
+   "spring flow",
+   "groundwater level",
+   "electrical conductivity",
+   "rainfall variability",
+   "earthquake precursors",
+   "chemical anomalies",
+   "long-term monitoring"
+  ],
+  "sourceType": [
+   "research article"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): Researchers monitored flow and water chemistry at two springs in Alum Rock Park in eastern San Jose beginning in 1976 and at two shallow wells in eastern Oakland beginning in 1980. All sites were on or near the Hayward Fault, and the two monitoring areas were approximately 55 km apart. Measurements were generally made monthly and included temperature, electrical conductivity, water level or spring flow, together with laboratory chemical and isotopic analyses. Much of the observed variation was seasonal or associated with rainfall and drought. Several short- and long-term changes could not be readily explained by rainfall and occurred before nearby earthquakes, but the reported relationships were tentative and inconsistent. The study therefore documents possible earthquake-related hydrologic and chemical signals while also demonstrating how strongly environmental variability complicates their interpretation."
+  ],
+  "keyFindings": [
+   "Most temperature and chemical variation in the two wells was seasonal and largely associated with rainfall. Flow at one spring declined by approximately 40% after a multiyear California drought began in 1987. Several temporary spring-flow increases were identified, but at least two were plausibly attributable to exceptionally heavy rainfall. In 1980, the wells showed chemical changes not readily explained by rainfall that persisted for several months and were followed by a magnitude 4 earthquake approximately 37 km away. Longer-term chemical variations at one well and the springs were described as possibly correlated with several earthquakes. These temporal coincidences were suggestive but did not establish a consistent or diagnostically specific earthquake precursor."
+  ],
+  "limitations": [
+   "Sampling was generally monthly, which could miss short-lived changes and limits precise determination of onset and duration. The monitoring sites differed in hydrology and were separated by approximately 55 km, while the earthquakes varied in location and magnitude. Rainfall, seasonal recharge, and prolonged drought produced substantial changes in flow, temperature, and chemistry that could resemble or obscure seismic signals. Several proposed associations were identified retrospectively, and the small number of earthquakes and monitoring locations limited statistical validation. No predefined anomaly thresholds, prospective alarm procedure, sensitivity estimate, false-alarm rate, or independent replication was demonstrated. The study therefore cannot establish that the observed changes reliably predicted earthquakes."
+  ],
+  "methods": [
+   "Flow and chemical measurements were collected approximately monthly, with more frequent observations when considered necessary, at two springs in Alum Rock Park in eastern San Jose from 1976 and at two shallow wells in eastern Oakland from 1980. Temperature, electrical conductivity, and water level or spring-flow rate were measured in the field using portable instruments. Water samples were collected for subsequent chemical and isotopic analyses in the laboratory. Time-series changes were compared with rainfall, drought conditions, and the timing and location of regional earthquakes to distinguish likely environmental variation from changes that might be related to seismic activity."
+  ],
+  "conceptIds": [
+   "f23d57b7-20e6-4c36-bbfe-b531d6d4b6d3",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "associationIds": [
+   "b30929b7-da04-42c2-93bc-570b249c22fc"
+  ],
+  "topicIds": [
+   "e32460ba-066c-472f-ba19-081586ea8e70"
+  ]
+ },
+ {
+  "id": "352db9df-9572-4ac2-8f98-cbfd7d4d9d3a",
+  "slug": "retrospective-studies-of-unusual-animal-behavior-as-an-earthquake-predictor",
+  "title": "Retrospective studies of unusual animal behavior as an earthquake predictor",
+  "doi": "10.1029/GL008i012p01203",
+  "authors": "Dale F. Lott, Benjamin L. Hart, Mary W. Howell",
+  "date": "1981-12-01",
+  "url": "https://doi.org/10.1029/GL008i012p01203",
+  "source": "Geophysical Research Letters",
+  "domains": [
+   "animal behaviour",
+   "seismology",
+   "earthquake forecasting",
+   "social science methodology"
+  ],
+  "keywords": [
+   "unusual animal behavior",
+   "earthquake prediction",
+   "earthquake precursors",
+   "retrospective interviews",
+   "baseline comparison",
+   "reporting frequency",
+   "behavioral observations",
+   "seismic events",
+   "Americas",
+   "observational study"
+  ],
+  "sourceType": [
+   "research article"
+  ],
+  "summary": [
+   "WIVVI summary (paraphrased): Researchers used a standardized retrospective interview method to examine reports of unusual animal behavior before seven earthquakes in North, Central, and South America. For two earthquakes, interviews conducted at greater distances supplied an estimate of the background rate at which unusual behavior would be reported without a presumed local precursor. Relative to this baseline, one earthquake was preceded by a statistically significant increase in reported unusual animal behavior, whereas four were not. The mixed results suggest that unusual behavior may have occurred before at least one event but was neither consistent across earthquakes nor sufficient to establish a reliable forecasting method."
+  ],
+  "keyFindings": [
+   "Across seven studied earthquakes, only one showed a statistically significant increase in reports of unusual animal behavior relative to the estimated baseline, while four did not. This provides mixed rather than uniformly positive evidence. It shows that elevated reporting can occur before a particular earthquake but also that most examined events did not display the same pattern. The findings therefore do not support unusual animal behavior as a consistent or reliable standalone earthquake predictor."
+  ],
+  "limitations": [
+   "The evidence was collected after the earthquakes through interviews and was therefore vulnerable to recall bias, selective reporting, altered memories, media influence, and awareness of the event. Baseline rates were available from more distant comparison areas for only two earthquakes, limiting consistent control across all seven events. “Unusual behavior” encompassed varied species and behaviors rather than one predefined biological signal. The sample contained few earthquakes, and negative observations or instances of unusual behavior not followed by earthquakes could not be captured prospectively. The study could identify differences in reporting frequency but could not determine a mechanism, establish causality, or validate operational forecasting performance."
+  ],
+  "methods": [
+   "Researchers applied a standardized retrospective interview schedule after seven earthquakes in North, Central, and South America to collect reports of animal behavior before each event. The interview approach was designed to improve consistency and reduce some reliability problems common to anecdotal accounts. For two earthquakes, reports collected at locations farther from the affected area were used to estimate a baseline frequency of unusual-animal-behavior reports. Frequencies near the earthquakes were then compared with this baseline to determine whether reported unusual behavior increased significantly before individual events."
+  ],
+  "conceptIds": [
+   "eee816ee-d975-42fa-b895-26996292170a",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "associationIds": [
+   "2de074f0-658c-4eee-9596-169117317062"
+  ],
+  "topicIds": []
+ }
+]

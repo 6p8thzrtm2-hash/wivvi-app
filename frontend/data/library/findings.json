@@ -1,0 +1,89 @@
+[
+ {
+  "id": "408ae4bd-8241-4b2c-a1a3-22755235ec9a",
+  "slug": "animal-activity-prior-to-earthquake-finding-1",
+  "title": "Animal activity prior to earthquake — finding 1",
+  "statement": [
+   "Animal detections recorded by motion-triggered cameras declined over approximately three weeks before the 2011 magnitude 7.0 Contamana earthquake, with the decline becoming more pronounced during the final eight days. No animal movements were recorded on days 10, 6, 5, 3, 2, or on the day of the earthquake."
+  ],
+  "paperId": "72c53152-8a25-4143-8984-2f5f57777140",
+  "conceptIds": [
+   "eee816ee-d975-42fa-b895-26996292170a",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "wivvi": [
+   "This study provides a temporally ordered single-event observation consistent with an association between reduced recorded animal activity and the period preceding an earthquake. It does not establish that earthquake preparation caused the behavioral change or that the pattern is reproducible or predictive across independent earthquakes, locations, seasons, or animal communities."
+  ],
+  "authorsView": [
+   "The authors considered the animal-activity changes and contemporaneous ionospheric disturbances as potentially connected through stress-activated electrical processes associated with earthquake preparation."
+  ],
+  "types": [
+   "Temporal Sequence",
+   "Reported association"
+  ],
+  "associationIds": [
+   "2de074f0-658c-4eee-9596-169117317062"
+  ],
+  "projectIds": [
+   "33e5d0fc-e70e-4131-8c93-8a90bc2b2ed1"
+  ]
+ },
+ {
+  "id": "e138a78b-6934-4ca1-b52f-46b9dfbf7789",
+  "slug": "ionospheric-vlf-perturbations-before-the-contamana-earthquake-finding-2",
+  "title": "Ionospheric VLF perturbations before the Contamana earthquake — finding 2",
+  "statement": [
+   "Night-time very-low-frequency (VLF) phase perturbations were observed along a propagation path passing over the epicentral region before the 2011 magnitude 7.0 Contamana earthquake. The perturbations began about two weeks before the event, with a pronounced fluctuation around eight days beforehand."
+  ],
+  "paperId": "72c53152-8a25-4143-8984-2f5f57777140",
+  "conceptIds": [
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa",
+   "27b070b9-7dfb-4d20-b82b-db6a2730ad1e"
+  ],
+  "wivvi": [
+   "This finding is consistent with a temporal association between an earthquake and changes detected in the VLF propagation environment. Because it derives from a single event and propagation path, it does not establish that the earthquake caused the perturbations or that similar signals will reliably precede other earthquakes. Replication across independent events, paths, locations, and appropriate controls would be needed before assessing predictive value."
+  ],
+  "authorsView": [
+   "The authors proposed that the observed ionospheric perturbations and animal-activity changes could arise from a common underlying process involving stress-activated mobile charge carriers in the Earth’s crust. They suggested that charge transport toward the surface could contribute to electromagnetic emissions and air ionization, with positive airborne ions potentially affecting animal behaviour."
+  ],
+  "types": [
+   "Reported association",
+   "Temporal Sequence"
+  ],
+  "associationIds": [
+   "0cca8d24-0132-4d19-904c-734b0c65412f"
+  ],
+  "projectIds": [
+   "33e5d0fc-e70e-4131-8c93-8a90bc2b2ed1"
+  ]
+ },
+ {
+  "id": "f5cb9710-78c6-4192-ba00-ee4a3f5d267b",
+  "slug": "taxonomic-shifts-in-animal-activity-before-the-contamana-earthquake-finding-3",
+  "title": "Taxonomic shifts in animal activity before the Contamana earthquake — finding 3",
+  "statement": [
+   "During the pre-earthquake period, the taxonomic composition of animals recorded by camera traps changed. Rodents, normally the most abundant animals in the study area, became scarce as the earthquake approached, while some other taxa, including armadillos, continued to be recorded during the final days before the event."
+  ],
+  "paperId": "72c53152-8a25-4143-8984-2f5f57777140",
+  "conceptIds": [
+   "eee816ee-d975-42fa-b895-26996292170a",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "wivvi": [
+   "The differing activity patterns among animal groups suggest that the pre-earthquake decline was not uniform across taxa. This may indicate differences in sensitivity, habitat use, mobility, or exposure to whatever environmental factors were present during the period before the earthquake. Because these observations come from a single site and event, they do not establish a species-specific earthquake response and would require replication across independent earthquakes and comparable control periods."
+  ],
+  "authorsView": [
+   "The authors noted that rodents, ground-dwelling galliform birds, and even-toed ungulates were recorded in lower numbers before the earthquake, while armadillos continued to be active during the final few days. They stated that the reason for the continued armadillo activity was unknown, and more broadly interpreted the animal changes as responses to environmental conditions associated with earthquake preparation."
+  ],
+  "types": [
+   "Reported association",
+   "Temporal Sequence"
+  ],
+  "associationIds": [
+   "2de074f0-658c-4eee-9596-169117317062"
+  ],
+  "projectIds": [
+   "33e5d0fc-e70e-4131-8c93-8a90bc2b2ed1"
+  ]
+ }
+]

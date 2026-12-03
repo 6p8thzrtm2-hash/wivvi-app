@@ -1,0 +1,35 @@
+{
+ "id": "33e5d0fc-e70e-4131-8c93-8a90bc2b2ed1",
+ "investigationIds": [
+  "2e836c88-c205-4339-8810-7e41aacca2f9",
+  "7efd62a5-70fd-420c-9c60-ef26741214f7",
+  "b86fa047-4b4a-463b-9a75-934713de9447",
+  "875cd73d-8655-46a7-a513-9dd026624a7e",
+  "e5edda24-2c8b-471a-b0b9-ded2be8cdbf9",
+  "3f9f6297-5342-4a69-b2ae-8b6250b4d01c",
+  "b9e50762-85a9-4614-bee5-61d757b7c369",
+  "2fc820aa-511a-4bcd-a852-85e071d724f4",
+  "2d8d1656-802a-4808-9c1f-faf0d262f26f",
+  "0afce5fc-7902-4e2d-b375-269d61c138c1",
+  "13bed7ba-5805-4bf8-8458-1a1cd28639a6"
+ ],
+ "findingIds": [
+  "408ae4bd-8241-4b2c-a1a3-22755235ec9a",
+  "e138a78b-6934-4ca1-b52f-46b9dfbf7789",
+  "f5cb9710-78c6-4192-ba00-ee4a3f5d267b"
+ ],
+ "associationIds": [
+  "a38f24d1-5c3a-46d9-830c-1e2b2f556164",
+  "2de074f0-658c-4eee-9596-169117317062",
+  "d7b16a12-c016-4575-ac3f-2806a827ba65",
+  "0cca8d24-0132-4d19-904c-734b0c65412f",
+  "b30929b7-da04-42c2-93bc-570b249c22fc",
+  "d18f5d49-39e4-4de9-91a5-d50cfd7c0b18"
+ ],
+ "topicIds": [
+  "891c1ebe-f560-4b90-86a6-3153d402e418",
+  "c9ff3e0a-3ab1-44c6-bfaf-4ebea0fad716",
+  "f079ba4f-0596-4ca4-b784-6f056d6163dd",
+  "e32460ba-066c-472f-ba19-081586ea8e70"
+ ]
+}

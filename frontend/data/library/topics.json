@@ -1,0 +1,152 @@
+[
+ {
+  "id": "891c1ebe-f560-4b90-86a6-3153d402e418",
+  "slug": "animal-behaviour-and-seismic-activity",
+  "title": "Animal Behaviour and Seismic Activity",
+  "summary": "Studies examining whether changes in animal behaviour can provide measurable information associated with seismic events.",
+  "source": "Wikelski, M., Mueller, U., Scocco, P., et al. (2020). Potential short-term earthquake forecasting by farm animal monitoring. Ethology, 126, 931–941.",
+  "sourceUrl": "https://doi.org/10.1111/eth.13078",
+  "keywords": [
+   "animal behaviour",
+   "animal behavior",
+   "earthquakes",
+   "seismic activity",
+   "earthquake precursors",
+   "pre-seismic behaviour",
+   "farm animals",
+   "cows",
+   "sheep",
+   "dogs",
+   "bio-logging",
+   "accelerometers",
+   "collective behaviour",
+   "earthquake forecasting"
+  ],
+  "evidenceStatus": "Mixed",
+  "paperIds": [
+   "bf3852ab-4b76-4738-b7c3-2d2d76898b87",
+   "c81f6f32-d1d6-47ca-9b08-5483cf6a03a9",
+   "f1414a9a-477d-4aa2-a472-3f908d284672",
+   "8a55ea0d-2469-4880-9527-bfd3fc3c5842",
+   "72c53152-8a25-4143-8984-2f5f57777140"
+  ],
+  "conceptIds": [
+   "eee816ee-d975-42fa-b895-26996292170a",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa",
+   "49c94cb7-b641-4762-bf5e-1a9159090303",
+   "41634c0f-0bd2-482b-9b5c-11862d86578a"
+  ],
+  "associationIds": [
+   "2de074f0-658c-4eee-9596-169117317062",
+   "d7b16a12-c016-4575-ac3f-2806a827ba65",
+   "d18f5d49-39e4-4de9-91a5-d50cfd7c0b18",
+   "a38f24d1-5c3a-46d9-830c-1e2b2f556164"
+  ]
+ },
+ {
+  "id": "c9ff3e0a-3ab1-44c6-bfaf-4ebea0fad716",
+  "slug": "earth-resonance-and-elf-electromagnetic-phenomena",
+  "title": "Earth Resonance and ELF Electromagnetic Phenomena",
+  "summary": "Research concerning naturally occurring extremely low frequency electromagnetic phenomena in the Earth-ionosphere system.",
+  "source": "Simões, F., Pfaff, R. & Freudenreich, H. (2011). Satellite observations of Schumann resonances in the Earth's ionosphere. Geophysical Research Letters.",
+  "sourceUrl": "https://doi.org/10.1029/2011GL049668",
+  "keywords": [
+   "ELF",
+   "extremely low frequency",
+   "electromagnetic",
+   "Earth resonance",
+   "Schumann resonance",
+   "Earth-ionosphere cavity",
+   "ionosphere",
+   "atmospheric electricity",
+   "lightning",
+   "satellite observations"
+  ],
+  "evidenceStatus": "Established",
+  "paperIds": [
+   "adfc320b-acbe-407d-b075-0df6f1a2587c"
+  ],
+  "conceptIds": [
+   "1651512a-02dd-43e3-99d6-cd954f8703c1",
+   "27b070b9-7dfb-4d20-b82b-db6a2730ad1e"
+  ],
+  "associationIds": [
+   "0cca8d24-0132-4d19-904c-734b0c65412f"
+  ]
+ },
+ {
+  "id": "e32460ba-066c-472f-ba19-081586ea8e70",
+  "slug": "groundwater-and-seismic-activity",
+  "title": "Groundwater and Seismic Activity",
+  "summary": "Studies examining whether changes in groundwater level, temperature, pressure, flow, chemistry, or isotopic composition occur before earthquakes and whether such measurements could contribute to reliable seismic monitoring.",
+  "source": "Skelton, A., Andrén, M., Kristmannsdóttir, H., et al. (2014). Changes in groundwater chemistry before two consecutive earthquakes in Iceland. Nature Geoscience, 7, 752–756.",
+  "sourceUrl": "https://doi.org/10.1038/ngeo2250",
+  "keywords": [
+   "groundwater",
+   "groundwater chemistry",
+   "hydrogeology",
+   "earthquakes",
+   "seismic activity",
+   "earthquake precursors",
+   "stable isotopes",
+   "geochemistry",
+   "aquifers",
+   "hydrological monitoring",
+   "water–rock interactions"
+  ],
+  "evidenceStatus": "Mixed",
+  "paperIds": [
+   "8c73887f-7481-41ed-ac1b-4744431c8dba",
+   "be6c6c1e-150c-4e80-8926-d64987dc956d",
+   "796f46ab-d168-4cdd-906a-1edfc3633391",
+   "8f40017c-de40-47b7-9c02-16e65e79ace0",
+   "d177428f-edca-48e9-a69b-c8a9c68e12e2",
+   "caa6f24f-740a-40ae-b6e7-1b60ec795de7",
+   "91fecc04-7cea-4e2d-8e01-35ab095a6e21",
+   "7126e90c-6ff4-4b12-bbca-3c91808bd530"
+  ],
+  "conceptIds": [
+   "f23d57b7-20e6-4c36-bbfe-b531d6d4b6d3",
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa"
+  ],
+  "associationIds": [
+   "b30929b7-da04-42c2-93bc-570b249c22fc"
+  ]
+ },
+ {
+  "id": "f079ba4f-0596-4ca4-b784-6f056d6163dd",
+  "slug": "earthquake-precursors-and-electromagnetic-signals",
+  "title": "Earthquake Precursors and Electromagnetic Signals",
+  "summary": "Research investigating electromagnetic anomalies that have been reported before some earthquakes.",
+  "source": "Cicerone, R. D., Ebel, J. E., & Britton, J. (2009). A systematic compilation of earthquake precursors. Tectonophysics, 476(3–4), 371–396.",
+  "sourceUrl": "https://doi.org/10.1016/j.tecto.2009.06.008",
+  "keywords": [
+   "earthquake precursors",
+   "earthquakes",
+   "electromagnetic signals",
+   "electromagnetic anomalies",
+   "electric fields",
+   "magnetic fields",
+   "geomagnetic anomalies",
+   "ULF",
+   "seismo-electromagnetics",
+   "seismic activity",
+   "earthquake prediction",
+   "pre-seismic signals"
+  ],
+  "evidenceStatus": "Mixed",
+  "paperIds": [
+   "8c73887f-7481-41ed-ac1b-4744431c8dba",
+   "f1414a9a-477d-4aa2-a472-3f908d284672",
+   "adfc320b-acbe-407d-b075-0df6f1a2587c"
+  ],
+  "conceptIds": [
+   "03cb3d92-bb48-42ff-b4a8-fbec103c2daa",
+   "1651512a-02dd-43e3-99d6-cd954f8703c1",
+   "27b070b9-7dfb-4d20-b82b-db6a2730ad1e"
+  ],
+  "associationIds": [
+   "0cca8d24-0132-4d19-904c-734b0c65412f"
+  ]
+ }
+]
