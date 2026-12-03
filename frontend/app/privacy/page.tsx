@@ -5,7 +5,7 @@ import { TextPage } from "../../components/PageShell";
 export const metadata: Metadata = { title: "Privacy Policy — WIVVI" };
 
 export default function Privacy() {
-  return <TextPage title="Privacy Policy" intro="Effective 2 December 2026">
+  return <TextPage title="Privacy Policy" intro="Effective 3 December 2026">
     <p>This policy explains what information WIVVI handles when you use wivvi.org, why, and who else is involved. WIVVI is a small, independent project, and we try to collect as little as possible.</p>
 
     <h2>Please don&apos;t enter personal information</h2>
@@ -32,6 +32,9 @@ export default function Privacy() {
     <h2>Cookies</h2>
     <p>WIVVI uses one cookie, and only after you connect a SerpApi key: a session cookie that links your browser to your encrypted key on the server. It cannot be read by scripts on the page and it expires when your session ends. WIVVI does not use advertising or analytics cookies.</p>
 
+    <h2>The Weekly WIVVI Question</h2>
+    <p>If you sign up for the Weekly WIVVI Question, your email address is collected and stored by <a href="https://buttondown.com/legal/privacy" target="_blank" rel="noreferrer">Buttondown</a>, the service that sends it. You will receive an email asking you to confirm before you are added. Your address is used only to send the weekly question and occasional WIVVI updates. It is never sold or shared. Every email has an unsubscribe link, and you can ask us to delete your address at any time through the <Link href="/contact">contact form</Link>.</p>
+
     <h2>Approved investigations</h2>
     <p>Some investigations submitted on the earlier version of WIVVI were approved for public sharing and are shown on the <Link href="/investigations">Approved investigations</Link> page. Only the research question and WIVVI&apos;s analysis are shown. No names or email addresses are published. If you would like an investigation you submitted removed, please <Link href="/contact">contact us</Link>.</p>
 
@@ -48,6 +51,6 @@ export default function Privacy() {
     <p>You can disconnect your SerpApi key at any time from the connection settings, which deletes it from the server. To ask what information we hold about you, or to have it deleted, please <Link href="/contact">contact us</Link>.</p>
 
     <h2>Changes to this policy</h2>
-    <p>If WIVVI starts collecting new information, for example for accounts, saved investigations or a weekly email, this policy will be updated before that happens, and the date at the top will change.</p>
+    <p>If WIVVI starts collecting new information, for example for accounts or saved investigations, this policy will be updated before that happens, and the date at the top will change.</p>
   </TextPage>;
 }
