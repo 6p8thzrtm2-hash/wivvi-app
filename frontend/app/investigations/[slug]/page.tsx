@@ -9,12 +9,14 @@ export const dynamicParams = false;
 export function generateStaticParams() { return investigations.map((i) => ({ slug: i.slug })); }
 type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const inv = investigations.find((i) => i.slug === (await params).slug);
+  const { slug } = await params;
+  const inv = investigations.find((i) => i.slug === slug);
   return { title: inv ? `${inv.title} — WIVVI` : "Investigation — WIVVI" };
 }
 
 export default async function InvestigationPage({ params }: Props) {
-  const inv = investigations.find((i) => i.slug === (await params).slug);
+  const { slug } = await params;
+  const inv = investigations.find((i) => i.slug === slug);
   if (!inv) notFound();
   const top = inv.fingerprint[0]?.score || 1;
   return <TextPage title={inv.title} intro={inv.question}>

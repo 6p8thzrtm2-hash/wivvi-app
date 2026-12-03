@@ -9,12 +9,14 @@ export const dynamicParams = false;
 export function generateStaticParams() { return papers.map((p) => ({ slug: p.slug })); }
 type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const paper = papers.find((p) => p.slug === (await params).slug);
+  const { slug } = await params;
+  const paper = papers.find((p) => p.slug === slug);
   return { title: paper ? `${paper.title} — WIVVI` : "Evidence — WIVVI" };
 }
 
 export default async function PaperPage({ params }: Props) {
-  const paper = papers.find((p) => p.slug === (await params).slug);
+  const { slug } = await params;
+  const paper = papers.find((p) => p.slug === slug);
   if (!paper) notFound();
   const concepts = pickConcepts(paper.conceptIds);
   const links = pickAssociations(paper.associationIds);

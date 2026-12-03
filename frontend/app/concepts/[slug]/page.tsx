@@ -9,12 +9,14 @@ export const dynamicParams = false;
 export function generateStaticParams() { return concepts.map((c) => ({ slug: c.slug })); }
 type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const concept = concepts.find((c) => c.slug === (await params).slug);
+  const { slug } = await params;
+  const concept = concepts.find((c) => c.slug === slug);
   return { title: concept ? `${concept.title} — WIVVI` : "Concept — WIVVI" };
 }
 
 export default async function ConceptPage({ params }: Props) {
-  const concept = concepts.find((c) => c.slug === (await params).slug);
+  const { slug } = await params;
+  const concept = concepts.find((c) => c.slug === slug);
   if (!concept) notFound();
   const papers = pickPapers(concept.paperIds);
   const links = associations.filter((a) => a.conceptA === concept.id || a.conceptB === concept.id);

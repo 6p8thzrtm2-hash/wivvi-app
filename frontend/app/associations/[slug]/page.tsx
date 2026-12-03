@@ -9,12 +9,14 @@ export const dynamicParams = false;
 export function generateStaticParams() { return associations.map((a) => ({ slug: a.slug })); }
 type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const a = associations.find((x) => x.slug === (await params).slug);
+  const { slug } = await params;
+  const a = associations.find((x) => x.slug === slug);
   return { title: a ? `${a.title} — WIVVI` : "Connected idea — WIVVI" };
 }
 
 export default async function AssociationPage({ params }: Props) {
-  const a = associations.find((x) => x.slug === (await params).slug);
+  const { slug } = await params;
+  const a = associations.find((x) => x.slug === slug);
   if (!a) notFound();
   const conceptA = byId.concept(a.conceptA);
   const conceptB = byId.concept(a.conceptB);
