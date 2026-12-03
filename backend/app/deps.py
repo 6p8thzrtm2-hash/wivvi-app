@@ -15,6 +15,7 @@ from .gemini_client import GeminiClient
 from .rate_limit import RateLimiter
 from .security import Secret
 from .serpapi_client import SerpApiClient
+from .shared_quota import SharedQuota
 from .sessions import SessionData, SessionStore
 
 
@@ -28,7 +29,12 @@ class Services:
     engine: DiscoveryEngine
     auth_limiter: RateLimiter
     discovery_limiter: RateLimiter
+    shared_quota: SharedQuota | None = None
     owns_http: bool = False
+
+    def shared_serpapi_key(self) -> Secret | None:
+        key = self.settings.shared_serpapi_key
+        return Secret(key) if key and self.shared_quota is not None else None
 
     def server_gemini_key(self) -> Secret | None:
         key = self.settings.gemini_api_key
@@ -41,6 +47,17 @@ def services(request: Request) -> Services:
 
 def client_ip(request: Request) -> str:
     return request.client.host if request.client else "unknown"
+
+
+def visitor_ip(request: Request) -> str:
+    """Best guess at the visitor's real IP behind Render's proxies, for the
+    shared-key allowance. Cloudflare's header cannot be set by the visitor;
+    otherwise the right-most X-Forwarded-For entry is the one our proxy added."""
+    cf = request.headers.get("cf-connecting-ip", "").strip()
+    if cf:
+        return cf
+    xff = [part.strip() for part in request.headers.get("x-forwarded-for", "").split(",") if part.strip()]
+    return xff[-1] if xff else client_ip(request)
 
 
 def require_client_header(request: Request) -> None:

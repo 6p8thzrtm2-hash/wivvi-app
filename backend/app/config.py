@@ -1,7 +1,8 @@
 """Runtime configuration, read from environment variables.
 
-There is intentionally no SerpApi key setting: every SerpApi request uses the
-key the user connected in their own session. A developer key is never used.
+SerpApi: visitors can connect their own key. Optionally, the site owner can set
+SHARED_SERPAPI_KEY so visitors without a key get a small daily allowance of
+searches on the owner's key (see shared_quota.py).
 """
 
 from __future__ import annotations
@@ -73,6 +74,12 @@ class Settings:
     cors_origins: list[str] = field(default_factory=list)
     frontend_dist: str | None = None
 
+    # Shared SerpApi key (owner's credits) and its daily allowance, in discoveries.
+    # Each discovery uses up to max_initial_queries + max_followup_queries searches.
+    shared_serpapi_key: str | None = None
+    shared_daily_per_visitor: int = 3
+    shared_daily_total: int = 10
+
     # Rate limits (requests per minute)
     auth_rate_limit_per_minute: int = 10
     discovery_rate_limit_per_minute: int = 6
@@ -90,11 +97,6 @@ class Settings:
         if _int("WEB_CONCURRENCY", 1) > 1 and not os.getenv("REDIS_URL"):
             logger.warning("WEB_CONCURRENCY > 1 without REDIS_URL: in-memory sessions are not shared "
                            "between workers, so users will be randomly disconnected. Set REDIS_URL.")
-        if os.getenv("SERPAPI_API_KEY") or os.getenv("SERPAPI_KEY"):
-            logger.warning(
-                "A SERPAPI_API_KEY environment variable is set but is ignored: "
-                "Ripple only uses keys connected by each user."
-            )
         return cls(
             gemini_api_key=os.getenv("GEMINI_API_KEY") or None,
             gemini_model=os.getenv("GEMINI_MODEL") or "gemini-3.5-flash",
@@ -108,6 +110,9 @@ class Settings:
             cookie_samesite=os.getenv("COOKIE_SAMESITE", "lax").lower(),
             cors_origins=_list("CORS_ORIGINS", []),
             frontend_dist=os.getenv("FRONTEND_DIST") or None,
+            shared_serpapi_key=(os.getenv("SHARED_SERPAPI_KEY") or "").strip() or None,
+            shared_daily_per_visitor=_int("SHARED_DAILY_PER_VISITOR", 3),
+            shared_daily_total=_int("SHARED_DAILY_TOTAL", 10),
             auth_rate_limit_per_minute=_int("AUTH_RATE_LIMIT_PER_MINUTE", 10),
             discovery_rate_limit_per_minute=_int("DISCOVERY_RATE_LIMIT_PER_MINUTE", 6),
             max_initial_queries=_int("MAX_INITIAL_QUERIES", 5),

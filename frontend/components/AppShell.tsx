@@ -18,7 +18,8 @@ export default function AppShell({ status, result, query, running, progress, las
   const [mode, setMode] = useState<"2d" | "3d">("2d");
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const ready = Boolean(status?.connected && status.ai.ready);
+  const sharedLeft = status && !status.connected && status.shared?.available ? status.shared.remaining_today : null;
+  const ready = Boolean(status?.ai.ready && (status.connected || (sharedLeft ?? 0) > 0));
   const isSample = !lastRun && result.graph.nodes.some((node) => node.provenance === "curated_seed");
   const [clearing, setClearing] = useState(false);
   const clearTimer = useRef<number | null>(null);
@@ -39,12 +40,12 @@ export default function AppShell({ status, result, query, running, progress, las
           <span className="hidden font-display text-[15px] font-semibold tracking-[.2em] text-accent sm:inline">WIVVI</span>
         </Link>
       </div>
-      <SearchBar initialValue={query} nodes={result.graph.nodes} running={running} liveReady={ready} liveDisabledReason={liveDiscoveryProblem} onLocalSelect={onLocalFocus} onLiveSubmit={onLiveSearch} onConfigure={() => setSettingsOpen(true)} onCancel={onCancel} />
+      <SearchBar initialValue={query} nodes={result.graph.nodes} running={running} liveReady={ready} checking={status === null} sharedLeft={sharedLeft} liveDisabledReason={liveDiscoveryProblem} onLocalSelect={onLocalFocus} onLiveSubmit={onLiveSearch} onConfigure={() => setSettingsOpen(true)} onCancel={onCancel} />
       <div className="flex items-center justify-end gap-2">
         <button className="text-button group hidden px-2.5 sm:inline-flex" onClick={newGraph} disabled={clearing || result.graph.nodes.length === 0} title="Start a new, empty graph"><Plus className="h-4 w-4 transition-transform duration-300 [transition-timing-function:cubic-bezier(.34,1.56,.64,1)] group-hover:rotate-90" />New graph</button>
         <button className="icon-button sm:hidden" onClick={newGraph} disabled={clearing || result.graph.nodes.length === 0} aria-label="New graph" title="New graph"><Plus className="h-4 w-4" /></button>
-        <button className="icon-button relative" onClick={() => setSettingsOpen(true)} title={ready ? "SerpApi connected" : "Connect SerpApi"} aria-label="Connection settings">
-          <span className={`absolute right-1.5 top-1.5 h-2 w-2 rounded-full ring-2 ring-surface ${ready ? "bg-[#22B573]" : "bg-[#F5A524]"}`} />
+        <button className="icon-button relative" onClick={() => setSettingsOpen(true)} title={status?.connected ? "SerpApi connected" : "Connect your own SerpApi key"} aria-label="Connection settings">
+          <span className={`absolute right-1.5 top-1.5 h-2 w-2 rounded-full ring-2 ring-surface ${status?.connected ? "bg-[#22B573]" : ready ? "bg-accent" : "bg-[#F5A524]"}`} />
           <Settings2 className="h-4 w-4" />
         </button>
         <div className="relative flex h-9 rounded-xl border border-line bg-surface p-0.5 shadow-soft" role="group" aria-label="Graph dimension">
@@ -54,7 +55,7 @@ export default function AppShell({ status, result, query, running, progress, las
       </div>
     </header>
     <GraphWorkspace key={graphEpoch} exiting={clearing} ready={ready} onConnect={() => setSettingsOpen(true)} onLoadSample={onLoadSample} result={result} mode={mode} running={running} progress={progress} lastRun={lastRun} error={error} query={query} focusRequest={focusRequest}>
-      <WelcomeBanner visible={isSample && status !== null && !status.connected} onConnect={() => setSettingsOpen(true)} />
+      <WelcomeBanner visible={isSample && status !== null && !ready} onConnect={() => setSettingsOpen(true)} />
     </GraphWorkspace>
     <SiteMenu open={menuOpen} onClose={() => setMenuOpen(false)} />
     <ConnectionSettings open={settingsOpen} status={status} notice={liveDiscoveryProblem} onClose={() => setSettingsOpen(false)} onStatusChange={onStatusChange} onDisconnect={onDisconnect} />

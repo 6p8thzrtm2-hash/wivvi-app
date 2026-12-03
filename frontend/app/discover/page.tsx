@@ -42,7 +42,7 @@ export default function Discover() {
   useEffect(() => () => abortRef.current?.abort(), []);
 
   async function runLiveSearch(text: string) {
-    if (running || !status?.connected || !status.ai.ready) return;
+    if (running || !status?.ai.ready || !(status.connected || (status.shared?.available && status.shared.remaining_today > 0))) return;
     const event = text.trim();
     if (event.length < 3) return;
     abortRef.current?.abort();
@@ -58,6 +58,7 @@ export default function Discover() {
       const merged = mergeDiscoveryResponse(result, data);
       setResult(merged);
       setLastRun({ stats: data.stats, warnings: data.warnings, message: data.message ?? null });
+      if (!status?.connected) void refreshStatus(); // update today's free searches left
       const focus = findLocalNode(merged.graph.nodes, data.event.origin_label) ?? findLocalNode(merged.graph.nodes, event);
       if (focus) setFocusRequest({ id: focus.id, token: Date.now() });
     } catch (err) {
@@ -68,6 +69,7 @@ export default function Discover() {
         setStatus((current) => current ? { ...current, connected: false } : current);
       } else {
         setError(apiError.message);
+        if (apiError.code.startsWith("shared_quota")) void refreshStatus();
       }
     } finally {
       setRunning(false);
@@ -90,7 +92,11 @@ export default function Discover() {
   const liveDiscoveryProblem = useMemo(() => {
     if (statusError) return "Live discovery is unavailable because the backend could not be reached.";
     if (!status) return "Checking live discovery availability…";
-    if (!status.connected) return sessionNotice ?? "Connect SerpApi to enable live discovery.";
+    if (!status.connected) {
+      if (status.shared?.available && status.shared.remaining_today > 0) return null;
+      if (status.shared?.available) return "You've used today's free searches. They reset at midnight Pacific time, or connect your own free SerpApi key.";
+      return sessionNotice ?? "Connect SerpApi to enable live discovery.";
+    }
     if (!status.ai.ready) return "Gemini is currently required for live discovery. Local exploration remains available.";
     return null;
   }, [sessionNotice, status, statusError]);
