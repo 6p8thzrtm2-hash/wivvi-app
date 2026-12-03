@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowRight, ChevronRight } from "lucide-react";
 import PageShell from "../components/PageShell";
+import WeeklySignup from "../components/WeeklySignup";
 
 const CARDS = [
   { kicker: "Learn", title: "Understand what's known", button: "Explore knowledge", href: "/concepts" },
@@ -124,6 +125,8 @@ export default function Welcome() {
         </div>
       </div>
     </section>
+
+    <section className="mx-auto max-w-3xl px-5 pb-16"><WeeklySignup /></section>
 
     <section className="border-t border-line bg-surface/50">
       <div className="mx-auto max-w-3xl px-5 py-16 text-center">
