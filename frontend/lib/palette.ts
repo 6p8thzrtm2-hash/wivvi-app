@@ -35,8 +35,10 @@ export function withAlpha(hex: string, alpha: number): string {
   return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${alpha})`;
 }
 
-export const INK = "#1E2227";
-export const MUTED = "#6B7079";
-export const PAPER = "#FAF8F5";
-export const EDGE = "rgba(30,34,39,.14)";
-export const EDGE_FADED = "rgba(30,34,39,.05)";
+export const INK = "#E6F2F1";
+export const MUTED = "#9BB0B5";
+export const PAPER = "#0F1A20";
+export const EDGE = "rgba(230,242,241,.18)";
+export const EDGE_FADED = "rgba(230,242,241,.05)";
+export const LABEL_BG = "rgba(15,26,32,.85)";
+export const TOOLTIP = "background:#16242B;border:1px solid rgba(79,227,210,.2);box-shadow:0 8px 24px -8px rgba(0,0,0,.6)";

@@ -10,12 +10,12 @@ export default function DiscoveryIndex({ discoveries, activeId, open, sources, o
   const active = discoveries.find((item) => item.id === activeId) ?? null;
   return <section className={`panel pointer-events-auto absolute bottom-4 left-4 z-20 w-[min(370px,calc(100vw-32px))] animate-spring-in overflow-hidden transition-[max-height] duration-500 [transition-timing-function:cubic-bezier(.34,1.3,.64,1)] ${open ? "max-h-[min(560px,70vh)]" : "max-h-11"}`}>
     <button className="flex h-11 w-full items-center justify-between px-4 text-left" onClick={onToggle} aria-expanded={open}>
-      <span className="flex items-center gap-2 text-[13px] font-semibold text-ink">Discoveries <span className="rounded-full bg-ink px-1.5 font-mono text-[10px] font-medium text-white">{discoveries.length}</span></span>
+      <span className="flex items-center gap-2 text-[13px] font-semibold text-ink">Discoveries <span className="rounded-full bg-accent px-1.5 font-mono text-[10px] font-medium text-paper">{discoveries.length}</span></span>
       {open ? <ChevronDown className="h-4 w-4 text-faint" /> : <ChevronUp className="h-4 w-4 text-faint" />}
     </button>
     {open && <div className="scrollbar-thin max-h-[calc(min(560px,70vh)-44px)] overflow-y-auto border-t border-line">
       <ol className="p-1.5">{discoveries.map((discovery, index) => <li key={discovery.id} className="animate-pop" style={{ animationDelay: `${index * 45}ms` }}>
-        <button onClick={() => onSelect(discovery.id === activeId ? null : discovery.id)} className={`w-full rounded-xl px-3 py-2.5 text-left transition hover:bg-black/5 ${discovery.id === activeId ? "bg-black/5" : ""}`}>
+        <button onClick={() => onSelect(discovery.id === activeId ? null : discovery.id)} className={`w-full rounded-xl px-3 py-2.5 text-left transition hover:bg-white/5 ${discovery.id === activeId ? "bg-accent/10" : ""}`}>
           <div className="text-[13px] font-medium leading-5 text-ink">{discovery.title}</div>
           <div className="mt-1.5 flex items-center gap-1">
             {discovery.domains.map((d) => <span key={d} className="h-1.5 w-4 rounded-full" style={{ background: domainColor(d) }} title={d} />)}

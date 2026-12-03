@@ -20,7 +20,7 @@ export function EdgeInspector({ edge, nodes, sources, onClose }: EdgeProps) {
   const evidenced = edge.status === "evidence";
   return <aside className="panel pointer-events-auto absolute bottom-4 right-4 top-4 z-20 flex w-[min(340px,calc(100vw-32px))] animate-spring-in flex-col overflow-hidden" aria-label="Relationship details">
     <div className="flex items-center justify-between px-4 pb-1 pt-3">
-      <span className={`rounded-full px-2 py-0.5 text-[11px] font-medium ${evidenced ? "bg-[#22B573]/10 text-[#138a55]" : "bg-[#F5A524]/12 text-[#a86a00]"}`}>{evidenced ? "Evidence" : "Hypothesis"} · {Math.round(edge.confidence * 100)}%</span>
+      <span className={`rounded-full px-2 py-0.5 text-[11px] font-medium ${evidenced ? "bg-[#22B573]/10 text-[#4ADE9A]" : "bg-[#F5A524]/12 text-[#F5B84A]"}`}>{evidenced ? "Evidence" : "Hypothesis"} · {Math.round(edge.confidence * 100)}%</span>
       <button onClick={onClose} className="flex h-8 w-8 items-center justify-center rounded-lg text-faint transition hover:text-ink" aria-label="Close relationship details"><X className="h-4 w-4" /></button>
     </div>
     <div className="scrollbar-thin overflow-y-auto px-4 pb-4">

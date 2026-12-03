@@ -20,6 +20,7 @@ interface Props {
 
 export default function SearchBar({ initialValue, nodes, running, liveReady, liveDisabledReason, onLocalSelect, onLiveSubmit, onConfigure, onCancel }: Props) {
   const [value, setValue] = useState(initialValue);
+  useEffect(() => { setValue(initialValue); }, [initialValue]);
   const [open, setOpen] = useState(false);
   const [offerLive, setOfferLive] = useState(false);
   useEffect(() => setValue(initialValue), [initialValue]);

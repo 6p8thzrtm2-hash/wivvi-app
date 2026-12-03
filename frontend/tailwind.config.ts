@@ -5,21 +5,22 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        paper: "#061820",
-        surface: "#FFFFFF",
-        ink: "#1E2227",
-        muted: "#6B7079",
-        faint: "#A3A7AE",
-        line: "rgba(30,34,39,.08)",
-        accent: "#00E8DA",
+        paper: "#0F1A20",
+        surface: "#16242B",
+        ink: "#E6F2F1",
+        muted: "#9BB0B5",
+        faint: "#5F767C",
+        line: "rgba(79,227,210,.14)",
+        accent: "#4FE3D2",
       },
       fontFamily: {
         sans: ["var(--font-geist)", "ui-sans-serif", "system-ui", "sans-serif"],
+        display: ["var(--font-display)", "var(--font-geist)", "sans-serif"],
         mono: ["var(--font-geist-mono)", "ui-monospace", "monospace"],
       },
       boxShadow: {
-        soft: "0 1px 2px rgba(30,34,39,.04), 0 8px 24px -8px rgba(30,34,39,.12)",
-        lift: "0 2px 4px rgba(30,34,39,.05), 0 16px 40px -12px rgba(30,34,39,.18)",
+        soft: "0 1px 2px rgba(0,0,0,.3), 0 8px 24px -8px rgba(0,0,0,.5)",
+        lift: "0 2px 4px rgba(0,0,0,.35), 0 16px 40px -12px rgba(0,0,0,.6)",
       },
       keyframes: {
         "spring-in": {

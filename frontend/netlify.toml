@@ -6,3 +6,9 @@
   publish = ".next"
   [[plugins]]
   package = "@netlify/plugin-nextjs"
+
+# BACKEND_URL is the public address of the wivvi server on Render. The site
+# needs it to reach the server, so it appears in the build output. It is not
+# a secret, so the secrets scan is told to allow it.
+[build.environment]
+  SECRETS_SCAN_OMIT_KEYS = "BACKEND_URL"

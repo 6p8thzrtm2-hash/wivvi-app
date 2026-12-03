@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef } from "react";
 import ForceGraph2D, { type ForceGraphMethods, type LinkObject, type NodeObject } from "react-force-graph-2d";
 import { alphaFloorForce, collideForce, gravityForce, easeOutBack, endpointId, makeGraphData, newNodeIds, wanderForce, type ForceGraphData, type ForceLink, type ForceNode } from "../lib/graph";
-import { domainColor, EDGE, EDGE_FADED, INK, withAlpha } from "../lib/palette";
+import { domainColor, EDGE, EDGE_FADED, INK, LABEL_BG, PAPER, TOOLTIP, withAlpha } from "../lib/palette";
 import type { GraphEdge, GraphNode } from "../lib/types";
 
 interface Props { width: number; height: number; nodes: GraphNode[]; edges: GraphEdge[]; selectedNodeId: string | null; selectedEdgeId: string | null; highlightedNodes: Set<string>; highlightedEdges: Set<string>; focusToken: number; reducedMotion: boolean; onNodeClick: (id: string) => void; onEdgeClick: (id: string) => void; onBackgroundClick: () => void; }
@@ -161,7 +161,7 @@ export default function Graph2D({ width, height, nodes, edges, selectedNodeId, s
         ctx.fillStyle = withAlpha(color, isHovered || selected ? 0.3 : node.kind === "origin" ? 0.22 : 0.13); ctx.fill();
         ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2);
         ctx.fillStyle = color; ctx.fill();
-        ctx.lineWidth = 1.6 / scale; ctx.strokeStyle = "#ffffff"; ctx.stroke();
+        ctx.lineWidth = 1.6 / scale; ctx.strokeStyle = PAPER; ctx.stroke();
 
         const showLabel = isHovered || selected || node.kind === "origin" || scale > 2.4 || (hasFilter && highlightedNodes.has(node.id));
         if (showLabel && pop > 0.6) {
@@ -170,7 +170,7 @@ export default function Graph2D({ width, height, nodes, edges, selectedNodeId, s
           ctx.textAlign = "center"; ctx.textBaseline = "top";
           const ty = y + r + 5 / scale;
           const w = ctx.measureText(node.label).width; const padX = 5 / scale; const h = fontSize * 1.35;
-          ctx.fillStyle = "rgba(255,255,255,.88)";
+          ctx.fillStyle = LABEL_BG;
           ctx.beginPath();
           if (typeof ctx.roundRect === "function") ctx.roundRect(x - w / 2 - padX, ty - 2 / scale, w + padX * 2, h, 6 / scale); else ctx.rect(x - w / 2 - padX, ty - 2 / scale, w + padX * 2, h);
           ctx.fill();
@@ -184,7 +184,7 @@ export default function Graph2D({ width, height, nodes, edges, selectedNodeId, s
       linkWidth={(link) => link.id === selectedEdgeId ? 2.6 : highlightedEdges.has(link.id) ? 2 : 1}
       linkLineDash={(link) => link.status === "hypothesis" ? [3, 4] : null}
       linkDirectionalArrowLength={(link) => isActive(link) ? 4.5 : 3}
-      linkDirectionalArrowColor={(link) => isActive(link) ? linkColorOf(link, 0.9) : hasFilter ? EDGE_FADED : "rgba(30,34,39,.22)"}
+      linkDirectionalArrowColor={(link) => isActive(link) ? linkColorOf(link, 0.9) : hasFilter ? EDGE_FADED : "rgba(230,242,241,.3)"}
       linkDirectionalArrowRelPos={0.62}
       linkDirectionalParticles={(link) => isActive(link) && !reducedMotion ? 3 : 0}
       linkDirectionalParticleWidth={3.2}
@@ -196,7 +196,7 @@ export default function Graph2D({ width, height, nodes, edges, selectedNodeId, s
       onLinkClick={(link) => onEdgeClick(link.id)}
       onBackgroundClick={onBackgroundClick}
       nodeLabel={() => ""}
-      linkLabel={(link) => `<div style="font:500 12px system-ui;color:${INK};background:#fff;border:1px solid rgba(30,34,39,.08);box-shadow:0 8px 24px -8px rgba(30,34,39,.18);padding:5px 9px;border-radius:10px">${escapeHtml(link.relation)}</div>`}
+      linkLabel={(link) => `<div style="font:500 12px system-ui;color:${INK};${TOOLTIP};padding:5px 9px;border-radius:10px">${escapeHtml(link.relation)}</div>`}
     />
   </div>;
 }
