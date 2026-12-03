@@ -30,12 +30,20 @@ class AIStatus(BaseModel):
     model: str
 
 
+class SharedStatus(BaseModel):
+    """Free daily searches on the site owner's SerpApi key."""
+    available: bool = False
+    remaining_today: int = 0
+    daily_limit: int = 0
+
+
 class ConnectionStatus(BaseModel):
     connected: bool
     session_expired: bool = False
     expires_at: float | None = None
     account: AccountInfo | None = None
     ai: AIStatus
+    shared: SharedStatus = SharedStatus()
 
 
 # --- Discovery -----------------------------------------------------------------

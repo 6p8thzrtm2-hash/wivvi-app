@@ -3,14 +3,13 @@ Gemini key connect for deployments without a server-side Gemini key."""
 
 from __future__ import annotations
 
-import os
 
 from fastapi import APIRouter, Depends, Request, Response
 from pydantic import BaseModel, Field, SecretStr
 
-from ..deps import Services, client_ip, current_session, require_client_header, services, session_id
+from ..deps import Services, client_ip, current_session, require_client_header, services, session_id, visitor_ip
 from ..errors import RippleError
-from ..models import AccountInfo, AIStatus, ConnectionStatus, SerpApiConnectRequest
+from ..models import AccountInfo, AIStatus, ConnectionStatus, SerpApiConnectRequest, SharedStatus
 from ..security import Secret
 from ..sessions import SessionData
 
@@ -27,14 +26,24 @@ def _ai_status(svc: Services, data: SessionData | None) -> AIStatus:
     return AIStatus(mode=mode, ready=ready, model=svc.settings.gemini_model)
 
 
-def _status(svc: Services, data: SessionData | None, *, expired: bool = False) -> ConnectionStatus:
+def _shared(svc: Services, request: Request | None) -> SharedStatus:
+    if svc.shared_quota is None or request is None:
+        return SharedStatus()
+    q = svc.shared_quota
+    return SharedStatus(available=True, remaining_today=q.remaining(visitor_ip(request)), daily_limit=q.per_visitor)
+
+
+def _status(svc: Services, data: SessionData | None, *, expired: bool = False,
+            request: Request | None = None) -> ConnectionStatus:
     if data is None:
-        return ConnectionStatus(connected=False, ai=_ai_status(svc, None), session_expired=expired)
+        return ConnectionStatus(connected=False, ai=_ai_status(svc, None), session_expired=expired,
+                                shared=_shared(svc, request))
     return ConnectionStatus(
         connected=True,
         expires_at=svc.store.expires_at(data),
         account=AccountInfo(**{k: v for k, v in data.serpapi_account.items() if k in AccountInfo.model_fields}),
         ai=_ai_status(svc, data),
+        shared=_shared(svc, request),
     )
 
 
@@ -84,26 +93,10 @@ async def serpapi_status(request: Request, response: Response,
                          svc: Services = Depends(services)) -> ConnectionStatus:
     sid = session_id(request)
     data = svc.store.get(sid) if sid else None
-    
-    import os
-    env_serp = os.getenv("SERPAPI_API_KEY")
-    env_gem = os.getenv("GEMINI_API_KEY")
-    
-    # If there is no session, but we have keys in the .env file, create a session!
-    if env_serp and not data:
-        data = SessionData(
-            serpapi_key=Secret(env_serp),
-            gemini_key=Secret(env_gem) if env_gem else None,
-            created_at=svc.store.now(),
-            serpapi_account={}
-        )
-        sid = svc.store.create(data)
-        _set_cookie(svc, response, sid)
-
     if sid and data is None:
         _clear_cookie(svc, response)
-        return _status(svc, None, expired=True)
-    return _status(svc, data)
+        return _status(svc, None, expired=True, request=request)
+    return _status(svc, data, request=request)
 
 
 
@@ -114,7 +107,7 @@ async def disconnect_serpapi(request: Request, response: Response,
     svc.auth_limiter.check("disconnect:" + client_ip(request))
     svc.store.revoke(session_id(request))
     _clear_cookie(svc, response)
-    return _status(svc, None)
+    return _status(svc, None, request=request)
 
 
 @router.post("/gemini/connect", response_model=ConnectionStatus,

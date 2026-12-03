@@ -19,6 +19,7 @@ from .discovery import DiscoveryEngine
 from .errors import RippleError
 from .gemini_client import GeminiClient
 from .rate_limit import RateLimiter
+from .shared_quota import SharedQuota
 from .routes import auth, discovery
 from .security import install_log_redaction
 from .serpapi_client import SerpApiClient
@@ -47,6 +48,8 @@ def create_app(settings: Settings | None = None, *, http: httpx.AsyncClient | No
                                results_per_query=settings.results_per_query),
         auth_limiter=RateLimiter(settings.auth_rate_limit_per_minute),
         discovery_limiter=RateLimiter(settings.discovery_rate_limit_per_minute),
+        shared_quota=SharedQuota(settings.shared_daily_per_visitor, settings.shared_daily_total)
+        if settings.shared_serpapi_key else None,
         owns_http=owns_http,
     )
 

@@ -14,8 +14,15 @@ export interface AccountInfo {
   this_month_usage?: number | null;
 }
 
+export interface SharedStatus {
+  available: boolean;
+  remaining_today: number;
+  daily_limit: number;
+}
+
 export interface ConnectionStatus {
   connected: boolean;
+  shared?: SharedStatus;
   session_expired: boolean;
   expires_at?: number | null;
   account?: AccountInfo | null;

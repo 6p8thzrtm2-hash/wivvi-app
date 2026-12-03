@@ -81,7 +81,7 @@ export default function GraphWorkspace({ result, mode, running, progress, lastRu
           <span className="h-3 w-3 rounded-full bg-[#3B9EFF]" />
         </span>
         <p className="text-[15px] font-semibold text-ink">A fresh graph</p>
-        <p className="mt-1 text-[13px] text-muted">{ready ? "Describe an event above to start." : "Connect SerpApi, then describe an event."}</p>
+        <p className="mt-1 text-[13px] text-muted">{ready ? "Type a question or event above to start." : "Connect SerpApi, then describe an event."}</p>
         <div className="mt-4 flex gap-2">
           {!ready && onConnect && <button className="primary-button h-9 px-3 text-xs" onClick={onConnect}><Sparkles className="h-3.5 w-3.5" />Connect SerpApi</button>}
           {onLoadSample && <button className="text-button" onClick={onLoadSample}>Load sample</button>}
