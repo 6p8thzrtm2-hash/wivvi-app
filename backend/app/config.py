@@ -80,6 +80,12 @@ class Settings:
     shared_daily_per_visitor: int = 3
     shared_daily_total: int = 10
 
+    # Weekly WIVVI Question (Buttondown drafts, created by a Friday scheduled task)
+    buttondown_api_key: str | None = None
+    buttondown_api_base: str = "https://api.buttondown.com/v1"
+    weekly_job_token: str | None = None
+    public_site_url: str = "https://www.wivvi.org"
+
     # Rate limits (requests per minute)
     auth_rate_limit_per_minute: int = 10
     discovery_rate_limit_per_minute: int = 6
@@ -111,6 +117,9 @@ class Settings:
             cors_origins=_list("CORS_ORIGINS", []),
             frontend_dist=os.getenv("FRONTEND_DIST") or None,
             shared_serpapi_key=(os.getenv("SHARED_SERPAPI_KEY") or "").strip() or None,
+            buttondown_api_key=(os.getenv("BUTTONDOWN_API_KEY") or "").strip() or None,
+            weekly_job_token=(os.getenv("WEEKLY_JOB_TOKEN") or "").strip() or None,
+            public_site_url=os.getenv("PUBLIC_SITE_URL", "https://www.wivvi.org").strip() or "https://www.wivvi.org",
             shared_daily_per_visitor=_int("SHARED_DAILY_PER_VISITOR", 3),
             shared_daily_total=_int("SHARED_DAILY_TOTAL", 10),
             auth_rate_limit_per_minute=_int("AUTH_RATE_LIMIT_PER_MINUTE", 10),

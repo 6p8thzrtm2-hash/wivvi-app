@@ -20,7 +20,7 @@ from .errors import RippleError
 from .gemini_client import GeminiClient
 from .rate_limit import RateLimiter
 from .shared_quota import SharedQuota
-from .routes import auth, discovery
+from .routes import auth, discovery, weekly
 from .security import install_log_redaction
 from .serpapi_client import SerpApiClient
 from .sessions import SessionStore, build_session_store
@@ -106,6 +106,7 @@ def create_app(settings: Settings | None = None, *, http: httpx.AsyncClient | No
 
     app.include_router(auth.router)
     app.include_router(discovery.router)
+    app.include_router(weekly.router)
 
     if settings.frontend_dist and Path(settings.frontend_dist).is_dir():
         app.mount("/", StaticFiles(directory=settings.frontend_dist, html=True), name="frontend")
