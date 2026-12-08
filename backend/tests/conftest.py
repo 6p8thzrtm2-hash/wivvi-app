@@ -247,3 +247,21 @@ def client(app):
 
 def connect(client: TestClient, key: str = KEY_A, **extra):
     return client.post("/api/auth/serpapi/connect", json={"api_key": key, **extra})
+
+
+# -- Buttondown + weekly question ------------------------------------------------
+
+class FakeButtondown:
+    def __init__(self, key: str):
+        self.key = key
+        self.created: list[dict] = []
+        self.existing: list[dict] = []
+
+    def handler(self, request: httpx.Request) -> httpx.Response:
+        if request.headers.get("authorization") != f"Token {self.key}":
+            return httpx.Response(401, json={"detail": "bad key"})
+        if request.method == "GET":
+            return httpx.Response(200, json={"results": self.existing})
+        body = json.loads(request.content)
+        self.created.append(body)
+        return httpx.Response(201, json={"id": "em_1", **body})
