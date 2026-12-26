@@ -20,18 +20,29 @@ export default function Discover() {
   const [graphEpoch, setGraphEpoch] = useState(0);
   const abortRef = useRef<AbortController | null>(null);
 
-  const refreshStatus = useCallback(async () => {
-    try {
-      setStatusError(null);
-      const next = await getStatus();
-      if (next.session_expired) setSessionNotice("Your session expired. Reconnect to continue.");
-      setStatus(next);
-    } catch (err) {
-      setStatusError(err instanceof ApiError ? err.message : "Could not reach the Ripple server.");
+  // The free Render server sleeps when idle and can take a minute or more to
+  // wake. The first request may time out at Netlify while it starts, so keep
+  // asking (about 3 minutes in all) before saying the server can't be reached.
+  const refreshStatus = useCallback(async (attempts = 1) => {
+    setStatusError(null);
+    for (let attempt = 1; attempt <= attempts; attempt++) {
+      try {
+        const next = await getStatus();
+        if (next.session_expired) setSessionNotice("Your session expired. Reconnect to continue.");
+        setStatus(next);
+        return;
+      } catch (err) {
+        const retryable = !(err instanceof ApiError) || err.retryable || err.status === 0 || err.status >= 500;
+        if (attempt === attempts || !retryable) {
+          setStatusError(err instanceof ApiError ? err.message : "Could not reach the Ripple server.");
+          return;
+        }
+        await new Promise((resolve) => window.setTimeout(resolve, 6000));
+      }
     }
   }, []);
 
-  useEffect(() => { void refreshStatus(); }, [refreshStatus]);
+  useEffect(() => { void refreshStatus(18); }, [refreshStatus]);
   // A question typed on the welcome screen arrives as ?q=… and is placed in the search bar.
   useEffect(() => {
     const incoming = new URLSearchParams(window.location.search).get("q")?.trim();
@@ -90,7 +101,7 @@ export default function Discover() {
   }
 
   const liveDiscoveryProblem = useMemo(() => {
-    if (statusError) return "Live discovery is unavailable because the backend could not be reached.";
+    if (statusError) return "The search server isn't answering right now. Please refresh the page in a minute or two to try again.";
     if (!status) return "Checking live discovery availability…";
     if (!status.connected) {
       if (status.shared?.available && status.shared.remaining_today > 0) return null;
@@ -104,6 +115,7 @@ export default function Discover() {
   return (
     <AppShell
       status={status}
+      statusFailed={statusError !== null}
       result={result}
       query={query}
       running={running}

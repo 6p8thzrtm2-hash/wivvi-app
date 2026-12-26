@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowRight, ChevronRight } from "lucide-react";
@@ -44,6 +44,9 @@ function HeroBackdrop() {
 export default function Welcome() {
   const router = useRouter();
   const [question, setQuestion] = useState("");
+  // Start waking the sleeping search server while the visitor reads, so it is
+  // ready by the time they reach the Discover page. The answer is not needed.
+  useEffect(() => { fetch("/api/health", { cache: "no-store" }).catch(() => {}); }, []);
 
   function start(event: React.FormEvent) {
     event.preventDefault();
