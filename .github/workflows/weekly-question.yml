@@ -15,13 +15,17 @@ on:
 jobs:
   draft:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - name: Wake the server (free Render servers sleep when idle)
         run: |
-          for i in 1 2 3 4 5 6; do
-            if curl -fsS --max-time 60 https://wivvi-backend.onrender.com/api/health > /dev/null; then exit 0; fi
-            echo "Server still waking up, waiting…"; sleep 20
+          # A sleeping free server can take a few minutes to start, and
+          # answers with errors while it does. Keep knocking for ~10 minutes.
+          for i in $(seq 1 20); do
+            if curl -fsS --max-time 90 https://wivvi-backend.onrender.com/api/health; then
+              echo; echo "Server is awake."; exit 0
+            fi
+            echo "Try $i: server still waking up, waiting 30 seconds…"; sleep 30
           done
           echo "The server did not wake up." && exit 1
 

@@ -12,9 +12,9 @@ import WelcomeBanner from "./WelcomeBanner";
 import type { ConnectionStatus, DiscoveryResponse, DiscoveryStats, ProgressEvent } from "../lib/types";
 
 interface LastRun { stats: DiscoveryStats; warnings: string[]; message: string | null; }
-interface Props { status: ConnectionStatus | null; result: DiscoveryResponse; query: string; running: boolean; progress: ProgressEvent[]; lastRun: LastRun | null; graphEpoch: number; onNewGraph: () => void; onLoadSample: () => void; error: string | null; liveDiscoveryProblem: string | null; focusRequest: { id: string; token: number } | null; onLocalFocus: (id: string, label: string) => void; onLiveSearch: (value: string) => void; onCancel: () => void; onStatusChange: (status: ConnectionStatus) => void; onDisconnect: () => Promise<void>; }
+interface Props { status: ConnectionStatus | null; statusFailed?: boolean; result: DiscoveryResponse; query: string; running: boolean; progress: ProgressEvent[]; lastRun: LastRun | null; graphEpoch: number; onNewGraph: () => void; onLoadSample: () => void; error: string | null; liveDiscoveryProblem: string | null; focusRequest: { id: string; token: number } | null; onLocalFocus: (id: string, label: string) => void; onLiveSearch: (value: string) => void; onCancel: () => void; onStatusChange: (status: ConnectionStatus) => void; onDisconnect: () => Promise<void>; }
 
-export default function AppShell({ status, result, query, running, progress, lastRun, graphEpoch, onNewGraph, onLoadSample, error, liveDiscoveryProblem, focusRequest, onLocalFocus, onLiveSearch, onCancel, onStatusChange, onDisconnect }: Props) {
+export default function AppShell({ status, statusFailed = false, result, query, running, progress, lastRun, graphEpoch, onNewGraph, onLoadSample, error, liveDiscoveryProblem, focusRequest, onLocalFocus, onLiveSearch, onCancel, onStatusChange, onDisconnect }: Props) {
   const [mode, setMode] = useState<"2d" | "3d">("2d");
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -40,7 +40,7 @@ export default function AppShell({ status, result, query, running, progress, las
           <span className="hidden font-display text-[15px] font-semibold tracking-[.2em] text-accent sm:inline">WIVVI</span>
         </Link>
       </div>
-      <SearchBar initialValue={query} nodes={result.graph.nodes} running={running} liveReady={ready} checking={status === null} sharedLeft={sharedLeft} liveDisabledReason={liveDiscoveryProblem} onLocalSelect={onLocalFocus} onLiveSubmit={onLiveSearch} onConfigure={() => setSettingsOpen(true)} onCancel={onCancel} />
+      <SearchBar initialValue={query} nodes={result.graph.nodes} running={running} liveReady={ready} checking={status === null && !statusFailed} sharedLeft={sharedLeft} liveDisabledReason={liveDiscoveryProblem} onLocalSelect={onLocalFocus} onLiveSubmit={onLiveSearch} onConfigure={() => setSettingsOpen(true)} onCancel={onCancel} />
       <div className="flex items-center justify-end gap-2">
         <button className="text-button group hidden px-2.5 sm:inline-flex" onClick={newGraph} disabled={clearing || result.graph.nodes.length === 0} title="Start a new, empty graph"><Plus className="h-4 w-4 transition-transform duration-300 [transition-timing-function:cubic-bezier(.34,1.56,.64,1)] group-hover:rotate-90" />New graph</button>
         <button className="icon-button sm:hidden" onClick={newGraph} disabled={clearing || result.graph.nodes.length === 0} aria-label="New graph" title="New graph"><Plus className="h-4 w-4" /></button>
